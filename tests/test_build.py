@@ -296,14 +296,27 @@ def test_unique_slugs():
     assert b2["slug"] == b["slug"]  # same address on the next night
 
 
+def test_cover_theme_follows_college_then_discipline():
+    th = lambda cols, discs=(): build.cover_theme({"college_list": list(cols), "discipline_list": list(discs)}, CFG)  # noqa: E731,E501
+    assert th(["College of Dentistry"]) == ("dentistry", "College of Dentistry")
+    assert th(["College of Business", "College of Law"]) == ("business", "College of Business")
+    assert th(["College not stated"], ["Computing & AI"]) == ("technology", "Computing & AI")
+    assert th(["College not stated"]) == ("network", "")
+    # every college and discipline has a theme with a colour and a drawing
+    themes = CFG["site"]["cover_themes"]
+    for c in CFG["colleges"] + CFG["disciplines"]:
+        assert c.get("cover") in themes and c["cover"] in build.covers.MOTIFS, c["name"]
+
+
 def test_cover_images(tmp=Path("/tmp")):
     from PIL import Image
     for title, lang in (("Aβ42 and GSK-3β: a dual-target study", "en"), ("دور التمكين النفسي في تحقيق", "ar")):
-        rec = {"title": title, "journal_display": "Journal", "type_label": "Journal article", "year": 2026,
-               "slug": title[:5], "is_rtl": lang == "ar"}
-        out = tmp / f"cover_{lang}.jpg"
-        build.make_cover(rec, CFG, out)
-        assert Image.open(out).size == (1200, 630)
+        for col in [c["name"] for c in CFG["colleges"]] + ["College not stated"]:
+            rec = {"title": title, "journal_display": "Journal", "type_label": "Journal article", "year": 2026,
+                   "slug": title[:5], "is_rtl": lang == "ar", "college_list": [col], "discipline_list": []}
+            out = tmp / f"cover_{lang}.jpg"
+            build.make_cover(rec, CFG, out)
+            assert Image.open(out).size == (1200, 630)
 
 
 if __name__ == "__main__":

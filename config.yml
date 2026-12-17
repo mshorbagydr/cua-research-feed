@@ -64,6 +64,17 @@ site:
     line: "#cecece"             # (--color-secondary-200)
     surface_muted: "#f5f5f5"    # (--color-secondary-100)
   linkedin_hashtags: ["CityUniversityAjman", "CUA", "Research"]
+  # Generated cover images: each college has its own illustration and accent colour, on the CUA
+  # charcoal background with the CUA orange rule. Works with no college use their discipline's theme.
+  cover_themes:
+    business:   "#f5b83d"   # gold: rising bar chart
+    dentistry:  "#cfe6f2"   # pearl: dental arch and tooth
+    media:      "#f0567a"   # coral: broadcast waves and play button
+    law:        "#7c9cff"   # blue: scales of justice and portico
+    technology: "#39d98a"   # green: circuit board
+    humanities: "#b48cff"   # lavender: open book and letters of many scripts
+    pharmacy:   "#3dd6c6"   # teal: molecules and capsules
+    network:    "#f17c0e"   # CUA orange: the original network motif (no college or discipline)
 
 sources:
   pubmed:   {enabled: true}
@@ -91,13 +102,13 @@ exclude_titles: '(preface|foreword|front matter|back matter|frontmatter|backmatt
 colleges:
   # Former college, kept so its earlier papers are still filed (listed first: "Pharmacy Practice and
   # Management" belongs here, not to Business).
-  - {name: "College of Pharmacy",   match: 'pharma|صيدل',                                                discipline: "Medicine & Health"}
-  - {name: "College of Business",   match: 'business|management|accounting|marketing|finance|إدارة|الأعمال', discipline: "Business & Management"}
-  - {name: "College of Dentistry",  match: '\bdent|\boral\b|أسنان',                                               discipline: "Dentistry & Oral Health"}
-  - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication"}
-  - {name: "College of Law",        match: '\blaw\b|legal|قانون|حقوق|الشريعة',                             discipline: "Law & Governance"}
-  - {name: "College of Technology", match: 'technolog|computing|computer|informat|engineering|تكنولوجيا|تقنية|حاسب', discipline: "Computing & AI"}
-  - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|teaching|إنسانية|آداب|تربية|تدريس', discipline: "Humanities & Social Sciences"}
+  - {name: "College of Pharmacy",   match: 'pharma|صيدل',                                                discipline: "Medicine & Health", cover: "pharmacy"}
+  - {name: "College of Business",   match: 'business|management|accounting|marketing|finance|إدارة|الأعمال', discipline: "Business & Management", cover: "business"}
+  - {name: "College of Dentistry",  match: '\bdent|\boral\b|أسنان',                                               discipline: "Dentistry & Oral Health", cover: "dentistry"}
+  - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication", cover: "media"}
+  - {name: "College of Law",        match: '\blaw\b|legal|قانون|حقوق|الشريعة',                             discipline: "Law & Governance", cover: "law"}
+  - {name: "College of Technology", match: 'technolog|computing|computer|informat|engineering|تكنولوجيا|تقنية|حاسب', discipline: "Computing & AI", cover: "technology"}
+  - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|teaching|إنسانية|آداب|تربية|تدريس', discipline: "Humanities & Social Sciences", cover: "humanities"}
 # Department names (as staff write them on ORCID or in affiliations) that the patterns above miss.
 # Case and extra spaces are ignored. Unclear ones (Quality Assurance, CEC) are left out.
 college_aliases:
@@ -130,18 +141,18 @@ college_aliases:
 # Disciplines. A paper gets up to three, scored from its journal name, OpenAlex research field,
 # keywords and title, plus its college. Patterns are case-insensitive regular expressions.
 disciplines:
-  - {name: "Business & Management",        match: 'business|management|marketing|accounting|human resource|organi[sz]ational|entrepreneur|supply chain|tourism|hospitality|decision sciences|إدارة'}
-  - {name: "Economics & Finance",          match: 'econom|financ|banking|fintech|invest|stock market|islamic finance|اقتصاد|مالي'}
-  - {name: "Law & Governance",             match: '\blaw\b|legal|legislat|court|crimin|constitution|arbitration|governance|jurisprud|قانون|تشريع'}
-  - {name: "Media & Communication",        match: '\bmedia\b|communication|journalism|advertis|public relations|social media|television|إعلام|اتصال'}
-  - {name: "Computing & AI",               match: 'comput|artificial intelligence|machine learning|deep learning|neural|algorithm|cyber|blockchain|software|data science|internet of things|\bAI\b|ذكاء اصطناعي'}
-  - {name: "Engineering & Sustainability", match: 'engineering|energy|sustainab|environment|smart cit|renewable|climate|net-zero|استدامة'}
-  - {name: "Education",                    match: 'educat|teaching|curricul|pedagog|e-learning|higher learning|students?\b|تعليم|تربية'}
-  - {name: "Psychology & Behaviour",       match: 'psycholog|psychosoc|behavio|mental|anxiety|depress|well-?being|bullying|emotion|نفس'}
-  - {name: "Humanities & Social Sciences", match: 'humanit|linguist|translation|literature|arabic language|history|philosoph|religio|sociolog|social sciences|arts and|أدب|لغة'}
-  - {name: "Dentistry & Oral Health",      match: '\bdent|\boral\b|orthodont|periodont|endodont|maxillofac|temporomandibular|caries|CBCT|tooth|teeth'}
-  - {name: "Medicine & Health",            match: 'clinical|patient|health|disease|medic|nurs|diabetes|cardio|cancer|epidemiol|burden of|pharma|drug|antibiotic|antimicrobial'}
-  - {name: "Life Sciences",                match: 'molecular|\bcells?\b|\bgenes?\b|genetic|genom|protein|microbio|immun|biochem|biolog|genetic'}
+  - {name: "Business & Management",        match: 'business|management|marketing|accounting|human resource|organi[sz]ational|entrepreneur|supply chain|tourism|hospitality|decision sciences|إدارة', cover: "business"}
+  - {name: "Economics & Finance",          match: 'econom|financ|banking|fintech|invest|stock market|islamic finance|اقتصاد|مالي', cover: "business"}
+  - {name: "Law & Governance",             match: '\blaw\b|legal|legislat|court|crimin|constitution|arbitration|governance|jurisprud|قانون|تشريع', cover: "law"}
+  - {name: "Media & Communication",        match: '\bmedia\b|communication|journalism|advertis|public relations|social media|television|إعلام|اتصال', cover: "media"}
+  - {name: "Computing & AI",               match: 'comput|artificial intelligence|machine learning|deep learning|neural|algorithm|cyber|blockchain|software|data science|internet of things|\bAI\b|ذكاء اصطناعي', cover: "technology"}
+  - {name: "Engineering & Sustainability", match: 'engineering|energy|sustainab|environment|smart cit|renewable|climate|net-zero|استدامة', cover: "technology"}
+  - {name: "Education",                    match: 'educat|teaching|curricul|pedagog|e-learning|higher learning|students?\b|تعليم|تربية', cover: "humanities"}
+  - {name: "Psychology & Behaviour",       match: 'psycholog|psychosoc|behavio|mental|anxiety|depress|well-?being|bullying|emotion|نفس', cover: "humanities"}
+  - {name: "Humanities & Social Sciences", match: 'humanit|linguist|translation|literature|arabic language|history|philosoph|religio|sociolog|social sciences|arts and|أدب|لغة', cover: "humanities"}
+  - {name: "Dentistry & Oral Health",      match: '\bdent|\boral\b|orthodont|periodont|endodont|maxillofac|temporomandibular|caries|CBCT|tooth|teeth', cover: "dentistry"}
+  - {name: "Medicine & Health",            match: 'clinical|patient|health|disease|medic|nurs|diabetes|cardio|cancer|epidemiol|burden of|pharma|drug|antibiotic|antimicrobial', cover: "pharmacy"}
+  - {name: "Life Sciences",                match: 'molecular|\bcells?\b|\bgenes?\b|genetic|genom|protein|microbio|immun|biochem|biolog|genetic', cover: "pharmacy"}
 
 fetch:
   refresh_recent_days: 120      # PubMed records this young are re-read nightly (pages fill in later)

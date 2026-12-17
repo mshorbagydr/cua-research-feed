@@ -41,6 +41,7 @@ import src_crossref  # noqa: E402
 import src_openalex  # noqa: E402
 import src_orcid  # noqa: E402
 import src_pubmed  # noqa: E402
+import covers  # noqa: E402
 import src_sheet  # noqa: E402
 from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, log, name_key,  # noqa: E402
                     norm_doi, short_hash, smart_title, warn)
@@ -440,6 +441,7 @@ def derive(rec: dict, cfg: dict, state: dict) -> None:
 
 # ============================================================================ images
 W, H = 1200, 630
+COVER_VERSION = "2"  # raise to redraw every generated cover after a design change
 _cmaps: dict[str, set] = {}
 
 
@@ -523,67 +525,97 @@ def _mix(a, b, t):
     return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
 
+def cover_theme(rec: dict, cfg: dict) -> tuple[str, str]:
+    """(theme, label) for a work: its first college's theme, else its first discipline's, else none."""
+    col = next((c for c in rec.get("college_list") or [] if c != "College not stated"), "")
+    if col:
+        theme = next((c.get("cover") for c in cfg.get("colleges") or [] if c["name"] == col), None)
+        if theme:
+            return theme, col
+    for dname in rec.get("discipline_list") or []:
+        theme = next((x.get("cover") for x in cfg.get("disciplines") or [] if x["name"] == dname), None)
+        if theme:
+            return theme, dname
+    return "network", ""
+
+
 def make_cover(rec: dict, cfg: dict, path: Path) -> None:
-    """1200x630 cover in the university's colours: title, venue and a network motif seeded by the work."""
+    """1200x630 cover in the university's colours, with an illustration and accent colour chosen by the
+    work's college (or discipline), large enough to read on a phone and in a LinkedIn preview."""
     S = 2
     b = cfg["site"]["brand"]
-    ink, ink2, orange, soft = _hex(b["ink"]), _hex(b["ink_2"]), _hex(b["primary"]), _hex(b["primary_bright"])
+    ink, ink2, orange = _hex(b["ink"]), _hex(b["ink_2"]), _hex(b["primary"])
+    theme, label_txt = cover_theme(rec, cfg)
+    accent = _hex((cfg["site"].get("cover_themes") or {}).get(theme, b["primary"]))
     rtl = rec.get("is_rtl", False)
     img = Image.new("RGB", (W * S, H * S), ink)
     d = ImageDraw.Draw(img, "RGBA")
     for y in range(0, H * S, 4):
         d.rectangle([0, y, W * S, y + 4], fill=_mix(ink, ink2, y / (H * S)))
+    # a soft glow of the accent colour behind the illustration
+    gx = int(W * S * (0.22 if rtl else 0.78))
+    for k in range(14, 0, -1):
+        r = int(H * S * 0.06 * k)
+        d.ellipse([gx - r, H * S // 2 - r, gx + r, H * S // 2 + r], fill=accent + (4,))
 
     rnd = random.Random(short_hash(rec["slug"]))
-    cx = int(W * S * (0.20 if rtl else 0.80))
-    cy = int(H * S * 0.48)
-    nodes = []
-    for _ in range(34):
-        ang, rad = rnd.uniform(0, 2 * math.pi), abs(rnd.gauss(0, 0.30)) * H * S
-        nodes.append((cx + math.cos(ang) * rad * 1.15, cy + math.sin(ang) * rad))
-    for i, a in enumerate(nodes):
-        for _, j in sorted((math.dist(a, q), j) for j, q in enumerate(nodes) if j != i)[:3]:
-            d.line([a, nodes[j]], fill=orange + (80,), width=2 * S)
-    for x, y in nodes:
-        r = rnd.choice([4, 5, 7, 10]) * S
-        d.ellipse([x - r, y - r, x + r, y + r], fill=soft + (rnd.choice([120, 170, 230]),))
-    for k in range(3):
-        r = (150 + k * 95) * S
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=orange + (34,), width=2 * S)
-    span = int(W * S * 0.62)
+    box = (60 * S, 96 * S, 480 * S, 560 * S) if rtl else (720 * S, 96 * S, 1140 * S, 560 * S)
+    motif = covers.MOTIFS.get(theme, covers.network)
+    if theme == "humanities":
+        glyph = Text(["Montserrat-Bold.ttf", "NotoNaskhArabic-Bold.ttf", "DejaVuSans-Bold.ttf"], 58 * S)
+        motif(d, box, accent, rnd, S, glyph_font=lambda dd, xy, g, fill: glyph.draw(dd, xy, _visual(g), fill))
+    else:
+        motif(d, box, accent, rnd, S)
+    # keep the text side calm
+    span = int(W * S * 0.60)
     for x in range(0, span, 6):
         t = 1 - x / span
         xx = W * S - x - 6 if rtl else x
-        d.rectangle([xx, 0, xx + 6, H * S], fill=_mix(ink, ink2, 0.4) + (int(215 * t ** 0.7),))
+        d.rectangle([xx, 0, xx + 6, H * S], fill=_mix(ink, ink2, 0.4) + (int(235 * t ** 0.6),))
 
-    pad = 72 * S
+    pad = 60 * S
     edge = W * S - pad if rtl else pad
     al = "right" if rtl else "left"
-    label = cfg["university"]["name_ar"] if rtl else cfg["university"]["name"].upper()
-    lab = Text(["Montserrat-SemiBold.ttf", "NotoNaskhArabic-Bold.ttf", "DejaVuSans-Bold.ttf"], 20 * S)
-    lab.draw(d, (edge, pad), _visual(label), (255, 255, 255, 220), al)
-    bar_x = edge - 64 * S if rtl else edge
-    d.rectangle([bar_x, pad + 44 * S, bar_x + 64 * S, pad + 48 * S], fill=orange)
+    uni = cfg["university"]["name_ar"] if rtl else cfg["university"]["name"].upper()
+    Text(["Montserrat-SemiBold.ttf", "NotoNaskhArabic-Bold.ttf", "DejaVuSans-Bold.ttf"], 25 * S).draw(
+        d, (edge, pad - 6 * S), _visual(uni), (255, 255, 255, 235), al)
+    bar_x = edge - 72 * S if rtl else edge
+    d.rectangle([bar_x, pad + 34 * S, bar_x + 72 * S, pad + 39 * S], fill=orange)
+    y = pad + 58 * S
+    if label_txt:  # college (or discipline) chip in the theme colour
+        chip = Text(["Montserrat-Bold.ttf", "DejaVuSans-Bold.ttf"], 22 * S)
+        txt = label_txt.upper()
+        cw = chip.width(d, txt) + 30 * S
+        cx0 = edge - cw if rtl else edge
+        d.rounded_rectangle([cx0, y, cx0 + cw, y + 42 * S], radius=int(21 * S), fill=accent + (255,))
+        chip.draw(d, (cx0 + 15 * S, y + 8 * S), txt, ink)
+        y += 66 * S
+    else:
+        y += 14 * S
 
-    text_w = span - pad
+    text_w = int(W * S * 0.585) - pad
     title_fonts = (["NotoNaskhArabic-Bold.ttf", "Montserrat-Bold.ttf", "DejaVuSans-Bold.ttf"] if rtl else
                    ["Montserrat-Bold.ttf", "NotoNaskhArabic-Bold.ttf", "DejaVuSans-Bold.ttf"])
-    for size in (50, 46, 42, 38, 34):
+    bottom = H * S - pad - 98 * S          # leave room for venue and year
+    factor = 1.42 if rtl else 1.16
+    sizes = (64, 58, 52, 48, 44)
+    for size in sizes:
         tx = Text(title_fonts, size * S)
-        lines = _wrap(d, rec["title"], tx, text_w, 5)
-        if not lines[-1].endswith("…") or size == 34:
+        lh = int(size * factor * S)
+        max_lines = max(1, (bottom - y) // lh)
+        lines = _wrap(d, rec["title"], tx, text_w, max_lines)
+        if not lines[-1].endswith("…") or size == sizes[-1]:
             break
-    y = pad + 80 * S
-    lh = int(size * (1.5 if rtl else 1.22) * S)
     for ln in lines:
-        tx.draw(d, (edge, y), _visual(ln), (255, 255, 255), al)
+        tx.draw(d, (edge, y - (6 * S if rtl else 0)), _visual(ln), (255, 255, 255), al)
         y += lh
 
-    jt = Text(["Montserrat-Medium.ttf", "NotoNaskhArabic-Regular.ttf", "DejaVuSans.ttf"], 21 * S)
+    jt = Text(["Montserrat-Medium.ttf", "NotoNaskhArabic-Regular.ttf", "DejaVuSans.ttf"], 28 * S)
     venue = _wrap(d, rec["journal_display"] or rec["type_label"], jt, text_w, 1)[0]
-    jt.draw(d, (edge, H * S - pad - 36 * S), _visual(venue), (255, 255, 255, 215), al)
+    jt.draw(d, (edge, H * S - pad - 72 * S), _visual(venue), (255, 255, 255, 225), al)
     meta = " · ".join(x for x in [str(rec.get("year") or ""), rec["type_label"]] if x)
-    Text(["Montserrat-SemiBold.ttf", "DejaVuSans-Bold.ttf"], 17 * S).draw(d, (edge, H * S - pad), meta, orange, al)
+    Text(["Montserrat-Bold.ttf", "DejaVuSans-Bold.ttf"], 25 * S).draw(d, (edge, H * S - pad - 28 * S), meta,
+                                                                       orange, al)
     img.resize((W, H), Image.LANCZOS).save(path, "JPEG", quality=88)
 
 
@@ -685,8 +717,10 @@ def ensure_image(rec: dict, cfg: dict, state: dict, http) -> None:
             if img.get("kind") == "figure":
                 break
     if not (img.get("kind") == "figure" and out.exists()):
+        theme, label = cover_theme(rec, cfg)
         h = short_hash(rec["title"] + rec["journal_display"] + str(rec["year"]) + cfg["site"]["brand"]["primary"]
-                       + rec["type_label"])
+                       + rec["type_label"] + COVER_VERSION + theme + label
+                       + str((cfg["site"].get("cover_themes") or {}).get(theme, "")))
         if not out.exists() or img.get("kind") != "generated" or img.get("hash") != h:
             make_cover(rec, cfg, out)
         img.update(kind="generated", credit="Generated cover image", hash=h)
