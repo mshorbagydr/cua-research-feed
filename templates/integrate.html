@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "_head.html" %}
+<title>Add the research feed to another website · {{ uni.name }}</title>
+<style>
+  .guide{max-width:900px;padding-top:34px;padding-bottom:60px}
+  .guide h2{font-weight:600;font-size:24px;line-height:1.2;letter-spacing:-.03em;margin:40px 0 10px;padding-bottom:10px;border-bottom:2px solid var(--brand);display:inline-block}
+  .guide p,.guide li{font-size:16px;max-width:72ch}
+  pre{background:var(--ink);color:#f5f5f5;border-inline-start:3px solid var(--brand);padding:16px 18px;overflow:auto;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;position:relative}
+  .copyrow{display:flex;justify-content:flex-end;margin:-4px 0 18px}
+  table.opts{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff;border:1px solid var(--line)}
+  table.opts th,table.opts td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  .preview{background:#fff;border:1px dashed var(--line);padding:24px;margin-top:12px}
+  code{background:#ededed;padding:1px 5px;font-size:.92em}
+</style>
+</head>
+<body>
+{% include "_header.html" %}
+<main class="wrap guide">
+  <p class="eyebrow">For the web team</p>
+  <h1 style="font-weight:600;font-size:38px;line-height:1.1;letter-spacing:-.035em;margin:0">Add the research feed to another website</h1>
+  <p>The feed updates itself every night. Any page that shows it with one of the methods below stays current with no further work.</p>
+
+  <h2>1. Widget (recommended)</h2>
+  <p>Paste these two lines where the publications should appear, for example on a college page of the official website. The widget takes the host page’s font and does not clash with its styles.</p>
+  {% set snippet %}<div data-research-feed data-college="College of Dentistry" data-limit="6"></div>
+<script src="{{ base }}/assets/embed.js" async></script>{% endset %}
+  <pre>{{ snippet|forceescape }}</pre>
+  <div class="copyrow"><button class="btn ghost" data-copy="{{ snippet|forceescape }}">Copy code</button></div>
+  <table class="opts">
+    <tr><th>Setting</th><th>What it does</th></tr>
+    <tr><td><code>data-college</code></td><td>One college only. Names: {% for c, n in colleges if c != 'College not stated' %}<code>{{ c }}</code>{% if not loop.last %}, {% endif %}{% endfor %}.</td></tr>
+    <tr><td><code>data-discipline</code></td><td>One discipline only. Names: {% for d, n in disciplines %}<code>{{ d }}</code>{% if not loop.last %}, {% endif %}{% endfor %}.</td></tr>
+    <tr><td><code>data-language</code></td><td>One language only, e.g. <code>ar</code> for Arabic publications or <code>en</code>.</td></tr>
+    <tr><td><code>data-type</code></td><td>One publication type: {% for label, key, n in types %}<code>{{ key }}</code> ({{ label }}){% if not loop.last %}, {% endif %}{% endfor %}.</td></tr>
+    <tr><td><code>data-limit</code></td><td>How many papers to show (default 6, or <code>all</code>).</td></tr>
+    <tr><td><code>data-layout</code></td><td><code>grid</code> with pictures (default) or <code>list</code> for a compact list, e.g. in a sidebar.</td></tr>
+    <tr><td><code>data-filters</code></td><td><code>true</code> adds a search box and college and discipline menus.</td></tr>
+    <tr><td><code>data-accent</code></td><td>Colour of buttons and links. Leave it out to use the CUA orange.</td></tr>
+    <tr><td><code>data-heading</code></td><td>Heading text. Leave empty (<code>data-heading=""</code>) to hide it.</td></tr>
+  </table>
+  <p><b>Live preview</b> of the code above:</p>
+  <div class="preview"><div data-research-feed data-college="College of Dentistry" data-limit="6"></div></div>
+
+  <h2>2. Iframe</h2>
+  <p>For website systems that do not allow scripts. The same settings go in the address.</p>
+  {% set iframe %}<iframe src="{{ base }}/embed.html?filters=true&limit=all" title="Research publications" style="width:100%;height:900px;border:0" loading="lazy"></iframe>{% endset %}
+  <pre>{{ iframe|forceescape }}</pre>
+  <div class="copyrow"><button class="btn ghost" data-copy="{{ iframe|forceescape }}">Copy code</button></div>
+
+  <h2>3. Links to a filtered view</h2>
+  <p>The main page accepts filters in its address, so a college page can link straight to its own publications:</p>
+  <ul>
+  {% for c, n in colleges if c != 'College not stated' %}<li><a href="{{ base }}/?college={{ c|urlencode }}">{{ base }}/?college={{ c|urlencode }}</a></li>{% endfor %}
+  </ul>
+  <p>Other filters: <code>discipline</code>, <code>type</code>, <code>language</code>, <code>year</code>, <code>q</code> (search words), <code>oa=1</code> (free full text only), <code>review=1</code>.</p>
+
+  <h2>4. Data for developers</h2>
+  <ul>
+    <li><a href="{{ base }}/publications.json">publications.json</a>: every publication with citation, authors, colleges, disciplines, image and links. It can be read from any website.</li>
+    <li><a href="{{ base }}/feed.xml">feed.xml</a>: RSS feed of the 50 latest papers, for newsletters, Microsoft Teams or Slack channels and website news blocks.</li>
+  </ul>
+</main>
+<footer class="site-footer"><div class="wrap"><p>{{ uni.name }} research feed · updated {{ updated }} (UAE time)</p></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="{{ root }}assets/site.js"></script>
+<script src="{{ root }}assets/embed.js" async></script>
+</body>
+</html>

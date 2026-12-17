@@ -1,0 +1,11 @@
+{
+"finished_utc": "2026-12-17T05:39:29+00:00",
+"publications": 10,
+"sources": {
+"crossref": "fixtures",
+"openalex": "fixtures",
+"orcid": "fixtures",
+"pubmed": "fixtures",
+"sheet": "fixtures"
+}
+}

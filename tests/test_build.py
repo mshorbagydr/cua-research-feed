@@ -1,0 +1,197 @@
+"""Self-test. Run with:  python tests/test_build.py   (or python -m pytest tests)"""
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+FIX = ROOT / "tests" / "fixtures"
+sys.path.insert(0, str(ROOT / "scripts"))
+import build  # noqa: E402
+import merge as M  # noqa: E402
+import src_crossref  # noqa: E402
+import src_openalex  # noqa: E402
+import src_orcid  # noqa: E402
+import src_sheet  # noqa: E402
+from common import detect_lang, norm_doi, person, smart_title  # noqa: E402
+
+CFG = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8"))
+PAT = re.compile(CFG["university"]["affiliation_pattern"], re.I)
+AR = CFG["university"]["arabic_colleges"]
+INST = CFG["university"]["openalex_id"]
+
+
+def pubmed():
+    root = ET.parse(FIX / "pubmed.xml").getroot()
+    return {r["pmid"]: r for r in (build.parse_article(e) for e in root.findall("PubmedArticle"))}
+
+
+def openalex():
+    return [src_openalex.to_record(w, INST) for w in json.loads((FIX / "openalex.json").read_text())["results"]]
+
+
+def crossref():
+    return [src_crossref.to_record(i) for i in json.loads((FIX / "crossref.json").read_text())["items"]]
+
+
+# --------------------------------------------------------------------------- recognising the university
+def test_name_pattern():
+    yes = ["City University Ajman, Ajman, UAE", "College of Pharmacy, City University College of Ajman",
+           "City University, Ajman, UAE", "جامعة المدينة عجمان", "كلية المدينة الجامعية بعجمان"]
+    no = ["City University of London", "Ajman University, Ajman, UAE", "City University, Dhaka, Bangladesh"]
+    assert all(PAT.search(s) for s in yes)
+    assert not any(PAT.search(s) for s in no)
+
+
+def test_false_match_is_rejected():
+    xml = """<PubmedArticle><MedlineCitation><PMID>1</PMID><Article><Journal><Title>T</Title>
+      <JournalIssue><PubDate><Year>2026</Year></PubDate></JournalIssue></Journal><ArticleTitle>X</ArticleTitle>
+      <AuthorList>
+        <Author><LastName>A</LastName><AffiliationInfo><Affiliation>City University of London, UK.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>B</LastName><AffiliationInfo><Affiliation>Ajman University, Ajman, UAE.</Affiliation></AffiliationInfo></Author>
+      </AuthorList></Article></MedlineCitation><PubmedData/></PubmedArticle>"""
+    assert not M.mark_university(build.parse_article(ET.fromstring(xml)), PAT, AR)
+
+
+def test_pubmed_records_and_colleges():
+    recs = pubmed()
+    for r in recs.values():
+        assert M.mark_university(r, PAT, AR), r["pmid"]
+    r = recs["42813675"]
+    assert r["college_hint"] == ["College of Dentistry", "College of Humanities"]
+    assert [a["name"] for a in r["authors"] if a["home"]] == ["Majd M Masadeh", "Yassen Alfoteih", "Bayan Tiba"]
+    assert recs["43172700"]["type"] == "review"
+
+
+def test_arabic_college_name():
+    assert M.find_colleges("قسم إدارة الموارد البشرية، كلية إدارة الأعمال ، جامعة المدينة عجمان", AR) == \
+        ["College of Business"]
+
+
+# --------------------------------------------------------------------------- sources
+def test_openalex_parsing():
+    recs = {r["openalex"]: r for r in openalex()}
+    r = recs["W7214981538"]
+    assert r["pmid"] == "42813675" and r["pmcid"] == "PMC13641625" and r["doi"] == "10.1080/20565623.2026.2737234"
+    assert r["authors"][0]["inst_home"] and not r["authors"][1]["inst_home"]
+    z = recs["W4380201033"]
+    assert z["volume"] == "" and z["pages"] == ""            # OpenAlex "0" placeholders dropped
+    assert z["authors"][0]["name"] == "Mohamed Elbadawi"     # lower-case names capitalised
+    assert recs["W4407076432"]["pub_date"]["month"] == 0     # 1 January treated as year only
+    assert src_openalex.abstract_from_index({"world": [1], "Hello": [0]}) == "Hello world"
+
+
+def test_crossref_parsing():
+    a, b = crossref()
+    assert a["doi"] == "10.3390/oral6060163" and a["type"] == "article" and a["volume"] == "6"
+    assert "Schneiderian" in a["abstract"][0]["text"] and "<jats" not in a["abstract"][0]["html"]
+    assert b["type"] == "book-chapter" and b["journal"].startswith("AI-Driven Sustainability")
+    assert M.mark_university(b, PAT, AR)
+
+
+def test_language_detection():
+    assert detect_lang("دور التمكين النفسي في تحقيق", "ar") == "ar"
+    assert detect_lang("Adoption of AI in Talent Acquisition", "ar") == "en"   # English paper, Arabic journal
+    assert detect_lang("Effet du traitement", "fre") == "fr"
+
+
+def test_orcid_works_window():
+    data = {"group": [
+        {"work-summary": [{"put-code": 1, "title": {"title": {"value": "Inside the window"}}, "type": "journal-article",
+                           "publication-date": {"year": {"value": "2022"}}, "journal-title": {"value": "J"},
+                           "external-ids": {"external-id": [{"external-id-type": "doi",
+                                                             "external-id-value": "10.1/ABC"}]}}]},
+        {"work-summary": [{"put-code": 2, "title": {"title": {"value": "Before joining"}}, "type": "journal-article",
+                           "publication-date": {"year": {"value": "2012"}}}]}]}
+
+    class H:
+        def get(self, url, params=None, headers=None):
+            class R:
+                def json(self_inner):
+                    return data
+            return R()
+    info = {"given": "Sara", "family": "Khan", "windows": [[2019, 9999]], "college": "College of Law"}
+    out = src_orcid.works(H(), "0000-0001-2345-6789", info)
+    assert [r["title"] for r in out] == ["Inside the window"]
+    assert out[0]["doi"] == "10.1/abc" and out[0]["authors"][0]["home"] and out[0]["college_hint"] == ["College of Law"]
+
+
+def test_employment_window():
+    data = {"affiliation-group": [{"summaries": [{"employment-summary": {
+        "department-name": "College of Law", "start-date": {"year": {"value": "2019"}}, "end-date": None,
+        "organization": {"name": "City University Ajman",
+                         "disambiguated-organization": {"disambiguated-organization-identifier": "https://ror.org/00zb4qh40"}}}}]},
+        {"summaries": [{"employment-summary": {"organization": {"name": "Another University"},
+                                               "start-date": {"year": {"value": "2010"}}}}]}]}
+
+    class H:
+        def get(self, url, params=None, headers=None):
+            class R:
+                def json(self_inner):
+                    return data
+            return R()
+    windows, college = src_orcid.employment_windows(H(), "x", PAT, "https://ror.org/00zb4qh40")
+    assert windows == [[2019, 9999]] and college == "College of Law"
+
+
+def test_sheet_parsing():
+    csv_text = ("Timestamp,Email address,Title of the work,All authors,CUA authors,College,Journal or publisher,Year,"
+                "DOI,Language,Type of work,Approved\n"
+                '1/1/2026,a@b.c,"عنوان البحث",سارة خان; أحمد علي,سارة خان,College of Law,مجلة,2025,,Arabic,Journal article,yes\n'
+                "1/1/2026,a@b.c,Not yet checked,X Y,X Y,College of Media,J,2025,,English,Book chapter,\n")
+    recs = src_sheet.parse(csv_text, require_approval=True)
+    assert len(recs) == 1 and recs[0]["language"] == "ar" and recs[0]["pub_date"]["year"] == 2025
+    assert [a["home"] for a in recs[0]["authors"]] == [True, False]
+
+
+# --------------------------------------------------------------------------- merging
+def test_merge_pubmed_with_openalex():
+    recs = list(pubmed().values()) + openalex() + crossref()
+    for r in recs:
+        M.mark_university(r, PAT, AR)
+    merged = [M.merge_group(g) for g in M.cluster(recs)]
+    assert len(merged) == 10                                   # 12 records, 2 duplicates
+    m = next(x for x in merged if x["doi"] == "10.1080/20565623.2026.2737234")
+    assert m["sources"] == ["PubMed", "OpenAlex"]
+    assert len(m["abstract"]) == 6                             # PubMed's structured abstract kept
+    assert m["cited_by"] == 1 and m["pmcid"] == "PMC13641625"
+    tmd = next(x for x in merged if x["doi"] == "10.1055/s-0046-1829993")
+    assert tmd["type"] == "review" and any(a["home"] for a in tmd["authors"])
+
+
+def test_orcid_only_work_keeps_its_author():
+    r = build.parse_article  # noqa
+    orc = {"source": "ORCID", "doi": "10.1/x", "pmid": "", "openalex": "", "title": "Arabic local journal paper",
+           "pub_date": {"year": 2024, "month": 0, "day": 0}, "authors": [dict(person("Sara", "Khan"), home=True)],
+           "investigators": [], "type": "article", "language": "", "keywords": [], "mesh": [], "pub_types": [],
+           "topic": {}, "abstract": [], "title_html": "", "college_hint": ["College of Law"], "home_keys": []}
+    M.mark_university(orc, PAT, AR)
+    m = M.merge_group([orc])
+    assert m["authors"][0]["home"] and m["college_hint"] == ["College of Law"]
+
+
+# --------------------------------------------------------------------------- helpers and images
+def test_helpers():
+    assert smart_title("Future science OA") == "Future Science OA"
+    assert norm_doi("https://doi.org/10.1055/S-0046-1829993") == "10.1055/s-0046-1829993"
+    assert person("", "الدرباشي خالد")["short"] == "الدرباشي خالد"
+
+
+def test_cover_images(tmp=Path("/tmp")):
+    from PIL import Image
+    for title, lang in (("Aβ42 and GSK-3β: a dual-target study", "en"), ("دور التمكين النفسي في تحقيق", "ar")):
+        rec = {"title": title, "journal_display": "Journal", "type_label": "Journal article", "year": 2026,
+               "slug": title[:5], "is_rtl": lang == "ar"}
+        out = tmp / f"cover_{lang}.jpg"
+        build.make_cover(rec, CFG, out)
+        assert Image.open(out).size == (1200, 630)
+
+
+if __name__ == "__main__":
+    for name, fn in list(globals().items()):
+        if name.startswith("test_"):
+            fn()
+            print("ok ", name)

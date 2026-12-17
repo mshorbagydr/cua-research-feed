@@ -1,0 +1,7 @@
+_site/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Local only: chat record, original zip, previews
+docs/

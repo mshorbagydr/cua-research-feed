@@ -1,0 +1,76 @@
+# CUA Research Outcome Page
+
+A self-updating web page that lists research published by City University Ajman (CUA) faculty.
+Every night a GitHub Actions job collects new publications, merges duplicates and rebuilds a static
+site on GitHub Pages, with no one touching it. The official CUA website will embed it later.
+
+Started in a claude.ai chat on 16 Dec 2026. The full record of that chat, with every decision and
+finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
+
+## What has been decided
+- **University:** City University Ajman (switched from GMU). ROR ID `00zb4qh40`. The name and
+  former/Arabic names live in one settings file (`config.yml`).
+- **Sources:** PubMed + OpenAlex (backbone, needs a free API key) + Crossref + ORCID (CUA staff found
+  automatically by affiliation) + a Google Form for faculty to submit missing work (mainly Arabic).
+  Arabic subscription databases (Dar Almandumah, e-Marefa, Al Manhal, ARCIF), Scopus/WoS and Google
+  Scholar are **not** automatic feeds: manual checks only.
+- **Duplicates** merged across sources by DOI / PMID, keeping the best details from each.
+- **CUA author check** per author affiliation, English or Arabic, incl. former names; reject
+  look-alikes like "City University of London".
+- **Each paper:** title, abstract, authors (CUA highlighted), full citation, DOI/PMID/PMCID, figure
+  (open-licence only) or generated branded cover, Read on PubMed, Share on LinkedIn, Copy LinkedIn
+  post, RIS/BibTeX, its own page with LinkedIn preview tags.
+- **Filters:** college (six official colleges), discipline, publication type, language, year, free
+  full text, reviews; sort incl. "most cited". "New" badge, per-year chart, headline counts.
+- **Arabic:** language detected from the title's script (OpenAlex mislabels some); RTL display in a
+  proper Arabic typeface, also on cover images.
+- **Branding from cu.ac.ae:** orange `#f17c0e`, charcoal `#1f1f1f`, CUA greys, Montserrat, square
+  corners, thin orange rules, white header. Official logo downloaded on first run.
+- **Embedding:** widget (script), iframe, filtered links (`?college=...`), JSON + RSS feeds. May move
+  to research.cu.ac.ae later.
+- **Reliability:** a failed source keeps its previous results; if all fail, GitHub e-mails and the
+  old site stays up.
+
+## Code layout
+- `config.yml`: the only file normally edited (names, ROR/OpenAlex IDs, affiliation regex, brand
+  colours, colleges + discipline regexes, sources on/off, ORCID include/exclude, fetch limits,
+  `base_url`, `contact_email`).
+- `scripts/build.py`: nightly entry point (collect → merge → images → site into `_site/`).
+  `scripts/src_{pubmed,openalex,crossref,orcid,sheet}.py`: one per source. `scripts/merge.py`:
+  CUA-author recognition and de-duplication. `scripts/common.py`: shared helpers.
+- `templates/` (Jinja2) and `assets/` (site.css, site.js, embed.js widget, fonts).
+- `data/`: state kept between nights (caches, images, first-seen dates, logo); committed by the
+  workflow. `data/submissions.csv` = pre-approved manual entries.
+- `tests/test_build.py` (14 offline tests) with real sample records in `tests/fixtures/`.
+- `.github/workflows/nightly.yml`: cron 22:17 UTC (02:17 UAE), also on manual run and on pushes to
+  config/templates/assets/scripts; deploys to GitHub Pages (Python 3.12 there).
+- `README.md`: user-facing guide, including the "Tonight" go-live steps and the Google Form setup.
+- `docs/`: `chat-history.md` (origin chat), `original/cua-research-feed.zip` (as delivered),
+  `previews/`.
+
+## Running locally (this Mac)
+- A virtualenv is at `.venv/` (git-ignored); the Mac's Python is 3.9.6, GitHub uses 3.12.
+- Tests: `.venv/bin/python tests/test_build.py`
+- Offline build from fixtures: `.venv/bin/python scripts/build.py --fixtures`
+- Live build: `OPENALEX_API_KEY=... .venv/bin/python scripts/build.py`
+- Preview: `.venv/bin/python -m http.server 8417 --bind 127.0.0.1 --directory _site`, then open
+  http://127.0.0.1:8417/. Start it from the shell: the app's preview launcher is blocked by macOS
+  privacy rules for this Documents folder.
+
+## Where it stands (17 Dec 2026)
+- Moved from the chat into this folder. On this Mac: all 14 tests pass and the fixture build works
+  (12 records → 10 publications; branding, filters and Arabic render correctly).
+- **Never run against the live services yet**: the first live/nightly run is the real test.
+- ORCID reader is the least tested part. ORCID profiles without a CUA start date count all works.
+- Not yet a git repository; no GitHub repo yet. `config.yml` still has placeholders for `base_url`
+  and `contact_email`.
+
+## Next steps
+1. Get a free OpenAlex API key and the Research Office contact e-mail; set `contact_email`.
+2. Optional: live build on this Mac to check real data before going public.
+3. Create the GitHub repo `cua-research-feed` (public, preferably a Research Office account); the
+   user signs in to GitHub themselves. Push from here with git.
+4. On GitHub: Pages source = GitHub Actions; workflow permissions = read and write; secret
+   `OPENALEX_API_KEY` (optional `NCBI_API_KEY`); set `base_url`; Run workflow.
+5. Check the first results (ORCID accuracy, Arabic detection, college assignment).
+6. Later: faculty Google Form, embed on cu.ac.ae, custom domain research.cu.ac.ae.

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="{{ 'ar' if r.is_rtl else 'en' }}">
+<head>
+{% include "_head.html" %}
+<title>{{ r.title }} · {{ uni.name }}</title>
+{% set desc = (r.abstract_text[:240] ~ ('…' if r.abstract_text|length > 240 else '')) if r.abstract_text else r.citation %}
+<meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ r.page_url }}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ r.title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ r.page_url }}">
+<meta property="og:image" content="{{ r.image_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="{{ r.title }}">
+{% for a in r.authors %}<meta name="citation_author" content="{{ a.name }}">
+{% endfor %}<meta name="citation_journal_title" content="{{ r.journal_display }}">
+<meta name="citation_publication_date" content="{{ r.sort_key|replace('-', '/') }}">
+{% if r.volume %}<meta name="citation_volume" content="{{ r.volume }}">{% endif %}
+{% if r.doi %}<meta name="citation_doi" content="{{ r.doi }}">{% endif %}
+{% if r.pmid %}<meta name="citation_pmid" content="{{ r.pmid }}">{% endif %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": r.title, "name": r.title,
+  "author": r.authors|map(attribute='name')|list, "isPartOf": {"@type": "Periodical", "name": r.journal_display},
+  "datePublished": r.sort_key, "inLanguage": r.language, "image": r.image_url,
+  "identifier": (["PMID:" ~ r.pmid] if r.pmid else []) + (["doi:" ~ r.doi] if r.doi else []),
+  "sameAs": r.read_url, "sourceOrganization": {"@type": "CollegeOrUniversity", "name": uni.name}
+}|tojson }}</script>
+</head>
+<body class="article-page">
+{% include "_header.html" %}
+
+<main class="wrap article">
+  <div class="art-main">
+    <a class="crumb" href="{{ root }}" dir="ltr">← All publications</a>
+    <p class="kicker" style="margin-top:22px" dir="ltr">{{ r.type_label }} · {{ r.discipline_list|join(' · ') }}</p>
+    <h1{% if r.is_rtl %} class="rtl" dir="rtl"{% endif %}>{{ r.title_html|safe }}</h1>
+    <p class="cite big" dir="{{ 'rtl' if r.is_rtl else 'ltr' }}"><em><bdi>{{ r.journal_display }}</bdi></em> · {{ r.date_label }}{% if r.volume %} · Vol. {{ r.volume }}{% if r.issue %}({{ r.issue }}){% endif %}{% endif %}{% if r.pages %} · pp. {{ r.pages }}{% endif %}</p>
+
+    <section class="authors-full" dir="ltr">
+      <h2>Authors</h2>
+      <ol>
+      {% for a in r.authors %}
+        <li class="{{ 'home' if a.home }}" dir="auto">{{ a.name }}{% if a.orcid %} <a class="orcid" href="https://orcid.org/{{ a.orcid }}" target="_blank" rel="noopener" title="ORCID {{ a.orcid }}">iD</a>{% endif %}
+          {% if a.home %}{% for af in a.affiliations %}<span class="aff" dir="auto">{{ af }}</span>{% endfor %}{% endif %}</li>
+      {% endfor %}
+      </ol>
+      {% set inv = r.investigators|selectattr('home')|list %}
+      {% if inv %}<p class="note">{{ uni.short_name }} collaborators in the study group: {{ inv|map(attribute='name')|join(', ') }}.</p>{% endif %}
+    </section>
+
+    {% if r.abstract %}
+    <section class="abstract{{ ' rtl' if r.is_rtl and r.abstract_text and r.abstract_text[:60]|regex_arabic }}">
+      <h2 dir="ltr">Abstract</h2>
+      {% for s in r.abstract %}{% if s.label %}<h3>{{ s.label }}</h3>{% endif %}<p dir="auto">{{ s.html|safe }}</p>{% endfor %}
+    </section>
+    {% endif %}
+
+    {% if r.keywords or r.mesh %}
+    <section class="terms" dir="ltr">
+      <h2>Keywords</h2>
+      <ul class="tags">{% for k in (r.keywords or r.mesh) %}<li dir="auto">{{ k }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="art-side" dir="ltr">
+    <figure class="art-figure">
+      <img src="{{ root }}images/{{ r.image.file }}" alt="{{ 'Figure from the article' if r.image.kind == 'figure' else 'Cover image' }}" width="1200" height="630">
+      <figcaption>{{ r.image.credit }}</figcaption>
+    </figure>
+
+    <div class="actions stack">
+      {% if r.pubmed_url %}<a class="btn primary" href="{{ r.pubmed_url }}" target="_blank" rel="noopener">Read on PubMed</a>{% endif %}
+      {% if r.free_url %}<a class="btn {{ 'primary' if not r.pubmed_url }}" href="{{ r.free_url }}" target="_blank" rel="noopener">Free full text</a>{% endif %}
+      {% if r.doi_url %}<a class="btn {{ 'primary' if not r.pubmed_url and not r.free_url }}" href="{{ r.doi_url }}" target="_blank" rel="noopener">Publisher’s page (DOI)</a>
+      {% elif not r.pubmed_url and r.read_url %}<a class="btn primary" href="{{ r.read_url }}" target="_blank" rel="noopener">Read</a>{% endif %}
+      <a class="btn li" href="{{ r.linkedin }}" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 3V21H9z"/></svg>
+        Share on LinkedIn</a>
+      <button class="btn quiet" type="button" data-copy="{{ r.post_text }}" data-msg="Post text copied — paste it into LinkedIn">Copy LinkedIn post text</button>
+    </div>
+
+    <table class="ids">
+      <tr><th>Type</th><td>{{ r.type_label }}</td></tr>
+      <tr><th>{{ 'Journal' if r.type in ('article','review') else 'Published in' }}</th><td dir="auto">{{ r.journal_display or '—' }}</td></tr>
+      {% if r.publisher %}<tr><th>Publisher</th><td>{{ r.publisher }}</td></tr>{% endif %}
+      <tr><th>Published</th><td>{{ r.date_label }}{% if r.status == 'aheadofprint' %} (online ahead of print){% endif %}</td></tr>
+      {% if r.volume %}<tr><th>Volume</th><td>{{ r.volume }}</td></tr>{% endif %}
+      {% if r.issue %}<tr><th>Issue</th><td>{{ r.issue }}</td></tr>{% endif %}
+      {% if r.pages %}<tr><th>Pages</th><td>{{ r.pages }}</td></tr>{% endif %}
+      {% if r.doi %}<tr><th>DOI</th><td><a href="{{ r.doi_url }}" target="_blank" rel="noopener">{{ r.doi }}</a></td></tr>{% endif %}
+      {% if r.pmid %}<tr><th>PMID</th><td><a href="{{ r.pubmed_url }}" target="_blank" rel="noopener">{{ r.pmid }}</a></td></tr>{% endif %}
+      {% if r.pmcid %}<tr><th>PMCID</th><td><a href="{{ r.pmc_url }}" target="_blank" rel="noopener">{{ r.pmcid }}</a></td></tr>{% endif %}
+      {% if r.issn %}<tr><th>ISSN</th><td>{{ r.issn }}</td></tr>{% endif %}
+      <tr><th>Language</th><td>{{ r.lang_label }}</td></tr>
+      {% if r.cited_by is not none %}<tr><th>Cited by</th><td>{{ r.cited_by }} <span style="color:var(--grey-400);font-weight:400">(OpenAlex/Crossref)</span></td></tr>{% endif %}
+      <tr><th>College</th><td>{{ r.college_list|join(', ') }}</td></tr>
+      <tr><th>Found in</th><td><ul class="sources">{% for s in r.sources %}<li>{{ s }}</li>{% endfor %}</ul></td></tr>
+    </table>
+
+    <div class="citebox">
+      <h2>Cite</h2>
+      <p>{{ r.full_citation }}</p>
+      <div class="actions">
+        <button class="btn quiet" type="button" data-copy="{{ r.full_citation }}" data-msg="Citation copied">Copy</button>
+        <a class="btn quiet" href="cite.ris" download="{{ r.slug }}.ris">RIS</a>
+        <a class="btn quiet" href="cite.bib" download="{{ r.slug }}.bib">BibTeX</a>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>Record compiled from {{ r.sources|join(', ') }}; refreshed {{ updated }} (UAE time). <a href="{{ root }}">More research from {{ uni.name }}</a></p></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="{{ root }}assets/site.js"></script>
+</body>
+</html>

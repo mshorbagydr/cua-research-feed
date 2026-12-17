@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "_head.html" %}
+<title>{{ site.title }}</title>
+<meta name="description" content="{{ site.tagline }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ site.title }}">
+<meta property="og:description" content="{{ site.tagline }}">
+<meta property="og:url" content="{{ base }}/">
+{% if recs %}<meta property="og:image" content="{{ recs[0].image_url }}">{% endif %}
+</head>
+<body>
+{% include "_header.html" %}
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">{{ uni.name }} · Research</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lede">{{ site.tagline }}</p>
+      <dl class="stats">
+        <div><dt>Publications</dt><dd>{{ stats.total }}</dd></div>
+        <div><dt>In {{ this_year }}</dt><dd>{{ stats.this_year }}</dd></div>
+        <div><dt>{{ uni.short_name }} authors</dt><dd>{{ stats.authors }}</dd></div>
+        <div><dt>Free full text</dt><dd>{{ stats.open_access }}</dd></div>
+        <div><dt>Languages</dt><dd>{{ stats.languages }}</dd></div>
+      </dl>
+    </div>
+    {% if year_bars %}
+    <figure class="yearchart" aria-label="Publications per year">
+      <figcaption>Publications per year · select a year to filter</figcaption>
+      <div class="bars">
+        {% for b in year_bars %}
+        <button class="bar" type="button" data-year="{{ b.year }}" title="Show {{ b.year }} ({{ b.n }})">
+          <span class="n">{{ b.n }}</span><span class="col" style="height:{{ [b.pct, 4]|max }}%"></span><span class="y">{{ b.year }}</span>
+        </button>
+        {% endfor %}
+      </div>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="filters">
+      <label class="search"><span class="sr">Search</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search titles, authors, journals, keywords…" autocomplete="off">
+      </label>
+      <label class="field"><span>College</span>
+        <select id="f-college"><option value="">All colleges</option>
+          {% for c, n in colleges %}<option value="{{ c }}">{{ c }} ({{ n }})</option>{% endfor %}</select></label>
+      <label class="field"><span>Discipline</span>
+        <select id="f-discipline"><option value="">All disciplines</option>
+          {% for d, n in disciplines %}<option value="{{ d }}">{{ d }} ({{ n }})</option>{% endfor %}</select></label>
+      <label class="field"><span>Type</span>
+        <select id="f-type"><option value="">All types</option>
+          {% for label, key, n in types %}<option value="{{ key }}">{{ label }} ({{ n }})</option>{% endfor %}</select></label>
+      <label class="field"><span>Language</span>
+        <select id="f-lang"><option value="">All languages</option>
+          {% for label, key, n in languages %}<option value="{{ key }}">{{ label }} ({{ n }})</option>{% endfor %}</select></label>
+      <label class="field"><span>Year</span>
+        <select id="f-year"><option value="">All years</option>
+          {% for y in years %}<option value="{{ y }}">{{ y }}</option>{% endfor %}</select></label>
+      <label class="field"><span>Sort</span>
+        <select id="f-sort"><option value="new">Newest first</option><option value="old">Oldest first</option>
+          <option value="cited">Most cited</option><option value="journal">Journal A–Z</option></select></label>
+    </div>
+    <div class="chips-row">
+      <div class="chips" aria-label="Disciplines">
+        {% for d, n in disciplines %}<button type="button" class="chip" data-discipline="{{ d }}">{{ d }}<span>{{ n }}</span></button>{% endfor %}
+      </div>
+      <div class="toggles">
+        <label class="toggle"><input type="checkbox" id="f-oa"> Free full text</label>
+        <label class="toggle"><input type="checkbox" id="f-review"> Reviews only</label>
+        <span class="count" id="count" aria-live="polite"></span>
+        <button type="button" class="linkish" id="reset" hidden>Clear filters</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid">
+  {% for r in recs %}
+    <article class="card" id="{{ r.slug }}"
+      data-colleges="{{ r.slug_colleges }}" data-disciplines="{{ r.slug_disciplines }}" data-type="{{ r.type }}"
+      data-lang="{{ r.language }}" data-year="{{ r.year }}" data-oa="{{ 1 if r.open_access else 0 }}"
+      data-review="{{ 1 if r.is_review else 0 }}" data-date="{{ r.sort_key }}" data-cited="{{ r.cited_by or 0 }}"
+      data-journal="{{ r.journal_display|lower }}"
+      data-text="{{ (r.title ~ ' ' ~ (r.authors|map(attribute='name')|join(' ')) ~ ' ' ~ r.journal_display ~ ' ' ~ r.keywords|join(' ') ~ ' ' ~ r.mesh|join(' ') ~ ' ' ~ (r.pmid or '') ~ ' ' ~ r.doi)|lower }}">
+      <a class="thumb" href="{{ r.page_path }}" tabindex="-1" aria-hidden="true">
+        <img src="images/{{ r.image.file }}" alt="" loading="lazy" width="1200" height="630">
+        <span class="badges">
+          {% if r.is_new %}<span class="badge new">New</span>{% endif %}
+          {% if r.open_access %}<span class="badge oa">Free full text</span>{% endif %}
+          {% if r.language != 'en' %}<span class="badge">{{ 'العربية' if r.language == 'ar' else r.lang_label }}</span>{% endif %}
+        </span>
+      </a>
+      <div class="body">
+        <p class="kicker">{{ r.type_label }} · {{ r.discipline_list[:2]|join(' · ') }}</p>
+        <h2{% if r.is_rtl %} class="rtl" dir="rtl" lang="ar"{% endif %}><a href="{{ r.page_path }}">{{ r.title_html|safe }}</a></h2>
+        <p class="authors" dir="{{ 'rtl' if r.is_rtl else 'ltr' }}">
+          {%- for a in r.author_display -%}
+            {%- if a.gap %}<span class="gap">…</span>{% else %}<bdi class="{{ 'home' if a.home }}">{{ a.name }}</bdi>{%- endif -%}
+            {%- if not loop.last %}, {% endif -%}
+          {%- endfor -%}
+          {%- if r.authors_hidden %} <span class="more">+{{ r.authors_hidden }} more</span>{% endif %}
+        </p>
+        <p class="meta" dir="{{ 'rtl' if r.is_rtl else 'ltr' }}"><em><bdi>{{ r.journal_display or r.type_label }}</bdi></em><span class="sep">|</span><bdi>{{ r.date_label }}</bdi>{% if r.volume %}<span class="sep">|</span>Vol. {{ r.volume }}{% if r.issue %}({{ r.issue }}){% endif %}{% if r.pages %}: {{ r.pages }}{% endif %}{% elif r.pages %}<span class="sep">|</span>pp. {{ r.pages }}{% endif %}{% if r.cited_by %}<span class="sep">|</span>Cited {{ r.cited_by }}×{% endif %}</p>
+        <p class="meta">{{ r.college_list|join(' · ') }}</p>
+        {% if r.abstract %}
+        <details class="abs"{% if r.is_rtl %} dir="auto"{% endif %}>
+          <summary>Abstract</summary>
+          {% for s in r.abstract %}<p dir="auto">{% if s.label %}<b>{{ s.label }}.</b> {% endif %}{{ s.html|safe }}</p>{% endfor %}
+        </details>
+        {% endif %}
+        <div class="actions">
+          {% if r.pubmed_url %}<a class="btn primary" href="{{ r.pubmed_url }}" target="_blank" rel="noopener">PubMed</a>
+          {% else %}<a class="btn primary" href="{{ r.read_url }}" target="_blank" rel="noopener">Read</a>{% endif %}
+          {% if r.pubmed_url and r.doi_url %}<a class="btn quiet" href="{{ r.doi_url }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+          <a class="btn li" href="{{ r.linkedin }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 3V21H9z"/></svg>Share</a>
+          <button class="btn quiet" type="button" data-copy="{{ r.full_citation }}" data-msg="Citation copied">Cite</button>
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  <p class="empty" id="empty" hidden>No publications match these filters.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Publications by {{ uni.name }} authors are collected automatically every night from PubMed, OpenAlex, Crossref and ORCID, together with entries submitted by faculty. Last updated {{ updated }} (UAE time). Pictures are figures from open-access articles under Creative Commons licences; otherwise a cover is generated. Spotted a missing or incorrect entry? Tell the Research Office.</p>
+    <div class="links"><a href="feed.xml">RSS</a><a href="publications.json">Data (JSON)</a><a href="integrate.html">Add to a website</a>{% if site.official_site %}<a href="{{ site.official_site }}">cu.ac.ae</a>{% endif %}</div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} (embedded)</title>
+<link rel="stylesheet" href="assets/site.css">
+<style>html,body{margin:0;padding:0;background:transparent;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}</style>
+</head>
+<body>
+<div id="feed" data-research-feed></div>
+<script>
+  // Settings come from the address, e.g. embed.html?college=College%20of%20Dentistry&limit=6&filters=true
+  var p = new URLSearchParams(location.search), el = document.getElementById("feed");
+  ["college", "discipline", "language", "type", "limit", "layout", "filters", "accent", "heading"].forEach(function (k) {
+    if (p.has(k)) el.setAttribute("data-" + k, p.get(k));
+  });
+</script>
+<script src="assets/embed.js"></script>
+</body>
+</html>

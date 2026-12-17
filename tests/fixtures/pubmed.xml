@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Four real City University Ajman records, transcribed from PubMed (efetch) on 16 Dec 2026, for offline testing. -->
+<PubmedArticleSet>
+<PubmedArticle>
+  <MedlineCitation Status="PubMed-not-MEDLINE" Owner="NLM">
+    <PMID Version="1">43168623</PMID>
+    <Article PubModel="Electronic-eCollection">
+      <Journal>
+        <ISSN IssnType="Electronic">1664-1078</ISSN>
+        <JournalIssue CitedMedium="Print"><Volume>17</Volume><PubDate><Year>2026</Year></PubDate></JournalIssue>
+        <Title>Frontiers in psychology</Title>
+        <ISOAbbreviation>Front Psychol</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>Parental emotional expressivity, bullying, and abnormal eating behavior: a parallel serial mediation model examining the role of social comparison across adolescence.</ArticleTitle>
+      <Pagination><StartPage>2019636</StartPage><MedlinePgn>2019636</MedlinePgn></Pagination>
+      <ELocationID EIdType="doi" ValidYN="Y">10.3389/fpsyg.2026.2019636</ELocationID>
+      <Abstract>
+        <AbstractText>Bullying and cyberbullying continue to raise considerable concerns about adolescent mental health and behavioral outcomes. The present study examined the associations among parental emotional expressivity, peer bullying, cyberbullying, social comparison, and abnormal eating behaviors in adolescents. A correlational research design was employed with a sample of 500 adolescents (Mean age = 16.28 years; SD = 0.45) recruited from secondary schools in Lahore, Pakistan. A parallel-serial mediation model was tested using observed-variable path analysis in AMOS, in which positive and negative parental emotional expressivity were entered simultaneously as predictors, peer bullying and cyberbullying as parallel mediators, social comparison as a serial mediator, and abnormal eating behavior as the outcome. Results indicated that positive parental emotional expressivity was negatively associated with peer bullying, cyberbullying, and abnormal eating behaviors, whereas negative parental emotional expressivity showed positive associations with these outcomes. Parallel-serial mediation analysis revealed significant indirect associations of both positive and negative parental emotional expressivity with abnormal eating behavior through peer bullying and cyberbullying, with social comparison operating as a serial mediator. The specific indirect effects through peer bullying and through cyberbullying were small and of similar magnitude, whereas the direct association between parental emotional expressivity and abnormal eating behavior was considerably larger and remained significant, indicating partial mediation. These findings suggest that positive parental emotional expressivity is associated with lower levels of offline and online victimization and abnormal eating behaviors, whereas negative parental emotional expressivity shows the opposite pattern of associations. Social comparison emerged as a significant indirect pathway linking bullying with abnormal eating behavior; however, given the correlational design, this pathway should be interpreted as associative rather than causal. Given the modest effect sizes, the findings tentatively suggest that the family emotional climate may be the most promising target for future intervention research, with bullying prevention and attention to maladaptive social comparison as complementary rather than primary components.</AbstractText>
+      </Abstract>
+      <AuthorList CompleteYN="Y">
+        <Author><LastName>Joma</LastName><ForeName>A</ForeName><Initials>A</Initials><AffiliationInfo><Affiliation>Department of Psychology, College of Arts and Humanities, A'Sharqiyah University, Ibra, Oman.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Arshad</LastName><ForeName>A</ForeName><Initials>A</Initials><AffiliationInfo><Affiliation>Riphah Institute of Clinical and Professional Psychology, Riphah International University, Lahore, Pakistan.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Al-Harbi</LastName><ForeName>FH</ForeName><Initials>FH</Initials><AffiliationInfo><Affiliation>Department of Psychology, Unaizah Private Colleges, Unaizah, Saudi Arabia.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Alrabeei</LastName><ForeName>MM</ForeName><Initials>MM</Initials><AffiliationInfo><Affiliation>College of Humanities, City University Ajman, Ajman, United Arab Emirates.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Abuhelou</LastName><ForeName>N</ForeName><Initials>N</Initials><AffiliationInfo><Affiliation>College of Humanities, City University Ajman, Ajman, United Arab Emirates.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Arickswamy</LastName><ForeName>L</ForeName><Initials>L</Initials><AffiliationInfo><Affiliation>School of Humanities, Arts and Applied Sciences, Amity University, Dubai, United Arab Emirates.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Hassan</LastName><ForeName>K</ForeName><Initials>K</Initials><AffiliationInfo><Affiliation>Faculty of Social Sciences and Humanities, Riphah International University, Lahore, Pakistan.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Elshaikh</LastName><ForeName>RH</ForeName><Initials>RH</Initials><AffiliationInfo><Affiliation>College of Health and Applied Sciences, A'Sharqiyah University, Ibra, Oman.</Affiliation></AffiliationInfo></Author>
+      </AuthorList>
+      <Language>eng</Language>
+      <PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2026</Year><Month>11</Month><Day>26</Day></ArticleDate>
+    </Article>
+    <MedlineJournalInfo><MedlineTA>Front Psychol</MedlineTA></MedlineJournalInfo>
+  </MedlineCitation>
+  <PubmedData>
+    <History><PubMedPubDate PubStatus="entrez"><Year>2026</Year><Month>12</Month><Day>11</Day></PubMedPubDate></History>
+    <PublicationStatus>epublish</PublicationStatus>
+    <ArticleIdList>
+      <ArticleId IdType="pubmed">43168623</ArticleId>
+      <ArticleId IdType="pmc">PMC13851523</ArticleId>
+      <ArticleId IdType="doi">10.3389/fpsyg.2026.2019636</ArticleId>
+    </ArticleIdList>
+  </PubmedData>
+</PubmedArticle>
+
+<PubmedArticle>
+  <MedlineCitation Status="PubMed-not-MEDLINE" Owner="NLM">
+    <PMID Version="1">42813675</PMID>
+    <Article PubModel="Print-Electronic">
+      <Journal>
+        <ISSN IssnType="Electronic">2056-5623</ISSN>
+        <JournalIssue CitedMedium="Internet"><Volume>12</Volume><Issue>1</Issue><PubDate><Year>2026</Year><Month>Dec</Month></PubDate></JournalIssue>
+        <Title>Future science OA</Title>
+        <ISOAbbreviation>Future Sci OA</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>Development and evaluation of a culturally tailored animated educational video to improve antibiotic knowledge, attitudes, and practices among Jordanian adolescents: a quasi-experimental study.</ArticleTitle>
+      <Pagination><StartPage>2737234</StartPage><MedlinePgn>2737234</MedlinePgn></Pagination>
+      <ELocationID EIdType="doi" ValidYN="Y">10.1080/20565623.2026.2737234</ELocationID>
+      <Abstract>
+        <AbstractText Label="BACKGROUND" NlmCategory="BACKGROUND">antimicrobial resistance (AMR) has emerged as a major global health concern, with antibiotic misuse and overuse being major contributing factors, particularly among adolescents. It has become essential to address this problem through educational interventions to foster responsible behavior during early life.</AbstractText>
+        <AbstractText Label="OBJECTIVE" NlmCategory="OBJECTIVE">The primary objective of this study was to develop and assess the effectiveness of an educational video on antimicrobial resistance in enhancing knowledge, attitude, and practice (KAP) among secondary school students.</AbstractText>
+        <AbstractText Label="METHODS" NlmCategory="METHODS">A quasi-experimental pretest-posttest study design was employed for this study. A sample of 133 secondary school students was selected from Jordan. A structured questionnaire was administered to assess knowledge, attitude, practice, preference for alternative medicine, and awareness/educational exposure. An educational video on antimicrobial resistance was developed and implemented as an intervention. To assess pre-post differences, a paired t-test was performed, and to control for confounding variables, a General Linear Model (GLM) analysis was conducted. To assess the associations among knowledge, attitude, and practice, correlation analysis was performed.</AbstractText>
+        <AbstractText Label="RESULTS" NlmCategory="RESULTS">Following implementation of the educational video, there were significant improvements in all knowledge, attitude, and practice domains. Knowledge improved significantly from a pretest mean of 3.56 (SD = 1.91) to a posttest mean of 6.59 (SD = 2.06) on a 9-point scale. The improvement was significant at p &lt; 0.001, with a large effect size of 1.17. Attitude and practice also improved significantly, with large effect sizes. GLM analysis revealed that this improvement was significant even after adjustment for baseline confounders. Furthermore, correlation analysis revealed a positive correlation among knowledge, attitude, and practice, indicating a positive internal consistency for knowledge, attitude, and practice.</AbstractText>
+        <AbstractText Label="DISCUSSION" NlmCategory="CONCLUSIONS">The observed improvements suggest that culturally tailored animated educational interventions may be a useful approach for supporting adolescents' understanding, attitudes, and reported practices related to antibiotic use and antimicrobial resistance.</AbstractText>
+        <AbstractText Label="CONCLUSION" NlmCategory="CONCLUSIONS">Exposure to the culturally tailored video-based educational intervention with planned reinforcement was associated with significant improvements in antibiotic-related knowledge, attitudes, self-reported practices, and awareness among secondary school students. Given the single-group pretest-post-test design, these findings should be interpreted as improvements observed following the intervention rather than definitive evidence of causality.</AbstractText>
+      </Abstract>
+      <AuthorList CompleteYN="Y">
+        <Author><LastName>Masadeh</LastName><ForeName>Majd M</ForeName><Initials>MM</Initials><Identifier Source="ORCID">0009-0004-9669-4736</Identifier><AffiliationInfo><Affiliation>Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>Department of General Education, College of Humanities, City University Ajman, Ajman, UAE.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Harun</LastName><ForeName>Sabariah Noor</ForeName><Initials>SN</Initials><AffiliationInfo><Affiliation>Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Mukattash</LastName><ForeName>Tareq L</ForeName><Initials>TL</Initials><AffiliationInfo><Affiliation>Department of Clinical Pharmacy, Faculty of Pharmacy, Jordan University of Science and Technology, Irbid, Jordan.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Alrabadi</LastName><ForeName>Nasr</ForeName><Initials>N</Initials><AffiliationInfo><Affiliation>Department of Pharmacology, Faculty of Medicine, Jordan University of Science and Technology, Irbid, Jordan.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Alfoteih</LastName><ForeName>Yassen</ForeName><Initials>Y</Initials><AffiliationInfo><Affiliation>Department of General Education, College of Humanities, City University Ajman, Ajman, UAE.</Affiliation></AffiliationInfo><AffiliationInfo><Affiliation>College of Dentistry, City University Ajman, Ajman, UAE.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Tiba</LastName><ForeName>Bayan</ForeName><Initials>B</Initials><AffiliationInfo><Affiliation>Department of General Education, College of Humanities, City University Ajman, Ajman, UAE.</Affiliation></AffiliationInfo></Author>
+      </AuthorList>
+      <Language>eng</Language>
+      <PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2026</Year><Month>09</Month><Day>30</Day></ArticleDate>
+    </Article>
+    <MedlineJournalInfo><MedlineTA>Future Sci OA</MedlineTA></MedlineJournalInfo>
+    <KeywordList Owner="NOTNLM">
+      <Keyword MajorTopicYN="N">Adolescents</Keyword><Keyword MajorTopicYN="N">antimicrobial resistance</Keyword><Keyword MajorTopicYN="N">educational intervention</Keyword><Keyword MajorTopicYN="N">knowledge</Keyword><Keyword MajorTopicYN="N">attitudes</Keyword><Keyword MajorTopicYN="N">practices</Keyword><Keyword MajorTopicYN="N">animated video</Keyword><Keyword MajorTopicYN="N">health education</Keyword><Keyword MajorTopicYN="N">Jordan</Keyword>
+    </KeywordList>
+  </MedlineCitation>
+  <PubmedData>
+    <History><PubMedPubDate PubStatus="entrez"><Year>2026</Year><Month>9</Month><Day>30</Day></PubMedPubDate></History>
+    <PublicationStatus>epublish</PublicationStatus>
+    <ArticleIdList>
+      <ArticleId IdType="pubmed">42813675</ArticleId>
+      <ArticleId IdType="pmc">PMC13641625</ArticleId>
+      <ArticleId IdType="doi">10.1080/20565623.2026.2737234</ArticleId>
+    </ArticleIdList>
+  </PubmedData>
+</PubmedArticle>
+
+<PubmedArticle>
+  <MedlineCitation Status="MEDLINE" Owner="NLM">
+    <PMID Version="1">42637586</PMID>
+    <Article PubModel="Print-Electronic">
+      <Journal>
+        <ISSN IssnType="Electronic">2212-4411</ISSN>
+        <JournalIssue CitedMedium="Internet"><Volume>142</Volume><Issue>6</Issue><PubDate><Year>2026</Year><Month>Dec</Month></PubDate></JournalIssue>
+        <Title>Oral surgery, oral medicine, oral pathology and oral radiology</Title>
+        <ISOAbbreviation>Oral Surg Oral Med Oral Pathol Oral Radiol</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>Effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution: an in vitro phantom study.</ArticleTitle>
+      <Pagination><StartPage>1025</StartPage><EndPage>1033</EndPage><MedlinePgn>1025-1033</MedlinePgn></Pagination>
+      <ELocationID EIdType="doi" ValidYN="Y">10.1016/j.oooo.2026.06.021</ELocationID>
+      <Abstract>
+        <AbstractText Label="OBJECTIVES" NlmCategory="OBJECTIVE">To evaluate the effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution using an in vitro phantom model.</AbstractText>
+        <AbstractText Label="STUDY DESIGN" NlmCategory="METHODS">Fifty CBCT scans were acquired with a ProMax 3D unit using a point spread function phantom mounted on a motorized turntable. Ten protocols were tested, including no motion and induced motion up to 9 degrees, with and without activation of the correction algorithm. Spatial resolution was assessed using full width at half maximum (FWHM), surface plots, fast Fourier transforms, pairwise comparisons, and Bland-Altman analysis.</AbstractText>
+        <AbstractText Label="RESULTS" NlmCategory="RESULTS">Motion increased FWHM values and distorted the point spread function, with greater irregularity as motion magnitude increased. The correction algorithm produced partial improvement in selected motion protocols, particularly at lower motion magnitudes, but the effect was inconsistent across all motion conditions and measurement directions. In the no-motion protocol, activation of the algorithm introduced slight unsharpness and increased heterogeneity in the high-frequency domain.</AbstractText>
+        <AbstractText Label="CONCLUSION" NlmCategory="CONCLUSIONS">Patient motion degrades CBCT spatial resolution. The proprietary correction algorithm may provide partial improvement under selected conditions, particularly at lower motion magnitudes, but it does not replace the need for careful patient stabilization during image acquisition and should be used cautiously when motion is unlikely.</AbstractText>
+      </Abstract>
+      <AuthorList CompleteYN="Y">
+        <Author><LastName>Abdelkarim</LastName><ForeName>AZ</ForeName><Initials>AZ</Initials><AffiliationInfo><Affiliation>Department of Specialty Dentistry, Bitonte College of Dentistry, Northeast Ohio Medical, University (NEOMED), Rootstown OH, USA.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Abdou</LastName><ForeName>A</ForeName><Initials>A</Initials><AffiliationInfo><Affiliation>Department of Restorative Dentistry, Faculty of Dentistry, Universiti Malaya, Kuala Lumpur, Malaysia.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Lozanoff</LastName><ForeName>S</ForeName><Initials>S</Initials><AffiliationInfo><Affiliation>Department of Anatomy, Biochemistry &amp; Physiology, University of Hawaii School of Medicine, Honolulu, HI, USA.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Rezallah</LastName><ForeName>NNF</ForeName><Initials>NNF</Initials><AffiliationInfo><Affiliation>Division of Oral and Maxillofacial Radiology, College of Dentistry, City University Ajman, Ajman, United Arab Emirates.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Maghsoodi-Zahedi</LastName><ForeName>T</ForeName><Initials>T</Initials><AffiliationInfo><Affiliation>Department of Comprehensive Dentistry, University of Texas Health San Antonio, San Antonio, TX, USA.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Khurana</LastName><ForeName>S</ForeName><Initials>S</Initials><AffiliationInfo><Affiliation>Department of Oral and Maxillofacial Pathology, Radiology and Medicine, NYU College of Dentistry, New York, NY, USA.</Affiliation></AffiliationInfo></Author>
+      </AuthorList>
+      <Language>eng</Language>
+      <PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType></PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2026</Year><Month>08</Month><Day>25</Day></ArticleDate>
+    </Article>
+    <MedlineJournalInfo><MedlineTA>Oral Surg Oral Med Oral Pathol Oral Radiol</MedlineTA></MedlineJournalInfo>
+  </MedlineCitation>
+  <PubmedData>
+    <History><PubMedPubDate PubStatus="entrez"><Year>2026</Year><Month>8</Month><Day>24</Day></PubMedPubDate></History>
+    <PublicationStatus>ppublish</PublicationStatus>
+    <ArticleIdList>
+      <ArticleId IdType="pubmed">42637586</ArticleId>
+      <ArticleId IdType="doi">10.1016/j.oooo.2026.06.021</ArticleId>
+      <ArticleId IdType="pii">S2212-4403(26)00339-1</ArticleId>
+    </ArticleIdList>
+  </PubmedData>
+</PubmedArticle>
+
+<PubmedArticle>
+  <MedlineCitation Status="Publisher" Owner="NLM">
+    <PMID Version="1">43172700</PMID>
+    <Article PubModel="Print-Electronic">
+      <Journal>
+        <ISSN IssnType="Print">1305-7456</ISSN>
+        <JournalIssue CitedMedium="Print"><PubDate><Year>2026</Year><Month>Dec</Month><Day>11</Day></PubDate></JournalIssue>
+        <Title>European journal of dentistry</Title>
+        <ISOAbbreviation>Eur J Dent</ISOAbbreviation>
+      </Journal>
+      <ArticleTitle>Psychosocial and Behavioral Factors Associated with Temporomandibular Disorder (TMD) Based on DC/TMD Criteria in Young Adults: A Systematic Review.</ArticleTitle>
+      <ELocationID EIdType="doi" ValidYN="Y">10.1055/s-0046-1829993</ELocationID>
+      <Abstract>
+        <AbstractText>Temporomandibular disorders (TMDs) are affecting the temporomandibular joint, masticatory muscles, and related structures. Common in young adults, TMD is often influenced by psychosocial and behavioral factors, though their associations remain insufficiently clarified. This systematic review examined the relationship between psychosocial and behavioral factors and TMD among young adults diagnosed according to the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). A systematic search of PubMed, Scopus, and Web of Science (up to July 2026) identified eligible cross-sectional, cohort, or prospective studies involving participants aged 17 to 30 years, assessing psychosocial or behavioral factors, and diagnosing TMD using DC/TMD. Two reviewers independently screened and appraised studies using the Joanna Briggs Institute checklist. Eleven cross-sectional studies (n = 54-754) published between 2018 and 2026 met the inclusion criteria. Across diverse populations, psychosocial risk factors-including stress, anxiety, depressive symptoms, and somatization-were consistently associated with increased odds of TMD (odds ratios typically 1.3-3.5, p &lt; 0.05). Behavioral factors such as sleep and awake bruxism, nonfunctional oral activities, and parafunctional habits were also significantly linked to TMD occurrence, with reported effect sizes indicating up to a two- to threefold higher odds of TMD outcomes in some studies. Psychosocial distress and behavioral factors frequently cooccurred among participants with TMD, although the cross-sectional evidence does not establish temporal or causal relationships. Although heterogeneity in measurement tools and study quality limited meta-analytic synthesis, thematic analysis consistently supported the biopsychosocial model of TMD in young adults. Psychosocial and behavioral factors were frequently associated with TMD in young adults. Early identification of relevant psychosocial and behavioral characteristics may be considered in the assessment of young adults with TMD, although longitudinal and intervention studies are needed to establish causal relationships and preventive effects.</AbstractText>
+      </Abstract>
+      <AuthorList CompleteYN="Y">
+        <Author><LastName>Karim</LastName><ForeName>B</ForeName><Initials>B</Initials><AffiliationInfo><Affiliation>Universiti Teknologi MARA Cawangan Selangor, Malaysia, Selangor.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Brejawi</LastName><ForeName>M</ForeName><Initials>M</Initials><AffiliationInfo><Affiliation>College of Dentistry, City University Ajman, United Arab Emirates, Ajman.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Md Sabri</LastName><ForeName>BA</ForeName><Initials>BA</Initials><AffiliationInfo><Affiliation>Universiti Teknologi MARA Cawangan Selangor, Centre of Oral Health Population Studies, Malaysia, Selangor.</Affiliation></AffiliationInfo></Author>
+        <Author><LastName>Nik Mohd Rosdy</LastName><ForeName>NMM</ForeName><Initials>NMM</Initials><AffiliationInfo><Affiliation>Universiti Teknologi MARA Cawangan Selangor, Centre of OMF Diagnostics and Medicine Studies, Malaysia, Selangor.</Affiliation></AffiliationInfo></Author>
+      </AuthorList>
+      <Language>eng</Language>
+      <PublicationTypeList><PublicationType UI="D016428">Journal Article</PublicationType><PublicationType UI="D000078182">Systematic Review</PublicationType></PublicationTypeList>
+      <ArticleDate DateType="Electronic"><Year>2026</Year><Month>12</Month><Day>11</Day></ArticleDate>
+    </Article>
+    <MedlineJournalInfo><MedlineTA>Eur J Dent</MedlineTA></MedlineJournalInfo>
+  </MedlineCitation>
+  <PubmedData>
+    <History><PubMedPubDate PubStatus="entrez"><Year>2026</Year><Month>12</Month><Day>11</Day></PubMedPubDate></History>
+    <PublicationStatus>aheadofprint</PublicationStatus>
+    <ArticleIdList>
+      <ArticleId IdType="pubmed">43172700</ArticleId>
+      <ArticleId IdType="doi">10.1055/s-0046-1829993</ArticleId>
+    </ArticleIdList>
+  </PubmedData>
+</PubmedArticle>
+</PubmedArticleSet>

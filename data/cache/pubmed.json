@@ -1,0 +1,583 @@
+{
+"42637586": {
+"rec": {
+"abstract": [
+{
+"html": "To evaluate the effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution using an in vitro phantom model.",
+"label": "Objectives",
+"text": "To evaluate the effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution using an in vitro phantom model."
+},
+{
+"html": "Fifty CBCT scans were acquired with a ProMax 3D unit using a point spread function phantom mounted on a motorized turntable. Ten protocols were tested, including no motion and induced motion up to 9 degrees, with and without activation of the correction algorithm. Spatial resolution was assessed using full width at half maximum (FWHM), surface plots, fast Fourier transforms, pairwise comparisons, and Bland-Altman analysis.",
+"label": "Study Design",
+"text": "Fifty CBCT scans were acquired with a ProMax 3D unit using a point spread function phantom mounted on a motorized turntable. Ten protocols were tested, including no motion and induced motion up to 9 degrees, with and without activation of the correction algorithm. Spatial resolution was assessed using full width at half maximum (FWHM), surface plots, fast Fourier transforms, pairwise comparisons, and Bland-Altman analysis."
+},
+{
+"html": "Motion increased FWHM values and distorted the point spread function, with greater irregularity as motion magnitude increased. The correction algorithm produced partial improvement in selected motion protocols, particularly at lower motion magnitudes, but the effect was inconsistent across all motion conditions and measurement directions. In the no-motion protocol, activation of the algorithm introduced slight unsharpness and increased heterogeneity in the high-frequency domain.",
+"label": "Results",
+"text": "Motion increased FWHM values and distorted the point spread function, with greater irregularity as motion magnitude increased. The correction algorithm produced partial improvement in selected motion protocols, particularly at lower motion magnitudes, but the effect was inconsistent across all motion conditions and measurement directions. In the no-motion protocol, activation of the algorithm introduced slight unsharpness and increased heterogeneity in the high-frequency domain."
+},
+{
+"html": "Patient motion degrades CBCT spatial resolution. The proprietary correction algorithm may provide partial improvement under selected conditions, particularly at lower motion magnitudes, but it does not replace the need for careful patient stabilization during image acquisition and should be used cautiously when motion is unlikely.",
+"label": "Conclusion",
+"text": "Patient motion degrades CBCT spatial resolution. The proprietary correction algorithm may provide partial improvement under selected conditions, particularly at lower motion magnitudes, but it does not replace the need for careful patient stabilization during image acquisition and should be used cautiously when motion is unlikely."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Department of Specialty Dentistry, Bitonte College of Dentistry, Northeast Ohio Medical, University (NEOMED), Rootstown OH, USA."
+],
+"collective": false,
+"family": "Abdelkarim",
+"given": "AZ",
+"home": false,
+"name": "AZ Abdelkarim",
+"orcid": "",
+"short": "Abdelkarim A"
+},
+{
+"affiliations": [
+"Department of Restorative Dentistry, Faculty of Dentistry, Universiti Malaya, Kuala Lumpur, Malaysia."
+],
+"collective": false,
+"family": "Abdou",
+"given": "A",
+"home": false,
+"name": "A Abdou",
+"orcid": "",
+"short": "Abdou A"
+},
+{
+"affiliations": [
+"Department of Anatomy, Biochemistry & Physiology, University of Hawaii School of Medicine, Honolulu, HI, USA."
+],
+"collective": false,
+"family": "Lozanoff",
+"given": "S",
+"home": false,
+"name": "S Lozanoff",
+"orcid": "",
+"short": "Lozanoff S"
+},
+{
+"affiliations": [
+"Division of Oral and Maxillofacial Radiology, College of Dentistry, City University Ajman, Ajman, United Arab Emirates."
+],
+"collective": false,
+"family": "Rezallah",
+"given": "NNF",
+"home": false,
+"name": "NNF Rezallah",
+"orcid": "",
+"short": "Rezallah N"
+},
+{
+"affiliations": [
+"Department of Comprehensive Dentistry, University of Texas Health San Antonio, San Antonio, TX, USA."
+],
+"collective": false,
+"family": "Maghsoodi-Zahedi",
+"given": "T",
+"home": false,
+"name": "T Maghsoodi-Zahedi",
+"orcid": "",
+"short": "Maghsoodi-Zahedi T"
+},
+{
+"affiliations": [
+"Department of Oral and Maxillofacial Pathology, Radiology and Medicine, NYU College of Dentistry, New York, NY, USA."
+],
+"collective": false,
+"family": "Khurana",
+"given": "S",
+"home": false,
+"name": "S Khurana",
+"orcid": "",
+"short": "Khurana S"
+}
+],
+"cited_by": null,
+"college_hint": [],
+"doi": "10.1016/j.oooo.2026.06.021",
+"entrez_date": {
+"day": 24,
+"month": 8,
+"year": 2026
+},
+"epub_date": {
+"day": 25,
+"month": 8,
+"year": 2026
+},
+"home_keys": [],
+"investigators": [],
+"issn": "2212-4411",
+"issue": "6",
+"journal": "Oral surgery, oral medicine, oral pathology and oral radiology",
+"journal_abbr": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+"keywords": [],
+"language": "eng",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "1025-1033",
+"pmcid": "",
+"pmid": "42637586",
+"pub_date": {
+"day": 0,
+"month": 12,
+"year": 2026
+},
+"pub_types": [
+"Journal Article"
+],
+"publisher": "",
+"source": "PubMed",
+"status": "ppublish",
+"title": "Effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution: an in vitro phantom study.",
+"title_html": "Effect of a proprietary motion artifact correction algorithm on CBCT spatial resolution: an in vitro phantom study.",
+"topic": {},
+"type": "article",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42637586/",
+"volume": "142"
+},
+"seen": "2026-12-17"
+},
+"42813675": {
+"rec": {
+"abstract": [
+{
+"html": "antimicrobial resistance (AMR) has emerged as a major global health concern, with antibiotic misuse and overuse being major contributing factors, particularly among adolescents. It has become essential to address this problem through educational interventions to foster responsible behavior during early life.",
+"label": "Background",
+"text": "antimicrobial resistance (AMR) has emerged as a major global health concern, with antibiotic misuse and overuse being major contributing factors, particularly among adolescents. It has become essential to address this problem through educational interventions to foster responsible behavior during early life."
+},
+{
+"html": "The primary objective of this study was to develop and assess the effectiveness of an educational video on antimicrobial resistance in enhancing knowledge, attitude, and practice (KAP) among secondary school students.",
+"label": "Objective",
+"text": "The primary objective of this study was to develop and assess the effectiveness of an educational video on antimicrobial resistance in enhancing knowledge, attitude, and practice (KAP) among secondary school students."
+},
+{
+"html": "A quasi-experimental pretest-posttest study design was employed for this study. A sample of 133 secondary school students was selected from Jordan. A structured questionnaire was administered to assess knowledge, attitude, practice, preference for alternative medicine, and awareness/educational exposure. An educational video on antimicrobial resistance was developed and implemented as an intervention. To assess pre-post differences, a paired t-test was performed, and to control for confounding variables, a General Linear Model (GLM) analysis was conducted. To assess the associations among knowledge, attitude, and practice, correlation analysis was performed.",
+"label": "Methods",
+"text": "A quasi-experimental pretest-posttest study design was employed for this study. A sample of 133 secondary school students was selected from Jordan. A structured questionnaire was administered to assess knowledge, attitude, practice, preference for alternative medicine, and awareness/educational exposure. An educational video on antimicrobial resistance was developed and implemented as an intervention. To assess pre-post differences, a paired t-test was performed, and to control for confounding variables, a General Linear Model (GLM) analysis was conducted. To assess the associations among knowledge, attitude, and practice, correlation analysis was performed."
+},
+{
+"html": "Following implementation of the educational video, there were significant improvements in all knowledge, attitude, and practice domains. Knowledge improved significantly from a pretest mean of 3.56 (SD = 1.91) to a posttest mean of 6.59 (SD = 2.06) on a 9-point scale. The improvement was significant at p &lt; 0.001, with a large effect size of 1.17. Attitude and practice also improved significantly, with large effect sizes. GLM analysis revealed that this improvement was significant even after adjustment for baseline confounders. Furthermore, correlation analysis revealed a positive correlation among knowledge, attitude, and practice, indicating a positive internal consistency for knowledge, attitude, and practice.",
+"label": "Results",
+"text": "Following implementation of the educational video, there were significant improvements in all knowledge, attitude, and practice domains. Knowledge improved significantly from a pretest mean of 3.56 (SD = 1.91) to a posttest mean of 6.59 (SD = 2.06) on a 9-point scale. The improvement was significant at p < 0.001, with a large effect size of 1.17. Attitude and practice also improved significantly, with large effect sizes. GLM analysis revealed that this improvement was significant even after adjustment for baseline confounders. Furthermore, correlation analysis revealed a positive correlation among knowledge, attitude, and practice, indicating a positive internal consistency for knowledge, attitude, and practice."
+},
+{
+"html": "The observed improvements suggest that culturally tailored animated educational interventions may be a useful approach for supporting adolescents' understanding, attitudes, and reported practices related to antibiotic use and antimicrobial resistance.",
+"label": "Discussion",
+"text": "The observed improvements suggest that culturally tailored animated educational interventions may be a useful approach for supporting adolescents' understanding, attitudes, and reported practices related to antibiotic use and antimicrobial resistance."
+},
+{
+"html": "Exposure to the culturally tailored video-based educational intervention with planned reinforcement was associated with significant improvements in antibiotic-related knowledge, attitudes, self-reported practices, and awareness among secondary school students. Given the single-group pretest-post-test design, these findings should be interpreted as improvements observed following the intervention rather than definitive evidence of causality.",
+"label": "Conclusion",
+"text": "Exposure to the culturally tailored video-based educational intervention with planned reinforcement was associated with significant improvements in antibiotic-related knowledge, attitudes, self-reported practices, and awareness among secondary school students. Given the single-group pretest-post-test design, these findings should be interpreted as improvements observed following the intervention rather than definitive evidence of causality."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia.",
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE."
+],
+"collective": false,
+"family": "Masadeh",
+"given": "Majd M",
+"home": false,
+"name": "Majd M Masadeh",
+"orcid": "0009-0004-9669-4736",
+"short": "Masadeh MM"
+},
+{
+"affiliations": [
+"Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia."
+],
+"collective": false,
+"family": "Harun",
+"given": "Sabariah Noor",
+"home": false,
+"name": "Sabariah Noor Harun",
+"orcid": "",
+"short": "Harun SN"
+},
+{
+"affiliations": [
+"Department of Clinical Pharmacy, Faculty of Pharmacy, Jordan University of Science and Technology, Irbid, Jordan."
+],
+"collective": false,
+"family": "Mukattash",
+"given": "Tareq L",
+"home": false,
+"name": "Tareq L Mukattash",
+"orcid": "",
+"short": "Mukattash TL"
+},
+{
+"affiliations": [
+"Department of Pharmacology, Faculty of Medicine, Jordan University of Science and Technology, Irbid, Jordan."
+],
+"collective": false,
+"family": "Alrabadi",
+"given": "Nasr",
+"home": false,
+"name": "Nasr Alrabadi",
+"orcid": "",
+"short": "Alrabadi N"
+},
+{
+"affiliations": [
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE.",
+"College of Dentistry, City University Ajman, Ajman, UAE."
+],
+"collective": false,
+"family": "Alfoteih",
+"given": "Yassen",
+"home": false,
+"name": "Yassen Alfoteih",
+"orcid": "",
+"short": "Alfoteih Y"
+},
+{
+"affiliations": [
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE."
+],
+"collective": false,
+"family": "Tiba",
+"given": "Bayan",
+"home": false,
+"name": "Bayan Tiba",
+"orcid": "",
+"short": "Tiba B"
+}
+],
+"cited_by": null,
+"college_hint": [],
+"doi": "10.1080/20565623.2026.2737234",
+"entrez_date": {
+"day": 30,
+"month": 9,
+"year": 2026
+},
+"epub_date": {
+"day": 30,
+"month": 9,
+"year": 2026
+},
+"home_keys": [],
+"investigators": [],
+"issn": "2056-5623",
+"issue": "1",
+"journal": "Future science OA",
+"journal_abbr": "Future Sci OA",
+"keywords": [
+"Adolescents",
+"antimicrobial resistance",
+"educational intervention",
+"knowledge",
+"attitudes",
+"practices",
+"animated video",
+"health education",
+"Jordan"
+],
+"language": "eng",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "2737234",
+"pmcid": "PMC13641625",
+"pmid": "42813675",
+"pub_date": {
+"day": 0,
+"month": 12,
+"year": 2026
+},
+"pub_types": [
+"Journal Article"
+],
+"publisher": "",
+"source": "PubMed",
+"status": "epublish",
+"title": "Development and evaluation of a culturally tailored animated educational video to improve antibiotic knowledge, attitudes, and practices among Jordanian adolescents: a quasi-experimental study.",
+"title_html": "Development and evaluation of a culturally tailored animated educational video to improve antibiotic knowledge, attitudes, and practices among Jordanian adolescents: a quasi-experimental study.",
+"topic": {},
+"type": "article",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42813675/",
+"volume": "12"
+},
+"seen": "2026-12-17"
+},
+"43168623": {
+"rec": {
+"abstract": [
+{
+"html": "Bullying and cyberbullying continue to raise considerable concerns about adolescent mental health and behavioral outcomes. The present study examined the associations among parental emotional expressivity, peer bullying, cyberbullying, social comparison, and abnormal eating behaviors in adolescents. A correlational research design was employed with a sample of 500 adolescents (Mean age = 16.28 years; SD = 0.45) recruited from secondary schools in Lahore, Pakistan. A parallel-serial mediation model was tested using observed-variable path analysis in AMOS, in which positive and negative parental emotional expressivity were entered simultaneously as predictors, peer bullying and cyberbullying as parallel mediators, social comparison as a serial mediator, and abnormal eating behavior as the outcome. Results indicated that positive parental emotional expressivity was negatively associated with peer bullying, cyberbullying, and abnormal eating behaviors, whereas negative parental emotional expressivity showed positive associations with these outcomes. Parallel-serial mediation analysis revealed significant indirect associations of both positive and negative parental emotional expressivity with abnormal eating behavior through peer bullying and cyberbullying, with social comparison operating as a serial mediator. The specific indirect effects through peer bullying and through cyberbullying were small and of similar magnitude, whereas the direct association between parental emotional expressivity and abnormal eating behavior was considerably larger and remained significant, indicating partial mediation. These findings suggest that positive parental emotional expressivity is associated with lower levels of offline and online victimization and abnormal eating behaviors, whereas negative parental emotional expressivity shows the opposite pattern of associations. Social comparison emerged as a significant indirect pathway linking bullying with abnormal eating behavior; however, given the correlational design, this pathway should be interpreted as associative rather than causal. Given the modest effect sizes, the findings tentatively suggest that the family emotional climate may be the most promising target for future intervention research, with bullying prevention and attention to maladaptive social comparison as complementary rather than primary components.",
+"label": "",
+"text": "Bullying and cyberbullying continue to raise considerable concerns about adolescent mental health and behavioral outcomes. The present study examined the associations among parental emotional expressivity, peer bullying, cyberbullying, social comparison, and abnormal eating behaviors in adolescents. A correlational research design was employed with a sample of 500 adolescents (Mean age = 16.28 years; SD = 0.45) recruited from secondary schools in Lahore, Pakistan. A parallel-serial mediation model was tested using observed-variable path analysis in AMOS, in which positive and negative parental emotional expressivity were entered simultaneously as predictors, peer bullying and cyberbullying as parallel mediators, social comparison as a serial mediator, and abnormal eating behavior as the outcome. Results indicated that positive parental emotional expressivity was negatively associated with peer bullying, cyberbullying, and abnormal eating behaviors, whereas negative parental emotional expressivity showed positive associations with these outcomes. Parallel-serial mediation analysis revealed significant indirect associations of both positive and negative parental emotional expressivity with abnormal eating behavior through peer bullying and cyberbullying, with social comparison operating as a serial mediator. The specific indirect effects through peer bullying and through cyberbullying were small and of similar magnitude, whereas the direct association between parental emotional expressivity and abnormal eating behavior was considerably larger and remained significant, indicating partial mediation. These findings suggest that positive parental emotional expressivity is associated with lower levels of offline and online victimization and abnormal eating behaviors, whereas negative parental emotional expressivity shows the opposite pattern of associations. Social comparison emerged as a significant indirect pathway linking bullying with abnormal eating behavior; however, given the correlational design, this pathway should be interpreted as associative rather than causal. Given the modest effect sizes, the findings tentatively suggest that the family emotional climate may be the most promising target for future intervention research, with bullying prevention and attention to maladaptive social comparison as complementary rather than primary components."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Department of Psychology, College of Arts and Humanities, A'Sharqiyah University, Ibra, Oman."
+],
+"collective": false,
+"family": "Joma",
+"given": "A",
+"home": false,
+"name": "A Joma",
+"orcid": "",
+"short": "Joma A"
+},
+{
+"affiliations": [
+"Riphah Institute of Clinical and Professional Psychology, Riphah International University, Lahore, Pakistan."
+],
+"collective": false,
+"family": "Arshad",
+"given": "A",
+"home": false,
+"name": "A Arshad",
+"orcid": "",
+"short": "Arshad A"
+},
+{
+"affiliations": [
+"Department of Psychology, Unaizah Private Colleges, Unaizah, Saudi Arabia."
+],
+"collective": false,
+"family": "Al-Harbi",
+"given": "FH",
+"home": false,
+"name": "FH Al-Harbi",
+"orcid": "",
+"short": "Al-Harbi F"
+},
+{
+"affiliations": [
+"College of Humanities, City University Ajman, Ajman, United Arab Emirates."
+],
+"collective": false,
+"family": "Alrabeei",
+"given": "MM",
+"home": false,
+"name": "MM Alrabeei",
+"orcid": "",
+"short": "Alrabeei M"
+},
+{
+"affiliations": [
+"College of Humanities, City University Ajman, Ajman, United Arab Emirates."
+],
+"collective": false,
+"family": "Abuhelou",
+"given": "N",
+"home": false,
+"name": "N Abuhelou",
+"orcid": "",
+"short": "Abuhelou N"
+},
+{
+"affiliations": [
+"School of Humanities, Arts and Applied Sciences, Amity University, Dubai, United Arab Emirates."
+],
+"collective": false,
+"family": "Arickswamy",
+"given": "L",
+"home": false,
+"name": "L Arickswamy",
+"orcid": "",
+"short": "Arickswamy L"
+},
+{
+"affiliations": [
+"Faculty of Social Sciences and Humanities, Riphah International University, Lahore, Pakistan."
+],
+"collective": false,
+"family": "Hassan",
+"given": "K",
+"home": false,
+"name": "K Hassan",
+"orcid": "",
+"short": "Hassan K"
+},
+{
+"affiliations": [
+"College of Health and Applied Sciences, A'Sharqiyah University, Ibra, Oman."
+],
+"collective": false,
+"family": "Elshaikh",
+"given": "RH",
+"home": false,
+"name": "RH Elshaikh",
+"orcid": "",
+"short": "Elshaikh R"
+}
+],
+"cited_by": null,
+"college_hint": [],
+"doi": "10.3389/fpsyg.2026.2019636",
+"entrez_date": {
+"day": 11,
+"month": 12,
+"year": 2026
+},
+"epub_date": {
+"day": 26,
+"month": 11,
+"year": 2026
+},
+"home_keys": [],
+"investigators": [],
+"issn": "1664-1078",
+"issue": "",
+"journal": "Frontiers in psychology",
+"journal_abbr": "Front Psychol",
+"keywords": [],
+"language": "eng",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "2019636",
+"pmcid": "PMC13851523",
+"pmid": "43168623",
+"pub_date": {
+"day": 0,
+"month": 0,
+"year": 2026
+},
+"pub_types": [
+"Journal Article"
+],
+"publisher": "",
+"source": "PubMed",
+"status": "epublish",
+"title": "Parental emotional expressivity, bullying, and abnormal eating behavior: a parallel serial mediation model examining the role of social comparison across adolescence.",
+"title_html": "Parental emotional expressivity, bullying, and abnormal eating behavior: a parallel serial mediation model examining the role of social comparison across adolescence.",
+"topic": {},
+"type": "article",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43168623/",
+"volume": "17"
+},
+"seen": "2026-12-17"
+},
+"43172700": {
+"rec": {
+"abstract": [
+{
+"html": "Temporomandibular disorders (TMDs) are affecting the temporomandibular joint, masticatory muscles, and related structures. Common in young adults, TMD is often influenced by psychosocial and behavioral factors, though their associations remain insufficiently clarified. This systematic review examined the relationship between psychosocial and behavioral factors and TMD among young adults diagnosed according to the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). A systematic search of PubMed, Scopus, and Web of Science (up to July 2026) identified eligible cross-sectional, cohort, or prospective studies involving participants aged 17 to 30 years, assessing psychosocial or behavioral factors, and diagnosing TMD using DC/TMD. Two reviewers independently screened and appraised studies using the Joanna Briggs Institute checklist. Eleven cross-sectional studies (n = 54-754) published between 2018 and 2026 met the inclusion criteria. Across diverse populations, psychosocial risk factors-including stress, anxiety, depressive symptoms, and somatization-were consistently associated with increased odds of TMD (odds ratios typically 1.3-3.5, p &lt; 0.05). Behavioral factors such as sleep and awake bruxism, nonfunctional oral activities, and parafunctional habits were also significantly linked to TMD occurrence, with reported effect sizes indicating up to a two- to threefold higher odds of TMD outcomes in some studies. Psychosocial distress and behavioral factors frequently cooccurred among participants with TMD, although the cross-sectional evidence does not establish temporal or causal relationships. Although heterogeneity in measurement tools and study quality limited meta-analytic synthesis, thematic analysis consistently supported the biopsychosocial model of TMD in young adults. Psychosocial and behavioral factors were frequently associated with TMD in young adults. Early identification of relevant psychosocial and behavioral characteristics may be considered in the assessment of young adults with TMD, although longitudinal and intervention studies are needed to establish causal relationships and preventive effects.",
+"label": "",
+"text": "Temporomandibular disorders (TMDs) are affecting the temporomandibular joint, masticatory muscles, and related structures. Common in young adults, TMD is often influenced by psychosocial and behavioral factors, though their associations remain insufficiently clarified. This systematic review examined the relationship between psychosocial and behavioral factors and TMD among young adults diagnosed according to the Diagnostic Criteria for Temporomandibular Disorders (DC/TMD). A systematic search of PubMed, Scopus, and Web of Science (up to July 2026) identified eligible cross-sectional, cohort, or prospective studies involving participants aged 17 to 30 years, assessing psychosocial or behavioral factors, and diagnosing TMD using DC/TMD. Two reviewers independently screened and appraised studies using the Joanna Briggs Institute checklist. Eleven cross-sectional studies (n = 54-754) published between 2018 and 2026 met the inclusion criteria. Across diverse populations, psychosocial risk factors-including stress, anxiety, depressive symptoms, and somatization-were consistently associated with increased odds of TMD (odds ratios typically 1.3-3.5, p < 0.05). Behavioral factors such as sleep and awake bruxism, nonfunctional oral activities, and parafunctional habits were also significantly linked to TMD occurrence, with reported effect sizes indicating up to a two- to threefold higher odds of TMD outcomes in some studies. Psychosocial distress and behavioral factors frequently cooccurred among participants with TMD, although the cross-sectional evidence does not establish temporal or causal relationships. Although heterogeneity in measurement tools and study quality limited meta-analytic synthesis, thematic analysis consistently supported the biopsychosocial model of TMD in young adults. Psychosocial and behavioral factors were frequently associated with TMD in young adults. Early identification of relevant psychosocial and behavioral characteristics may be considered in the assessment of young adults with TMD, although longitudinal and intervention studies are needed to establish causal relationships and preventive effects."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Malaysia, Selangor."
+],
+"collective": false,
+"family": "Karim",
+"given": "B",
+"home": false,
+"name": "B Karim",
+"orcid": "",
+"short": "Karim B"
+},
+{
+"affiliations": [
+"College of Dentistry, City University Ajman, United Arab Emirates, Ajman."
+],
+"collective": false,
+"family": "Brejawi",
+"given": "M",
+"home": false,
+"name": "M Brejawi",
+"orcid": "",
+"short": "Brejawi M"
+},
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Centre of Oral Health Population Studies, Malaysia, Selangor."
+],
+"collective": false,
+"family": "Md Sabri",
+"given": "BA",
+"home": false,
+"name": "BA Md Sabri",
+"orcid": "",
+"short": "Md Sabri B"
+},
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Centre of OMF Diagnostics and Medicine Studies, Malaysia, Selangor."
+],
+"collective": false,
+"family": "Nik Mohd Rosdy",
+"given": "NMM",
+"home": false,
+"name": "NMM Nik Mohd Rosdy",
+"orcid": "",
+"short": "Nik Mohd Rosdy N"
+}
+],
+"cited_by": null,
+"college_hint": [],
+"doi": "10.1055/s-0046-1829993",
+"entrez_date": {
+"day": 11,
+"month": 12,
+"year": 2026
+},
+"epub_date": {
+"day": 11,
+"month": 12,
+"year": 2026
+},
+"home_keys": [],
+"investigators": [],
+"issn": "1305-7456",
+"issue": "",
+"journal": "European journal of dentistry",
+"journal_abbr": "Eur J Dent",
+"keywords": [],
+"language": "eng",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "43172700",
+"pub_date": {
+"day": 11,
+"month": 12,
+"year": 2026
+},
+"pub_types": [
+"Journal Article",
+"Systematic Review"
+],
+"publisher": "",
+"source": "PubMed",
+"status": "aheadofprint",
+"title": "Psychosocial and Behavioral Factors Associated with Temporomandibular Disorder (TMD) Based on DC/TMD Criteria in Young Adults: A Systematic Review.",
+"title_html": "Psychosocial and Behavioral Factors Associated with Temporomandibular Disorder (TMD) Based on DC/TMD Criteria in Young Adults: A Systematic Review.",
+"topic": {},
+"type": "review",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172700/",
+"volume": ""
+},
+"seen": "2026-12-17"
+}
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>{{ site.title }}</title>
+  <link>{{ base }}/</link>
+  <atom:link href="{{ base }}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>{{ site.tagline }}</description>
+  <language>en</language>
+  {% for r in recs %}
+  <item>
+    <title>{{ r.title }}</title>
+    <link>{{ r.page_url }}</link>
+    <guid isPermaLink="false">pmid:{{ r.pmid }}</guid>
+    <description>{{ r.citation }} {{ r.abstract_text[:500] }}</description>
+    {% for c in r.college_list %}<category>{{ c }}</category>{% endfor %}
+    {% for d in r.discipline_list %}<category>{{ d }}</category>{% endfor %}
+    <media:content url="{{ r.image_url }}" medium="image" width="1200" height="630"/>
+  </item>
+  {% endfor %}
+</channel>
+</rss>

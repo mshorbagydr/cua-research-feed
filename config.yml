@@ -1,0 +1,113 @@
+# ------------------------------------------------------------------
+#  Research feed settings — the only file you normally need to edit.
+# ------------------------------------------------------------------
+
+university:
+  name: "City University Ajman"
+  name_ar: "جامعة المدينة عجمان"
+  short_name: "CUA"
+  ror: "https://ror.org/00zb4qh40"          # the university's global research ID
+  openalex_id: "I2799651553"                 # the university in OpenAlex
+  # Names used to search Crossref, OpenAlex and ORCID ("City University College of Ajman" is the former name)
+  search_names: ["City University Ajman", "City University College of Ajman", "جامعة المدينة عجمان"]
+
+  # PubMed search. [ad] = affiliation field.
+  pubmed_query: >-
+    "City University Ajman"[ad]
+    OR "City University College of Ajman"[ad]
+    OR ("City University"[ad] AND Ajman[ad])
+
+  # Checked against each author's own affiliation (English or Arabic). Only papers with at least
+  # one real match are kept, so "City University of London" + another author in "Ajman" is ignored.
+  affiliation_pattern: 'city\s+university(\s+college)?(\s+of)?[\s,\-]*ajman|جامعة\s*(ال)?مدينة\s*[-،,]?\s*عجمان|(ال)?مدينة\s+(ال)?جامعية\s*[-،,]?\s*(ب|في\s+)?عجمان'
+
+  # Arabic college names in affiliations -> the official English college name
+  arabic_colleges:
+    "إدارة الأعمال": "College of Business"
+    "الأعمال": "College of Business"
+    "طب الأسنان": "College of Dentistry"
+    "الإعلام": "College of Media"
+    "القانون": "College of Law"
+    "الحقوق": "College of Law"
+    "تكنولوجيا المعلومات": "College of Technology"
+    "التكنولوجيا": "College of Technology"
+    "العلوم الإنسانية": "College of Humanities"
+    "الآداب": "College of Humanities"
+    "التربية": "College of Humanities"
+
+site:
+  title: "Research at City University Ajman"
+  tagline: "Peer-reviewed publications by our faculty, gathered from PubMed, OpenAlex, Crossref and ORCID and updated every night."
+  # Public address of the published site, no trailing slash (needed for LinkedIn previews).
+  # GitHub Pages: https://<github-user>.github.io/<repo-name>
+  base_url: "https://mshorbagydr.github.io/cua-research-feed"
+  # Official logo. Downloaded once into data/brand/ so the site never depends on the university server.
+  logo: "https://cu.ac.ae/wp-content/themes/cua/assets/images/logo-cua.svg"
+  official_site: "https://cu.ac.ae"
+  # Brand colours, taken from the official website's design tokens (cu.ac.ae, Dec 2026).
+  brand:
+    primary: "#f17c0e"          # CUA orange  (--color-primary-200 / --color-brand)
+    primary_dark: "#cf6a05"     # hover/pressed (--color-brand-dark)
+    primary_bright: "#ff8c1a"   # highlights (--color-brand-bright)
+    primary_soft: "#ffe5dd"     # tints (--color-primary-100)
+    ink: "#1f1f1f"              # text and dark panels (--color-secondary-800)
+    ink_2: "#323232"            # (--color-secondary-700)
+    grey_600: "#3f3f3f"
+    grey_500: "#5f5e5e"
+    grey_400: "#838282"
+    line: "#cecece"             # (--color-secondary-200)
+    surface_muted: "#f5f5f5"    # (--color-secondary-100)
+  linkedin_hashtags: ["CityUniversityAjman", "CUA", "Research"]
+
+sources:
+  pubmed:   {enabled: true}
+  openalex: {enabled: true}     # needs the free OPENALEX_API_KEY secret (see README)
+  crossref: {enabled: true, days: 60}
+  orcid:
+    enabled: true
+    recheck_days: 7             # how often each person's employment history is re-read
+    # Optional manual settings, e.g. when a profile has no start date:
+    # include: [{orcid: "0000-0000-0000-0000", since: 2019, college: "College of Law"}]
+    include: []
+    exclude: []                 # ORCID iDs to ignore
+  submissions:
+    enabled: true
+    # Google Sheet linked to the faculty Google Form: File > Share > Publish to web > (sheet) > CSV.
+    csv_url: ""
+    require_approval: true      # only rows with "Approved" = yes are published
+
+# Publication types never shown
+exclude_types: ["skip"]
+
+# The university's colleges (as on cu.ac.ae). "match" recognises a college from affiliation text.
+colleges:
+  - {name: "College of Business",   match: 'business|management|accounting|marketing|finance|إدارة|الأعمال', discipline: "Business & Management"}
+  - {name: "College of Dentistry",  match: '\bdent|\boral\b|أسنان',                                               discipline: "Dentistry & Oral Health"}
+  - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication"}
+  - {name: "College of Law",        match: '\blaw\b|legal|قانون|حقوق|الشريعة',                             discipline: "Law & Governance"}
+  - {name: "College of Technology", match: 'technolog|computing|computer|informat|engineering|تكنولوجيا|تقنية|حاسب', discipline: "Computing & AI"}
+  - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|إنسانية|آداب|تربية', discipline: "Humanities & Social Sciences"}
+college_aliases: {}
+
+# Disciplines. A paper gets up to three, scored from its journal name, OpenAlex research field,
+# keywords and title, plus its college. Patterns are case-insensitive regular expressions.
+disciplines:
+  - {name: "Business & Management",        match: 'business|management|marketing|accounting|human resource|organi[sz]ational|entrepreneur|supply chain|tourism|hospitality|decision sciences|إدارة'}
+  - {name: "Economics & Finance",          match: 'econom|financ|banking|fintech|invest|stock market|islamic finance|اقتصاد|مالي'}
+  - {name: "Law & Governance",             match: '\blaw\b|legal|legislat|court|crimin|constitution|arbitration|governance|jurisprud|قانون|تشريع'}
+  - {name: "Media & Communication",        match: '\bmedia\b|communication|journalism|advertis|public relations|social media|television|إعلام|اتصال'}
+  - {name: "Computing & AI",               match: 'comput|artificial intelligence|machine learning|deep learning|neural|algorithm|cyber|blockchain|software|data science|internet of things|\bAI\b|ذكاء اصطناعي'}
+  - {name: "Engineering & Sustainability", match: 'engineering|energy|sustainab|environment|smart cit|renewable|climate|net-zero|استدامة'}
+  - {name: "Education",                    match: 'educat|teaching|curricul|pedagog|e-learning|higher learning|students?\b|تعليم|تربية'}
+  - {name: "Psychology & Behaviour",       match: 'psycholog|psychosoc|behavio|mental|anxiety|depress|well-?being|bullying|emotion|نفس'}
+  - {name: "Humanities & Social Sciences", match: 'humanit|linguist|translation|literature|arabic language|history|philosoph|religio|sociolog|social sciences|arts and|أدب|لغة'}
+  - {name: "Dentistry & Oral Health",      match: '\bdent|\boral\b|orthodont|periodont|endodont|maxillofac|temporomandibular|caries|CBCT|tooth|teeth'}
+  - {name: "Medicine & Health",            match: 'clinical|patient|health|disease|medic|nurs|diabetes|cardio|cancer|epidemiol|burden of|pharma|drug|antibiotic|antimicrobial'}
+  - {name: "Life Sciences",                match: 'molecular|\bcells?\b|\bgenes?\b|genetic|genom|protein|microbio|immun|biochem|biolog|genetic'}
+
+fetch:
+  refresh_recent_days: 120      # PubMed records this young are re-read nightly (pages fill in later)
+  figure_retry_nights: 30       # nights to keep looking for an open-access figure
+  figure_lookups_per_night: 40  # cap, so a slow image server never holds up the nightly run
+  keep_missing_days: 30         # drop a record when no source has returned it for this long
+  contact_email: "research-office@example.ac.ae"   # sent to PubMed/Crossref/OpenAlex as their policies ask

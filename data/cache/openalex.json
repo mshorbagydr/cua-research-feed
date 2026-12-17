@@ -1,0 +1,475 @@
+{
+"W3003352209": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"City University College of Ajman, United Arab Emirates"
+],
+"collective": false,
+"family": "Nassoura",
+"given": "Ayman Bassam",
+"home": false,
+"inst_home": true,
+"name": "Ayman Bassam Nassoura",
+"orcid": "0000-0003-4223-3948",
+"short": "Nassoura AB"
+}
+],
+"cited_by": 2,
+"college_hint": [],
+"doi": "10.24897/acn.64.68.6051",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "وقائع الملتقي العلمي الدولي المعاصر",
+"journal_abbr": "",
+"keywords": [],
+"language": "ar",
+"license": "",
+"mesh": [],
+"oa_url": "http://proceedings.sriweb.org/akn/index.php/art/article/download/401/451",
+"openalex": "W3003352209",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 30,
+"month": 12,
+"year": 2019
+},
+"pub_types": [],
+"publisher": "",
+"source": "OpenAlex",
+"status": "",
+"title": "Analysis of Attitudes and Barriers to Knowledge Management among Undergraduate Learners in Higher Learning Institutions",
+"title_html": "",
+"topic": {
+"field": "Social Sciences",
+"name": "Knowledge Management in Higher Education",
+"subfield": "Education"
+},
+"type": "conference-paper",
+"url": "https://doi.org/10.24897/acn.64.68.6051",
+"volume": ""
+},
+"seen": "2026-12-17"
+},
+"W3003808198": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"City University College of Ajman , UAE",
+"PDT students at City University"
+],
+"collective": false,
+"family": "الدرباشي",
+"given": "خالد يونس",
+"home": false,
+"inst_home": true,
+"name": "خالد يونس الدرباشي",
+"orcid": "",
+"short": "خالد يونس الدرباشي"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.24897/acn.64.68.6012",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "وقائع الملتقي العلمي الدولي المعاصر",
+"journal_abbr": "",
+"keywords": [],
+"language": "ar",
+"license": "",
+"mesh": [],
+"oa_url": "http://proceedings.sriweb.org/akn/index.php/art/article/download/362/412",
+"openalex": "W3003808198",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 30,
+"month": 12,
+"year": 2019
+},
+"pub_types": [],
+"publisher": "",
+"source": "OpenAlex",
+"status": "",
+"title": "اتجاهات طلبة \"برنامج الدبلوم المهني في التدريس\" في كلية المدينة الجامعية بعجمان نحو سياسة التعليم الدامج في دولة الامارات العربية المتحدة",
+"title_html": "",
+"topic": {
+"field": "Social Sciences",
+"name": "Collaborative Teaching and Inclusion",
+"subfield": "Education"
+},
+"type": "conference-paper",
+"url": "https://doi.org/10.24897/acn.64.68.6012",
+"volume": ""
+},
+"seen": "2026-12-17"
+},
+"W4380201033": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"جامعة المدينة عجمان"
+],
+"collective": false,
+"family": "Elbadawi",
+"given": "Mohamed",
+"home": false,
+"inst_home": true,
+"name": "Mohamed Elbadawi",
+"orcid": "0000-0003-0754-4927",
+"short": "Elbadawi M"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.21608/zcom.2023.208529.1244",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "1110-7731",
+"issue": "",
+"journal": "مجلة البحوث التجارية",
+"journal_abbr": "",
+"keywords": [],
+"language": "ar",
+"license": "cc-by-nc",
+"mesh": [],
+"oa_url": "https://doi.org/10.21608/zcom.2023.208529.1244",
+"openalex": "W4380201033",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 8,
+"month": 6,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "",
+"source": "OpenAlex",
+"status": "",
+"title": "دور التمكين النفسي في تحقيق شعور العاملين بالاندماج في العمل دراسة تطبيقية",
+"title_html": "",
+"topic": {
+"field": "Business, Management and Accounting",
+"name": "Job Satisfaction and Organizational Behavior",
+"subfield": "Organizational Behavior and Human Resource Management"
+},
+"type": "article",
+"url": "https://doi.org/10.21608/zcom.2023.208529.1244",
+"volume": ""
+},
+"seen": "2026-12-17"
+},
+"W4407076432": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"قسم إدارة الموارد البشرية، كلية إدارة الأعمال ، جامعة المدينة عجمان ، الإمارات"
+],
+"collective": false,
+"family": "فطين",
+"given": "بريهان",
+"home": false,
+"inst_home": true,
+"name": "بريهان فطين",
+"orcid": "",
+"short": "بريهان فطين"
+}
+],
+"cited_by": 7,
+"college_hint": [],
+"doi": "10.21608/cfdj.2025.352695.2145",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2682-3403",
+"issue": "1",
+"journal": "المجلة العلمية للدراسات والبحوث المالية والتجارية",
+"journal_abbr": "",
+"keywords": [],
+"language": "ar",
+"license": "cc-by-nc",
+"mesh": [],
+"oa_url": "https://doi.org/10.21608/cfdj.2025.352695.2145",
+"openalex": "W4407076432",
+"orcid_put": "",
+"pages": "1289-1316",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 0,
+"month": 0,
+"year": 2025
+},
+"pub_types": [],
+"publisher": "",
+"source": "OpenAlex",
+"status": "",
+"title": "Adoption of AI in Talent Acquisition: A Quantitative Study on HRM Practitioners Using the Technology Acceptance Model (TAM)",
+"title_html": "",
+"topic": {
+"field": "Business, Management and Accounting",
+"name": "AI and HR Technologies",
+"subfield": "Organizational Behavior and Human Resource Management"
+},
+"type": "article",
+"url": "https://doi.org/10.21608/cfdj.2025.352695.2145",
+"volume": "6"
+},
+"seen": "2026-12-17"
+},
+"W7214981538": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE",
+"Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia"
+],
+"collective": false,
+"family": "Masadeh",
+"given": "Majd M.",
+"home": false,
+"inst_home": true,
+"name": "Majd M. Masadeh",
+"orcid": "0009-0004-9669-4736",
+"short": "Masadeh MM"
+},
+{
+"affiliations": [
+"Discipline of Clinical Pharmacy, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Penang, Malaysia"
+],
+"collective": false,
+"family": "Harun",
+"given": "Sabariah Noor",
+"home": false,
+"inst_home": false,
+"name": "Sabariah Noor Harun",
+"orcid": "0000-0001-8476-7425",
+"short": "Harun SN"
+},
+{
+"affiliations": [
+"Department of Clinical Pharmacy, Faculty of Pharmacy, Jordan University of Science and Technology, Irbid, Jordan"
+],
+"collective": false,
+"family": "Mukattash",
+"given": "Tareq L.",
+"home": false,
+"inst_home": false,
+"name": "Tareq L. Mukattash",
+"orcid": "0000-0003-0200-9845",
+"short": "Mukattash TL"
+},
+{
+"affiliations": [
+"Department of Pharmacology, Faculty of Medicine, Jordan University of Science and Technology, Irbid, Jordan"
+],
+"collective": false,
+"family": "Alrabadi",
+"given": "Nasr",
+"home": false,
+"inst_home": false,
+"name": "Nasr Alrabadi",
+"orcid": "0000-0002-5541-8362",
+"short": "Alrabadi N"
+},
+{
+"affiliations": [
+"College of Dentistry, City University Ajman, Ajman, UAE",
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE"
+],
+"collective": false,
+"family": "Alfoteih",
+"given": "Yassen",
+"home": false,
+"inst_home": true,
+"name": "Yassen Alfoteih",
+"orcid": "0000-0003-1105-121X",
+"short": "Alfoteih Y"
+},
+{
+"affiliations": [
+"Department of General Education, College of Humanities, City University Ajman, Ajman, UAE"
+],
+"collective": false,
+"family": "Tiba",
+"given": "Bayan",
+"home": false,
+"inst_home": true,
+"name": "Bayan Tiba",
+"orcid": "0009-0009-9179-1138",
+"short": "Tiba B"
+}
+],
+"cited_by": 1,
+"college_hint": [],
+"doi": "10.1080/20565623.2026.2737234",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2056-5623",
+"issue": "1",
+"journal": "Future Science OA",
+"journal_abbr": "",
+"keywords": [],
+"language": "en",
+"license": "cc-by-nc",
+"mesh": [],
+"oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/20565623.2026.2737234?needAccess=true",
+"openalex": "W7214981538",
+"orcid_put": "",
+"pages": "2737234",
+"pmcid": "PMC13641625",
+"pmid": "42813675",
+"pub_date": {
+"day": 30,
+"month": 9,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "Future Science Ltd",
+"source": "OpenAlex",
+"status": "",
+"title": "Development and evaluation of a culturally tailored animated educational video to improve antibiotic knowledge, attitudes, and practices among Jordanian adolescents: a quasi-experimental study",
+"title_html": "",
+"topic": {
+"field": "Medicine",
+"name": "Antibiotic Use and Resistance",
+"subfield": "Infectious Diseases"
+},
+"type": "article",
+"url": "https://doi.org/10.1080/20565623.2026.2737234",
+"volume": "12"
+},
+"seen": "2026-12-17"
+},
+"W7250387420": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Malaysia"
+],
+"collective": false,
+"family": "Karim",
+"given": "Bahaa",
+"home": false,
+"inst_home": false,
+"name": "Bahaa Karim",
+"orcid": "",
+"short": "Karim B"
+},
+{
+"affiliations": [
+"College of Dentistry, City University Ajman, United Arab Emirates"
+],
+"collective": false,
+"family": "Brejawi",
+"given": "Mesaf",
+"home": false,
+"inst_home": true,
+"name": "Mesaf Brejawi",
+"orcid": "0000-0002-0036-9997",
+"short": "Brejawi M"
+},
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Malaysia"
+],
+"collective": false,
+"family": "Sabri",
+"given": "Budi Aslinie Md",
+"home": false,
+"inst_home": false,
+"name": "Budi Aslinie Md Sabri",
+"orcid": "",
+"short": "Sabri BAM"
+},
+{
+"affiliations": [
+"Universiti Teknologi MARA Cawangan Selangor, Malaysia"
+],
+"collective": false,
+"family": "Rosdy",
+"given": "Nik Mohd Mazuan Nik Mohd",
+"home": false,
+"inst_home": false,
+"name": "Nik Mohd Mazuan Nik Mohd Rosdy",
+"orcid": "0000-0002-2322-1004",
+"short": "Rosdy NMMNM"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.1055/s-0046-1829993",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "1305-7456",
+"issue": "",
+"journal": "European Journal of Dentistry",
+"journal_abbr": "",
+"keywords": [],
+"language": "en",
+"license": "cc-by",
+"mesh": [],
+"oa_url": "https://doi.org/10.1055/s-0046-1829993",
+"openalex": "W7250387420",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "43172700",
+"pub_date": {
+"day": 11,
+"month": 12,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "Georg Thieme Verlag",
+"source": "OpenAlex",
+"status": "",
+"title": "Psychosocial and Behavioral Factors Associated with Temporomandibular Disorder (TMD) Based on DC/TMD Criteria in Young Adults: A Systematic Review",
+"title_html": "",
+"topic": {
+"field": "Dentistry",
+"name": "Temporomandibular Joint Disorders",
+"subfield": "Oral Surgery"
+},
+"type": "review",
+"url": "https://doi.org/10.1055/s-0046-1829993",
+"volume": ""
+},
+"seen": "2026-12-17"
+}
+}
