@@ -8807,6 +8807,62 @@
 },
 "seen": "2026-12-17"
 },
+"0000-0001-8884-3165:225191644": {
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [],
+"collective": false,
+"family": "Daruwala",
+"given": "Zaheda",
+"home": true,
+"name": "Zaheda Daruwala",
+"orcid": "0000-0001-8884-3165",
+"short": "Daruwala Z"
+}
+],
+"cited_by": null,
+"college_hint": [
+"BBA Faculty of Finance & Accounting"
+],
+"doi": "10.4018/979-8-2600-1348-9.ch007",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "AI Driven Sustainability Across Smart Cities Business and Industry",
+"journal_abbr": "",
+"keywords": [],
+"language": "",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "0000-0001-8884-3165:225191644",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 0,
+"month": 0,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "",
+"source": "ORCID",
+"status": "",
+"title": "From ESG to ESGI: Introducing a Paradigmatic Framework for AI-Integrated, Data-Driven ESG Investing",
+"title_html": "",
+"topic": {},
+"type": "book-chapter",
+"url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105039409376&partnerID=MN8TOARS",
+"volume": ""
+},
+"seen": "2026-12-17"
+},
 "0000-0001-8884-3165:225191646": {
 "rec": {
 "abstract": [],
