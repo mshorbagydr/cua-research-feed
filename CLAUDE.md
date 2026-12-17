@@ -62,8 +62,14 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
   (12 records → 10 publications; branding, filters and Arabic render correctly).
 - **Never run against the live services yet**: the first live/nightly run is the real test.
 - ORCID reader is the least tested part. ORCID profiles without a CUA start date count all works.
-- Not yet a git repository; no GitHub repo yet. `config.yml` still has placeholders for `base_url`
-  and `contact_email`.
+- GitHub: **public** repo https://github.com/mshorbagydr/cua-research-feed (public because GitHub
+  Pages on a private repo needs a paid plan). Site: https://mshorbagydr.github.io/cua-research-feed/.
+  Pages source = GitHub Actions; workflow permissions = read and write. `base_url` is set.
+- `docs/` is git-ignored on purpose (chat record, original zip, previews stay on this Mac only).
+- GitHub CLI is at `~/.local/bin/gh` (not on PATH by default), signed in as mshorbagydr; git
+  commits use the account's noreply e-mail.
+- `contact_email` is still the placeholder (user's choice): replace with the Research Office address.
+- The user adds secrets (OPENALEX_API_KEY) themselves; Claude does not type API keys.
 
 ## Next steps
 1. Get a free OpenAlex API key and the Research Office contact e-mail; set `contact_email`.
