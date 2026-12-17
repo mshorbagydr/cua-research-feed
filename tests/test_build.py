@@ -180,6 +180,22 @@ def test_helpers():
     assert person("", "الدرباشي خالد")["short"] == "الدرباشي خالد"
 
 
+def test_unique_slugs():
+    # Two different works with the same title and no DOI/PMID once crashed the nightly build.
+    a = {"title": "Same title", "year": 2024, "journal_display": "Journal A", "authors": [{"short": "Ali A"}]}
+    b = {"title": "Same title", "year": 2025, "journal_display": "Journal B", "authors": [{"short": "Saad B"}]}
+    c = dict(b)
+    seen = set()
+    for r in (a, b, c):
+        r["slug"] = build.slug_for(r)
+        build.unique_slug(r, seen)
+    assert a["slug"] == build.slug_for(a)
+    assert len({a["slug"], b["slug"], c["slug"]}) == 3
+    b2 = dict(b, slug=build.slug_for(b))
+    build.unique_slug(b2, {a["slug"]})
+    assert b2["slug"] == b["slug"]  # same address on the next night
+
+
 def test_cover_images(tmp=Path("/tmp")):
     from PIL import Image
     for title, lang in (("Aβ42 and GSK-3β: a dual-target study", "en"), ("دور التمكين النفسي في تحقيق", "ar")):

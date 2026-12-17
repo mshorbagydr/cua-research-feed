@@ -258,6 +258,22 @@ def slug_for(rec: dict) -> str:
     return "w-" + short_hash(rec["title"].lower())
 
 
+def unique_slug(rec: dict, seen: set) -> None:
+    """Two different works can share a slug (e.g. same title, no DOI or PMID). Give the later one a
+    suffix built from its own details, so its page address stays the same from night to night."""
+    base = rec["slug"]
+    if base in seen:
+        first = (rec.get("authors") or [{}])[0].get("short", "")
+        detail = "|".join(str(x) for x in (rec["title"].lower(), rec.get("year", ""), rec.get("journal_display", ""),
+                                           first, rec.get("type", ""), rec.get("url", "")))
+        rec["slug"] = f"{base}-{short_hash(detail, 6)}"
+        n = 2
+        while rec["slug"] in seen:
+            rec["slug"] = f"{base}-{short_hash(detail, 6)}-{n}"
+            n += 1
+    seen.add(rec["slug"])
+
+
 def enrich(rec: dict) -> dict:
     best = rec.get("epub_date") or rec.get("pub_date") or rec.get("entrez_date")
     rec["sort_key"] = date_key(best)
@@ -772,8 +788,10 @@ def main() -> int:
     img_http = Http(cfg["fetch"]["contact_email"], {"www.ebi.ac.uk": 0.3, "europepmc.org": 0.3}, retries=1) if http else None
     _figure_budget["left"] = int(cfg["fetch"].get("figure_lookups_per_night", 40))
     recs.sort(key=lambda r: date_key(r.get("epub_date") or r.get("pub_date")), reverse=True)  # newest get figures first
+    seen_slugs: set[str] = set()
     for r in recs:
         enrich(r)
+        unique_slug(r, seen_slugs)
         derive(r, cfg, state)
         ensure_image(r, cfg, state, img_http)
     live = {r["slug"] for r in recs}
