@@ -65,9 +65,16 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
   537 free full text, 4 languages. Build ~3 min. Nightly at 02:17 UAE.
 - Fixed on GitHub: works sharing a title with no DOI/PMID crashed the build (duplicate slug);
   `unique_slug()` in build.py now adds a stable suffix (test `test_unique_slugs`).
-- To review: some ORCID-only items have odd titles (e.g. one card titled just "USA"); spot-check
-  ORCID data quality. Actions warn that Node 20 actions are deprecated (checkout@v4 etc.):
-  bump action versions when convenient.
+- Data spot-check (17 Dec), fixed: missing Crossref subtitles on book chapters (38 completed;
+  `subtitles.json` cache, ≤150 look-ups/night); ORCID no-DOI copies one year off now merge;
+  OpenAlex institution links need a hint in the affiliation text (`link_confirm_pattern`; removed a
+  Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). College gap: 553 of 1,173 works show "College not stated" because sources give only the university name; idea: take each ORCID profile's department to set a college per person.
+  "USA" is a genuine Routledge chapter title.
+- Known, left as is (need the user's call): 6 papers dated 2003–2009 (SSRN uploads by H. S. Anant
+  with a CUA affiliation; face-recognition papers by A. Danti) probably predate CUA employment;
+  a few works exist under two DOIs (e.g. Journal of Posthumanism reissues, SEEJPH 10.11576 vs
+  10.56801); 2 Indonesian-language papers genuinely list a CUA author.
+- Actions warn that Node 20 actions are deprecated (checkout@v4 etc.): bump versions when convenient.
 - Workflow commits data to `main` nightly: always `git pull --rebase` before editing here.
 - ORCID reader is the least tested part. ORCID profiles without a CUA start date count all works.
 - GitHub: **public** repo https://github.com/mshorbagydr/cua-research-feed (public because GitHub
@@ -81,6 +88,6 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 
 ## Next steps
 1. Replace the placeholder `contact_email` in `config.yml` with the Research Office address.
-2. Check the first results: ORCID accuracy, Arabic detection, college assignment, odd titles.
+2. Decide on pre-CUA works (e.g. a minimum year, or ORCID `exclude`/`include` dates in config).
 3. Optional: faculty Google Form (README), `NCBI_API_KEY` secret.
 4. Later: embed on cu.ac.ae (integrate.html), custom domain research.cu.ac.ae.
