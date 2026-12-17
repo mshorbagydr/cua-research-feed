@@ -20,7 +20,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 - **Each paper:** title, abstract, authors (CUA highlighted), full citation, DOI/PMID/PMCID, figure
   (open-licence only) or generated branded cover, Read on PubMed, Share on LinkedIn, Copy LinkedIn
   post, RIS/BibTeX, its own page with LinkedIn preview tags.
-- **Filters:** college (six official colleges), discipline, publication type, language, year, free
+- **Filters:** college (six current colleges + the former College of Pharmacy), discipline, publication type, language, year, free
   full text, reviews; sort incl. "most cited". "New" badge, per-year chart, headline counts.
 - **Arabic:** language detected from the title's script (OpenAlex mislabels some); RTL display in a
   proper Arabic typeface, also on cover images.
@@ -68,7 +68,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 - Data spot-check (17 Dec), fixed: missing Crossref subtitles on book chapters (38 completed;
   `subtitles.json` cache, ≤150 look-ups/night); ORCID no-DOI copies one year off now merge;
   OpenAlex institution links need a hint in the affiliation text (`link_confirm_pattern`; removed a
-  Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). Colleges filled (17 Dec): 553 → 260 works with no college. A paper with no college in its own affiliation text takes its CUA authors' ORCID departments (by ORCID iD, else unique surname + initial: `person_colleges()` in build.py); department-only affiliations ("Department of Pediatric Dentistry, City University Ajman") and the "Collage of" typo are read; odd department names are mapped in `college_aliases` (config.yml). A paper's college = its CUA authors' colleges, not its topic.
+  Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). Colleges filled (17 Dec): 553 → 226 works with no college. A former **College of Pharmacy** was added at the user's request (listed first in config so "Pharmacy … Management" isn't Business; 29 works). A paper with no college in its own affiliation text takes its CUA authors' ORCID departments (by ORCID iD, else unique surname + initial: `person_colleges()` in build.py); department-only affiliations ("Department of Pediatric Dentistry, City University Ajman") and the "Collage of" typo are read; odd department names are mapped in `college_aliases` (config.yml). A paper's college = its CUA authors' colleges, not its topic.
 - Known, left as is (need the user's call): 6 papers dated 2003–2009 (SSRN uploads by H. S. Anant
   with a CUA affiliation; face-recognition papers by A. Danti) probably predate CUA employment;
   a few works exist under two DOIs (e.g. Journal of Posthumanism reissues, SEEJPH 10.11576 vs

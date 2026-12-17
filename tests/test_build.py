@@ -245,7 +245,7 @@ def test_colleges_from_orcid_departments():
     unclear = paper({"family": "Aziz", "given": "Lina", "orcid": "0000-0004"})
     stated = paper({"family": "Hamdan", "given": "Sara", "orcid": "0000-0001"}, hint=["College of Media"])
     assert build.person_colleges([by_id, by_name, ambiguous, unclear, stated], people, CFG) == 2
-    cols =lambda r: build.match_colleges(r["college_hint"], CFG) or set(r["person_colleges"])  # noqa: E731
+    cols = lambda r: build.own_colleges(r, CFG) or set(r["person_colleges"])  # noqa: E731
     assert cols(by_id) == cols(by_name) == {"College of Business"}
     assert cols(ambiguous) == cols(unclear) == set()
     assert cols(stated) == {"College of Media"}  # the paper's own affiliation text wins
@@ -255,14 +255,29 @@ def test_college_from_department_or_typo():
     def college_of(aff):
         p = person("A", "B", [aff])
         r = {"authors": [p], "investigators": []}
-        assert M.mark_university(r, PAT, AR)
-        return build.match_colleges(r["college_hint"], CFG)
+        res = [re.compile(c["match"], re.I) for c in CFG["colleges"]]
+        assert M.mark_university(r, PAT, AR, None, res)
+        return build.own_colleges(r, CFG)
     assert college_of("Collage of Business, City University Ajman, Ajman, UAE") == {"College of Business"}
     assert college_of("Department of Pediatric Dentistry, City University Ajman, Ajman, UAE") == {"College of Dentistry"}
     assert college_of("Scholars in Media Department, in City University Ajman – CUA, UAE") == {"College of Media"}
     assert college_of("قسم دبلوم الدراسات العليا المهني في التدريس جامعة المدينة عجمان") == {"College of Humanities"}
     assert college_of("City University Ajman, Ajman, United Arab Emirates") == set()
     assert college_of("Research Directorate, City University Ajman") == set()
+    # the former College of Pharmacy, also when the affiliation names a college that no longer exists
+    assert college_of("Pharmacy Department, College of Health Sciences, City University College of Ajman") == \
+        {"College of Pharmacy"}
+    assert college_of("Virology Research Group, College of Pharmacy, City University College of Ajman") == \
+        {"College of Pharmacy"}
+    # a named college still wins over words elsewhere in the department text
+    assert college_of("Department of Pharmacology, College of Dentistry, City University Ajman") == \
+        {"College of Dentistry"}
+    # one author, two affiliations: both count
+    p = person("S", "Alfoteih", ["Department of Dental Surgery, City University Ajman",
+                                 "Department of General Education, City University Ajman"])
+    r = {"authors": [p], "investigators": [], "college_hint": ["College of Dentistry"]}
+    M.mark_university(r, PAT, AR, None, [re.compile(c["match"], re.I) for c in CFG["colleges"]])
+    assert build.own_colleges(r, CFG) == {"College of Dentistry", "College of Humanities"}
 
 
 def test_unique_slugs():

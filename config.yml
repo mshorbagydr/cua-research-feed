@@ -89,6 +89,9 @@ exclude_titles: '(preface|foreword|front matter|back matter|frontmatter|backmatt
 
 # The university's colleges (as on cu.ac.ae). "match" recognises a college from affiliation text.
 colleges:
+  # Former college, kept so its earlier papers are still filed (listed first: "Pharmacy Practice and
+  # Management" belongs here, not to Business).
+  - {name: "College of Pharmacy",   match: 'pharma|صيدل',                                                discipline: "Medicine & Health"}
   - {name: "College of Business",   match: 'business|management|accounting|marketing|finance|إدارة|الأعمال', discipline: "Business & Management"}
   - {name: "College of Dentistry",  match: '\bdent|\boral\b|أسنان',                                               discipline: "Dentistry & Oral Health"}
   - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication"}
@@ -96,7 +99,7 @@ colleges:
   - {name: "College of Technology", match: 'technolog|computing|computer|informat|engineering|تكنولوجيا|تقنية|حاسب', discipline: "Computing & AI"}
   - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|teaching|إنسانية|آداب|تربية|تدريس', discipline: "Humanities & Social Sciences"}
 # Department names (as staff write them on ORCID or in affiliations) that the patterns above miss.
-# Case and extra spaces are ignored. Unclear ones (Quality Assurance, Pharmacy, CEC) are left out.
+# Case and extra spaces are ignored. Unclear ones (Quality Assurance, CEC) are left out.
 college_aliases:
   "HRM": "College of Business"
   "HRMA": "College of Business"

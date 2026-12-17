@@ -43,9 +43,10 @@ def _link_holds(p: dict, confirm: re.Pattern | None) -> bool:
 
 
 def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str],
-                    confirm: re.Pattern | None = None) -> bool:
+                    confirm: re.Pattern | None = None, college_res: list | None = None) -> bool:
     """Flag authors affiliated with the university. Returns True if the record belongs to the feed."""
     colleges = list(rec.get("college_hint") or [])
+    texts = list(rec.get("college_text") or [])
     keys = set(rec.get("home_keys") or [])
     found = False
     for group in ("authors", "investigators"):
@@ -56,9 +57,14 @@ def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str],
                     if pattern.search(seg):
                         hit = True
                         named = find_colleges(seg, ar_map)
-                        # "Department of Pediatric Dentistry, City University Ajman": no "College of",
-                        # so the university's own segment is matched against the college patterns.
-                        colleges += named or [pattern.sub(" ", seg)]
+                        colleges += named
+                        # This affiliation's department text counts when it names no known college:
+                        # "Department of Pediatric Dentistry, City University Ajman" (none named) or
+                        # "Pharmacy Department, College of Health Sciences" (a college that is gone).
+                        known = any(rx.search(n) for n in named for rx in college_res) if college_res \
+                            else bool(named)
+                        if not known:
+                            texts.append(pattern.sub(" ", seg))
             p["home"] = hit
             if hit:
                 found = True
@@ -67,6 +73,7 @@ def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str],
                     keys.add("orcid:" + p["orcid"])
     rec["home_keys"] = sorted(k for k in keys if k)
     rec["college_hint"] = sorted(set(colleges))
+    rec["college_text"] = sorted(set(texts))
     return found
 
 
@@ -160,6 +167,7 @@ def merge_group(group: list[dict]) -> dict:
     m["sources"] = sorted({r["source"] for r in group}, key=lambda s: PRIORITY.index(s) if s in PRIORITY else 9)
     keys = set().union(*[set(r.get("home_keys") or []) for r in group])
     m["college_hint"] = sorted(set().union(*[set(r.get("college_hint") or []) for r in group]))
+    m["college_text"] = sorted(set().union(*[set(r.get("college_text") or []) for r in group]))
     # carry university flags and affiliations onto the chosen author list
     by_key = {}
     for r in group:

@@ -243,6 +243,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
     # Assemble: university authors are recognised per record, then records of the same work are merged.
     ar_map = cfg["university"].get("arabic_colleges") or {}
     confirm = re.compile(uni["link_confirm_pattern"], re.I) if uni.get("link_confirm_pattern") else None
+    college_res = [re.compile(c["match"], re.I) for c in cfg.get("colleges") or []]
 
     def add_subtitle(r):
         sub = (subtitles.get(r.get("doi") or "") or {}).get("sub")
@@ -257,7 +258,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
     for name, c in caches.items():
         for r in c.records():
             r = add_subtitle(json.loads(json.dumps(r)))
-            if M.mark_university(r, pattern, ar_map, confirm) or name in ("orcid", "sheet"):
+            if M.mark_university(r, pattern, ar_map, confirm, college_res) or name in ("orcid", "sheet"):
                 records.append(r)
     wanted_dois = {r["doi"] for r in records if r["source"] in ("ORCID", "Faculty submission") and r["doi"]}
     for d in wanted_dois:
@@ -265,7 +266,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
         if hit:
             r = add_subtitle(json.loads(json.dumps(hit)))
             r["source"] = r.get("source") or "OpenAlex"
-            M.mark_university(r, pattern, ar_map, confirm)
+            M.mark_university(r, pattern, ar_map, confirm, college_res)
             records.append(r)
     merged = [M.merge_group(g) for g in M.cluster(records)]
     merged = [m for m in merged if m.get("type") != "skip" and m.get("title")]
@@ -367,6 +368,12 @@ def match_colleges(hints, cfg: dict) -> set:
     return cols
 
 
+def own_colleges(rec: dict, cfg: dict) -> set:
+    """Colleges from the paper's own affiliations: named colleges, plus the department text of any
+    affiliation whose named college (if any) is not a known one."""
+    return match_colleges(rec.get("college_hint"), cfg) | match_colleges(rec.get("college_text"), cfg)
+
+
 def person_colleges(records: list[dict], people: dict, cfg: dict) -> int:
     """Many sources name only the university. Where a paper's own text gives no college, use the
     department its CUA authors list on their ORCID profiles. Matched by ORCID iD, otherwise by
@@ -386,14 +393,14 @@ def person_colleges(records: list[dict], people: dict, cfg: dict) -> int:
                 found |= by_orcid.get(a.get("orcid") or "") or by_name.get(
                     name_key(a.get("family", ""), a.get("given", "")), set())
         r["person_colleges"] = sorted(found)
-        filled += bool(found) and not match_colleges(r.get("college_hint"), cfg)
+        filled += bool(found) and not own_colleges(r, cfg)
     return filled
 
 
 def derive(rec: dict, cfg: dict, state: dict) -> None:
     """Fields that depend on config, recomputed on every build."""
     official = cfg.get("colleges") or []
-    cols = match_colleges(rec.get("college_hint"), cfg) or set(rec.get("person_colleges") or [])
+    cols = own_colleges(rec, cfg) or set(rec.get("person_colleges") or [])
     rec["college_list"] = sorted(cols) or ["College not stated"]
 
     score: dict[str, int] = {}

@@ -83,7 +83,7 @@ The published site has a page **For the web team** (`integrate.html`) with copy-
 **Own address:** to serve it as e.g. `research.cu.ac.ae`, ask IT for a CNAME record pointing to `YOUR-GITHUB-USERNAME.github.io`, enter it under Settings → Pages → Custom domain, and update `base_url`.
 
 ## Adjusting
-Everything is in `config.yml`: university names and patterns, brand colours (taken from cu.ac.ae's design tokens), the six colleges and how they are recognised, disciplines, sources on or off, ORCID include/exclude lists, and nightly limits.
+Everything is in `config.yml`: university names and patterns, brand colours (taken from cu.ac.ae's design tokens), the colleges (six current, plus the former College of Pharmacy) and how they are recognised, disciplines, sources on or off, ORCID include/exclude lists, and nightly limits.
 
 ## Files
 ```
