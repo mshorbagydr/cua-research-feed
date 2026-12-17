@@ -308,6 +308,11 @@ def test_cover_theme_follows_college_then_discipline():
         assert c.get("cover") in themes and c["cover"] in build.covers.MOTIFS, c["name"]
 
 
+def test_cover_text_has_no_missing_glyphs():
+    assert build.cover_text("Precision\u2010Driven Multi\u2011Cropping") == "Precision-Driven Multi-Cropping"
+    assert build.cover_text("plain title") == "plain title"
+
+
 def test_cover_images(tmp=Path("/tmp")):
     from PIL import Image
     for title, lang in (("Aβ42 and GSK-3β: a dual-target study", "en"), ("دور التمكين النفسي في تحقيق", "ar")):

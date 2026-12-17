@@ -525,6 +525,14 @@ def _mix(a, b, t):
     return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
 
+_COVER_CHARS = str.maketrans({"\u2010": "-", "\u2011": "-", "\u2012": "-", "\u00ad": "", "\u200b": ""})
+
+
+def cover_text(s: str) -> str:
+    """Characters the cover fonts lack (Unicode hyphens, soft hyphens) drawn as plain ones."""
+    return (s or "").translate(_COVER_CHARS)
+
+
 def cover_theme(rec: dict, cfg: dict) -> tuple[str, str]:
     """(theme, label) for a work: its first college's theme, else its first discipline's, else none."""
     col = next((c for c in rec.get("college_list") or [] if c != "College not stated"), "")
@@ -603,7 +611,7 @@ def make_cover(rec: dict, cfg: dict, path: Path) -> None:
         tx = Text(title_fonts, size * S)
         lh = int(size * factor * S)
         max_lines = max(1, (bottom - y) // lh)
-        lines = _wrap(d, rec["title"], tx, text_w, max_lines)
+        lines = _wrap(d, cover_text(rec["title"]), tx, text_w, max_lines)
         if not lines[-1].endswith("…") or size == sizes[-1]:
             break
     for ln in lines:
@@ -611,7 +619,7 @@ def make_cover(rec: dict, cfg: dict, path: Path) -> None:
         y += lh
 
     jt = Text(["Montserrat-Medium.ttf", "NotoNaskhArabic-Regular.ttf", "DejaVuSans.ttf"], 28 * S)
-    venue = _wrap(d, rec["journal_display"] or rec["type_label"], jt, text_w, 1)[0]
+    venue = _wrap(d, cover_text(rec["journal_display"] or rec["type_label"]), jt, text_w, 1)[0]
     jt.draw(d, (edge, H * S - pad - 72 * S), _visual(venue), (255, 255, 255, 225), al)
     meta = " · ".join(x for x in [str(rec.get("year") or ""), rec["type_label"]] if x)
     Text(["Montserrat-Bold.ttf", "DejaVuSans-Bold.ttf"], 25 * S).draw(d, (edge, H * S - pad - 28 * S), meta,
@@ -718,7 +726,7 @@ def ensure_image(rec: dict, cfg: dict, state: dict, http) -> None:
                 break
     if not (img.get("kind") == "figure" and out.exists()):
         theme, label = cover_theme(rec, cfg)
-        h = short_hash(rec["title"] + rec["journal_display"] + str(rec["year"]) + cfg["site"]["brand"]["primary"]
+        h = short_hash(cover_text(rec["title"]) + cover_text(rec["journal_display"]) + str(rec["year"]) + cfg["site"]["brand"]["primary"]
                        + rec["type_label"] + COVER_VERSION + theme + label
                        + str((cfg["site"].get("cover_themes") or {}).get(theme, "")))
         if not out.exists() or img.get("kind") != "generated" or img.get("hash") != h:
