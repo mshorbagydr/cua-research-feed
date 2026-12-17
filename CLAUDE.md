@@ -68,8 +68,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 - Data spot-check (17 Dec), fixed: missing Crossref subtitles on book chapters (38 completed;
   `subtitles.json` cache, ≤150 look-ups/night); ORCID no-DOI copies one year off now merge;
   OpenAlex institution links need a hint in the affiliation text (`link_confirm_pattern`; removed a
-  Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). College gap: 553 of 1,173 works show "College not stated" because sources give only the university name; idea: take each ORCID profile's department to set a college per person.
-  "USA" is a genuine Routledge chapter title.
+  Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). Colleges filled (17 Dec): 553 → 260 works with no college. A paper with no college in its own affiliation text takes its CUA authors' ORCID departments (by ORCID iD, else unique surname + initial: `person_colleges()` in build.py); department-only affiliations ("Department of Pediatric Dentistry, City University Ajman") and the "Collage of" typo are read; odd department names are mapped in `college_aliases` (config.yml). A paper's college = its CUA authors' colleges, not its topic.
 - Known, left as is (need the user's call): 6 papers dated 2003–2009 (SSRN uploads by H. S. Anant
   with a CUA affiliation; face-recognition papers by A. Danti) probably predate CUA employment;
   a few works exist under two DOIs (e.g. Journal of Posthumanism reissues, SEEJPH 10.11576 vs

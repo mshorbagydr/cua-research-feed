@@ -94,8 +94,35 @@ colleges:
   - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication"}
   - {name: "College of Law",        match: '\blaw\b|legal|قانون|حقوق|الشريعة',                             discipline: "Law & Governance"}
   - {name: "College of Technology", match: 'technolog|computing|computer|informat|engineering|تكنولوجيا|تقنية|حاسب', discipline: "Computing & AI"}
-  - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|إنسانية|آداب|تربية', discipline: "Humanities & Social Sciences"}
-college_aliases: {}
+  - {name: "College of Humanities", match: 'humanit|general education|education|social science|\barts\b|language|teaching|إنسانية|آداب|تربية|تدريس', discipline: "Humanities & Social Sciences"}
+# Department names (as staff write them on ORCID or in affiliations) that the patterns above miss.
+# Case and extra spaces are ignored. Unclear ones (Quality Assurance, Pharmacy, CEC) are left out.
+college_aliases:
+  "HRM": "College of Business"
+  "HRMA": "College of Business"
+  "Human Resource Department": "College of Business"
+  "Hospitality and Tourism": "College of Business"
+  "MBA": "College of Business"
+  "COB": "College of Business"
+  "MIS": "College of Business"
+  "IT / MIS": "College of Business"
+  "IT": "College of Technology"
+  "Artificial Intelligence": "College of Technology"
+  "PR and Advertising": "College of Media"
+  "PRA": "College of Media"
+  "Advertising & Public Relations": "College of Media"
+  "Public Relations and Advertising": "College of Media"
+  "Restorative and Prosthodontic Unit": "College of Dentistry"
+  "English": "College of Humanities"
+  "Sociology": "College of Humanities"
+  "Psychology": "College of Humanities"
+  "Psychology Department": "College of Humanities"
+  "PPTD": "College of Humanities"
+  "Professional Postgraduate Diploma in Teaching": "College of Humanities"
+  "Professional Diploma in Teaching": "College of Humanities"
+  "Department of Curriculum and Teaching Methods": "College of Humanities"
+  "دبلوم الدراسات العليا المهنية في التدريس": "College of Humanities"
+  "علوم الانسانيه": "College of Humanities"
 
 # Disciplines. A paper gets up to three, scored from its journal name, OpenAlex research field,
 # keywords and title, plus its college. Patterns are case-insensitive regular expressions.

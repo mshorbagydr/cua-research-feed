@@ -229,6 +229,42 @@ def test_front_matter_is_dropped():
         assert not front.fullmatch(clean(t)), t
 
 
+def test_colleges_from_orcid_departments():
+    people = {
+        "0000-0001": {"given": "Sara", "family": "Hamdan", "college": "HRM", "windows": [[2019, 9999]]},
+        "0000-0002": {"given": "Omar", "family": "Saleh", "college": "Collage of Dentistry", "windows": [[2015, 9999]]},
+        "0000-0003": {"given": "Omar", "family": "Saleh", "college": "College of Law", "windows": [[2020, 9999]]},
+        "0000-0004": {"given": "Lina", "family": "Aziz", "college": "Quality Assurance", "windows": [[2020, 9999]]},
+    }
+
+    def paper(*authors, hint=()):
+        return {"authors": [dict(a, home=True) for a in authors], "college_hint": list(hint)}
+    by_id = paper({"family": "Hamdan", "given": "S.", "orcid": "0000-0001"})
+    by_name = paper({"family": "Hamdan", "given": "Sara", "orcid": ""})
+    ambiguous = paper({"family": "Saleh", "given": "O", "orcid": ""})          # two staff: no guess
+    unclear = paper({"family": "Aziz", "given": "Lina", "orcid": "0000-0004"})
+    stated = paper({"family": "Hamdan", "given": "Sara", "orcid": "0000-0001"}, hint=["College of Media"])
+    assert build.person_colleges([by_id, by_name, ambiguous, unclear, stated], people, CFG) == 2
+    cols =lambda r: build.match_colleges(r["college_hint"], CFG) or set(r["person_colleges"])  # noqa: E731
+    assert cols(by_id) == cols(by_name) == {"College of Business"}
+    assert cols(ambiguous) == cols(unclear) == set()
+    assert cols(stated) == {"College of Media"}  # the paper's own affiliation text wins
+
+
+def test_college_from_department_or_typo():
+    def college_of(aff):
+        p = person("A", "B", [aff])
+        r = {"authors": [p], "investigators": []}
+        assert M.mark_university(r, PAT, AR)
+        return build.match_colleges(r["college_hint"], CFG)
+    assert college_of("Collage of Business, City University Ajman, Ajman, UAE") == {"College of Business"}
+    assert college_of("Department of Pediatric Dentistry, City University Ajman, Ajman, UAE") == {"College of Dentistry"}
+    assert college_of("Scholars in Media Department, in City University Ajman – CUA, UAE") == {"College of Media"}
+    assert college_of("قسم دبلوم الدراسات العليا المهني في التدريس جامعة المدينة عجمان") == {"College of Humanities"}
+    assert college_of("City University Ajman, Ajman, United Arab Emirates") == set()
+    assert college_of("Research Directorate, City University Ajman") == set()
+
+
 def test_unique_slugs():
     # Two different works with the same title and no DOI/PMID once crashed the nightly build.
     a = {"title": "Same title", "year": 2024, "journal_display": "Journal A", "authors": [{"short": "Ali A"}]}

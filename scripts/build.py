@@ -42,8 +42,8 @@ import src_openalex  # noqa: E402
 import src_orcid  # noqa: E402
 import src_pubmed  # noqa: E402
 import src_sheet  # noqa: E402
-from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, log, norm_doi,  # noqa: E402
-                    short_hash, smart_title, warn)
+from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, log, name_key,  # noqa: E402
+                    norm_doi, short_hash, smart_title, warn)
 from src_pubmed import parse_article  # noqa: E402,F401  (re-exported for tests)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -274,6 +274,9 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
     front = re.compile(cfg["exclude_titles"], re.I) if cfg.get("exclude_titles") else None
     if front:
         merged = [m for m in merged if not front.fullmatch(re.sub(r"[\W_]+", " ", m["title"]).strip())]
+    filled = person_colleges(merged, load_json(CACHE / "orcid_people.json", {}), cfg)
+    if filled:
+        log(f"Colleges: {filled} publications placed from their authors' ORCID departments")
     log(f"Merged: {len(records)} source records -> {len(merged)} unique publications")
     return merged, report
 
@@ -351,16 +354,46 @@ def enrich(rec: dict) -> dict:
     return rec
 
 
-def derive(rec: dict, cfg: dict, state: dict) -> None:
-    """Fields that depend on config, recomputed on every build."""
+def match_colleges(hints, cfg: dict) -> set:
+    """Free-text college/department names -> the official college names in config.yml."""
     official = cfg.get("colleges") or []
-    aliases = {k.lower(): v for k, v in (cfg.get("college_aliases") or {}).items()}
+    aliases = {re.sub(r"\s+", " ", k).strip().lower(): v for k, v in (cfg.get("college_aliases") or {}).items()}
     cols = set()
-    for hint in rec.get("college_hint") or []:
-        h = aliases.get(hint.lower(), hint)
+    for hint in hints or []:
+        h = aliases.get(re.sub(r"\s+", " ", hint).strip().lower(), hint)
         hit = next((c["name"] for c in official if re.search(c["match"], h, re.I)), None)
         if hit:
             cols.add(hit)
+    return cols
+
+
+def person_colleges(records: list[dict], people: dict, cfg: dict) -> int:
+    """Many sources name only the university. Where a paper's own text gives no college, use the
+    department its CUA authors list on their ORCID profiles. Matched by ORCID iD, otherwise by
+    surname + first initial when that is unique among staff. Returns how many papers gained one."""
+    by_orcid, by_name = {}, {}
+    for oid, p in people.items():
+        cols = match_colleges([p.get("college") or ""], cfg) if p.get("windows") else set()
+        if cols:
+            by_orcid[oid] = cols
+            by_name.setdefault(name_key(p.get("family", ""), p.get("given", "")), []).append(cols)
+    by_name = {k: v[0] for k, v in by_name.items() if k and len(v) == 1}
+    filled = 0
+    for r in records:
+        found = set()
+        for a in r.get("authors") or []:
+            if a.get("home"):
+                found |= by_orcid.get(a.get("orcid") or "") or by_name.get(
+                    name_key(a.get("family", ""), a.get("given", "")), set())
+        r["person_colleges"] = sorted(found)
+        filled += bool(found) and not match_colleges(r.get("college_hint"), cfg)
+    return filled
+
+
+def derive(rec: dict, cfg: dict, state: dict) -> None:
+    """Fields that depend on config, recomputed on every build."""
+    official = cfg.get("colleges") or []
+    cols = match_colleges(rec.get("college_hint"), cfg) or set(rec.get("person_colleges") or [])
     rec["college_list"] = sorted(cols) or ["College not stated"]
 
     score: dict[str, int] = {}

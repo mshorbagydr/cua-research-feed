@@ -12,7 +12,7 @@ import re
 from common import detect_lang, name_key, title_key
 
 PRIORITY = ["PubMed", "Crossref", "OpenAlex", "Faculty submission", "ORCID"]
-COLLEGE_EN = re.compile(r"\b(College|Faculty|School)\s+of\s+([A-Z][A-Za-z&,\- ]*?[A-Za-z])(?=\s*(?:,|;|$|\(|-|–))")
+COLLEGE_EN = re.compile(r"\b(College|Collage|Faculty|School)\s+of\s+([A-Z][A-Za-z&,\- ]*?[A-Za-z])(?=\s*(?:,|;|$|\(|-|–))")
 COLLEGE_AR = re.compile(r"كلية\s+([^\s،,؛;\-]+(?:\s+(?!جامعة)[^\s،,؛;\-]+){0,2})")
 
 
@@ -23,7 +23,7 @@ def _rank(rec: dict) -> int:
 def find_colleges(segment: str, ar_map: dict[str, str]) -> list[str]:
     out = []
     for m in COLLEGE_EN.finditer(segment):
-        out.append(f"{m.group(1)} of {m.group(2).strip()}")
+        out.append(f"College of {m.group(2).strip()}")
     for m in COLLEGE_AR.finditer(segment):
         phrase = m.group(1).strip()
         hit = next((en for ar, en in ar_map.items() if phrase.startswith(ar)), None)
@@ -55,7 +55,10 @@ def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str],
                 for seg in re.split(r";", aff):
                     if pattern.search(seg):
                         hit = True
-                        colleges += find_colleges(seg, ar_map)
+                        named = find_colleges(seg, ar_map)
+                        # "Department of Pediatric Dentistry, City University Ajman": no "College of",
+                        # so the university's own segment is matched against the college patterns.
+                        colleges += named or [pattern.sub(" ", seg)]
             p["home"] = hit
             if hit:
                 found = True
