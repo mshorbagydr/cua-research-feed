@@ -1,11 +1,12 @@
 {
-"finished_utc": "2026-12-17T05:39:29+00:00",
-"publications": 10,
+"finished_utc": "2026-12-17T06:09:11+00:00",
+"publications": 1181,
 "sources": {
-"crossref": "fixtures",
-"openalex": "fixtures",
-"orcid": "fixtures",
-"pubmed": "fixtures",
-"sheet": "fixtures"
+"Crossref": "ok",
+"DOI look-ups": "ok",
+"Faculty submissions": "ok",
+"ORCID": "ok",
+"OpenAlex": "ok",
+"PubMed": "ok"
 }
 }
