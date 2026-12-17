@@ -60,7 +60,15 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 ## Where it stands (17 Dec 2026)
 - Moved from the chat into this folder. On this Mac: all 14 tests pass and the fixture build works
   (12 records → 10 publications; branding, filters and Arabic render correctly).
-- **Never run against the live services yet**: the first live/nightly run is the real test.
+- **Live since 17 Dec 2026.** First full run (all sources OK): PubMed 129, OpenAlex 810, Crossref
+  125, ORCID 825 works from 158 staff profiles → 1,181 unique publications, 476 CUA authors,
+  537 free full text, 4 languages. Build ~3 min. Nightly at 02:17 UAE.
+- Fixed on GitHub: works sharing a title with no DOI/PMID crashed the build (duplicate slug);
+  `unique_slug()` in build.py now adds a stable suffix (test `test_unique_slugs`).
+- To review: some ORCID-only items have odd titles (e.g. one card titled just "USA"); spot-check
+  ORCID data quality. Actions warn that Node 20 actions are deprecated (checkout@v4 etc.):
+  bump action versions when convenient.
+- Workflow commits data to `main` nightly: always `git pull --rebase` before editing here.
 - ORCID reader is the least tested part. ORCID profiles without a CUA start date count all works.
 - GitHub: **public** repo https://github.com/mshorbagydr/cua-research-feed (public because GitHub
   Pages on a private repo needs a paid plan). Site: https://mshorbagydr.github.io/cua-research-feed/.
@@ -72,11 +80,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 - The user adds secrets (OPENALEX_API_KEY) themselves; Claude does not type API keys.
 
 ## Next steps
-1. Get a free OpenAlex API key and the Research Office contact e-mail; set `contact_email`.
-2. Optional: live build on this Mac to check real data before going public.
-3. Create the GitHub repo `cua-research-feed` (public, preferably a Research Office account); the
-   user signs in to GitHub themselves. Push from here with git.
-4. On GitHub: Pages source = GitHub Actions; workflow permissions = read and write; secret
-   `OPENALEX_API_KEY` (optional `NCBI_API_KEY`); set `base_url`; Run workflow.
-5. Check the first results (ORCID accuracy, Arabic detection, college assignment).
-6. Later: faculty Google Form, embed on cu.ac.ae, custom domain research.cu.ac.ae.
+1. Replace the placeholder `contact_email` in `config.yml` with the Research Office address.
+2. Check the first results: ORCID accuracy, Arabic detection, college assignment, odd titles.
+3. Optional: faculty Google Form (README), `NCBI_API_KEY` secret.
+4. Later: embed on cu.ac.ae (integrate.html), custom domain research.cu.ac.ae.
