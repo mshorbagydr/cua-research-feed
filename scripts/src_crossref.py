@@ -11,7 +11,7 @@ from common import (Http, TYPE_MAP, date_parts, inline_html_from_markup, log, ne
                     strip_tags)
 
 API = "https://api.crossref.org/works"
-SELECT = ("DOI,title,author,container-title,short-container-title,volume,issue,page,published,issued,type,"
+SELECT = ("DOI,title,subtitle,author,container-title,short-container-title,volume,issue,page,published,issued,type,"
           "abstract,URL,publisher,ISSN,subject,is-referenced-by-count,license")
 
 
@@ -23,11 +23,28 @@ def _date(item: dict) -> dict | None:
     return None
 
 
+def with_subtitle(title: str, subtitle: str) -> str:
+    """'Navigating the Future' + 'The Impact of ...' -> 'Navigating the Future: The Impact of ...'.
+    Book chapters (IGI Global especially) keep the second half of their title in Crossref's subtitle."""
+    title, subtitle = (title or "").strip(), (subtitle or "").strip()
+    if not subtitle or subtitle.lower() in title.lower():
+        return title
+    return f"{title.rstrip(':')}: {subtitle}" if title else subtitle
+
+
+def subtitle_of(item: dict) -> str:
+    return strip_tags(" ".join(item.get("subtitle") or []))
+
+
 def to_record(item: dict) -> dict:
     rec = new_record("Crossref")
     rec["doi"] = norm_doi(item.get("DOI"))
-    rec["title"] = strip_tags(" ".join(item.get("title") or []))
-    rec["title_html"] = inline_html_from_markup(" ".join(item.get("title") or []))
+    raw = " ".join(item.get("title") or [])
+    sub = subtitle_of(item)
+    rec["title"] = with_subtitle(strip_tags(raw), sub)
+    if rec["title"] != strip_tags(raw):
+        rec["title_short"] = strip_tags(raw)  # still matches copies that only have the main title
+    rec["title_html"] = with_subtitle(inline_html_from_markup(raw), sub.replace("&", "&amp;").replace("<", "&lt;"))
     if item.get("abstract"):
         h = inline_html_from_markup(item["abstract"])
         rec["abstract"] = [{"label": "", "html": h, "text": strip_tags(item["abstract"])}]
@@ -69,6 +86,16 @@ def harvest(http: Http, names: list[str], pattern, days: int, rows: int = 400) -
                 out.append(to_record(it))
     log(f"Crossref: {len(out)} recently registered works with a verified university affiliation")
     return out
+
+
+def subtitle_by_doi(http: Http, doi: str) -> str | None:
+    """The Crossref subtitle for a DOI ('' if it has none), or None if Crossref could not be asked."""
+    try:
+        return subtitle_of(http.get(f"{API}/{doi}", {"mailto": http.email}).json()["message"])
+    except Exception as e:
+        if getattr(getattr(e, "response", None), "status_code", None) == 404:
+            return ""  # not a Crossref DOI (e.g. Zenodo/DataCite): nothing to add, don't ask again
+        return None
 
 
 def by_doi(http: Http, doi: str) -> dict | None:

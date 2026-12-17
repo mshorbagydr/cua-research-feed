@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import html
 import io
 import json
 import math
@@ -105,6 +106,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
     keep = int(cfg["fetch"].get("keep_missing_days", 30))
     caches = {n: SourceCache(n, keep) for n in ("pubmed", "openalex", "crossref", "orcid", "sheet")}
     doi_cache = load_json(CACHE / "doi_lookup.json", {})
+    subtitles = load_json(CACHE / "subtitles.json", {})
     report = {}
 
     def run(name, fn):
@@ -211,33 +213,67 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
                     doi_cache[d] = {"rec": rec, "checked": TODAY.isoformat()}
                 log(f"DOI look-ups: {len(wanted)} works from ORCID/submissions completed")
             run("DOI look-ups", lookup)
+
+        # OpenAlex drops subtitles, so short titles such as "Navigating the Future" are checked once
+        # against Crossref, which keeps "The Impact and Advancements of ..." as a separate subtitle.
+        from_crossref = {r["doi"] for r in caches["crossref"].records()}
+        pool = [r for n in ("openalex", "orcid", "sheet") for r in caches[n].records()]
+        pool += [v["rec"] for v in doi_cache.values() if v.get("rec")]
+        short = sorted({r["doi"] for r in pool if r.get("doi") and r["doi"] not in from_crossref
+                        and r["doi"] not in subtitles and len((r.get("title") or "").split()) <= 6})
+        if short:
+            def subtitle_lookup():
+                cap = int(cfg["fetch"].get("subtitle_lookups_per_night", 150))
+                added = 0
+                for d in short[:cap]:
+                    sub = src_crossref.subtitle_by_doi(http, d)
+                    if sub is not None:
+                        subtitles[d] = {"sub": sub, "checked": TODAY.isoformat()}
+                        added += bool(sub)
+                log(f"Subtitles: {min(len(short), cap)} short titles checked, {added} completed")
+            run("Subtitles", subtitle_lookup)
     for c in caches.values():
         dropped = c.expire()
         if dropped:
             log(f"{c.path.stem}: {dropped} entries removed (not seen for {keep} days)")
         c.save()
     save_json(CACHE / "doi_lookup.json", doi_cache)
+    save_json(CACHE / "subtitles.json", subtitles)
 
     # Assemble: university authors are recognised per record, then records of the same work are merged.
     ar_map = cfg["university"].get("arabic_colleges") or {}
+    confirm = re.compile(uni["link_confirm_pattern"], re.I) if uni.get("link_confirm_pattern") else None
+
+    def add_subtitle(r):
+        sub = (subtitles.get(r.get("doi") or "") or {}).get("sub")
+        if sub and sub.lower() not in r["title"].lower():
+            r["title_short"] = r["title"]
+            r["title"] = src_crossref.with_subtitle(r["title"], sub)
+            if r.get("title_html"):
+                r["title_html"] = src_crossref.with_subtitle(r["title_html"], html.escape(sub, quote=False))
+        return r
+
     records = []
     for name, c in caches.items():
         for r in c.records():
-            r = json.loads(json.dumps(r))
-            if M.mark_university(r, pattern, ar_map) or name in ("orcid", "sheet"):
+            r = add_subtitle(json.loads(json.dumps(r)))
+            if M.mark_university(r, pattern, ar_map, confirm) or name in ("orcid", "sheet"):
                 records.append(r)
     wanted_dois = {r["doi"] for r in records if r["source"] in ("ORCID", "Faculty submission") and r["doi"]}
     for d in wanted_dois:
         hit = (doi_cache.get(d) or {}).get("rec")
         if hit:
-            r = json.loads(json.dumps(hit))
+            r = add_subtitle(json.loads(json.dumps(hit)))
             r["source"] = r.get("source") or "OpenAlex"
-            M.mark_university(r, pattern, ar_map)
+            M.mark_university(r, pattern, ar_map, confirm)
             records.append(r)
     merged = [M.merge_group(g) for g in M.cluster(records)]
     merged = [m for m in merged if m.get("type") != "skip" and m.get("title")]
     excluded = set(cfg.get("exclude_types") or [])
     merged = [m for m in merged if m.get("type") not in excluded]
+    front = re.compile(cfg["exclude_titles"], re.I) if cfg.get("exclude_titles") else None
+    if front:
+        merged = [m for m in merged if not front.fullmatch(re.sub(r"[\W_]+", " ", m["title"]).strip())]
     log(f"Merged: {len(records)} source records -> {len(merged)} unique publications")
     return merged, report
 

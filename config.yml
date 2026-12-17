@@ -21,6 +21,12 @@ university:
   # one real match are kept, so "City University of London" + another author in "Ajman" is ignored.
   affiliation_pattern: 'city\s+university(\s+college)?(\s+of)?[\s,\-]*ajman|جامعة\s*(ال)?مدينة\s*[-،,]?\s*عجمان|(ال)?مدينة\s+(ال)?جامعية\s*[-،,]?\s*(ب|في\s+)?عجمان'
 
+  # OpenAlex also links authors to the university itself, which catches unusual spellings
+  # ("City Unviersity Ajman", "Ajman City University"). That link is only trusted when the author's
+  # affiliation text is blank or at least hints at the university, so a mis-link to another
+  # institution (e.g. "CUCA" in Brazil) is ignored.
+  link_confirm_pattern: 'ajman|عجمان|\bCUA\b|كلية\s+المدينة|جامعة\s+المدينة|المدينة\s+الجامعية'
+
   # Arabic college names in affiliations -> the official English college name
   arabic_colleges:
     "إدارة الأعمال": "College of Business"
@@ -78,6 +84,8 @@ sources:
 
 # Publication types never shown
 exclude_types: ["skip"]
+# Book front and back matter listed as separate works (whole title, case and punctuation ignored)
+exclude_titles: '(preface|foreword|front matter|back matter|frontmatter|backmatter|table of contents|contents|index|editorial board|title page|copyright page|acknowledge?ments?|list of contributors|about the (editors?|authors?|contributors)|مقدمة|تقديم|الفهرس)'
 
 # The university's colleges (as on cu.ac.ae). "match" recognises a college from affiliation text.
 colleges:
@@ -109,5 +117,6 @@ fetch:
   refresh_recent_days: 120      # PubMed records this young are re-read nightly (pages fill in later)
   figure_retry_nights: 30       # nights to keep looking for an open-access figure
   figure_lookups_per_night: 40  # cap, so a slow image server never holds up the nightly run
+  subtitle_lookups_per_night: 150  # short titles checked once against Crossref for a missing subtitle
   keep_missing_days: 30         # drop a record when no source has returned it for this long
   contact_email: "research-office@example.ac.ae"   # sent to PubMed/Crossref/OpenAlex as their policies ask

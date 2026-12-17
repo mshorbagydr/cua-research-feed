@@ -31,14 +31,26 @@ def find_colleges(segment: str, ar_map: dict[str, str]) -> list[str]:
     return out
 
 
-def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str]) -> bool:
+def _link_holds(p: dict, confirm: re.Pattern | None) -> bool:
+    """OpenAlex's own institution link. It is right far more often than the strict name pattern
+    (it catches spellings like "City Unviersity Ajman"), but now and then it links a different
+    institution (e.g. "CUCA" in Brazil). With `confirm`, the link only counts when the author's
+    affiliation text is blank or at least hints at the university."""
+    if not p.get("inst_home"):
+        return False
+    affs = p.get("affiliations") or []
+    return confirm is None or not affs or any(confirm.search(a) for a in affs)
+
+
+def mark_university(rec: dict, pattern: re.Pattern, ar_map: dict[str, str],
+                    confirm: re.Pattern | None = None) -> bool:
     """Flag authors affiliated with the university. Returns True if the record belongs to the feed."""
     colleges = list(rec.get("college_hint") or [])
     keys = set(rec.get("home_keys") or [])
     found = False
     for group in ("authors", "investigators"):
         for p in rec[group]:
-            hit = bool(p.get("home") or p.get("inst_home"))
+            hit = bool(p.get("home") or _link_holds(p, confirm))
             for aff in p.get("affiliations") or []:
                 for seg in re.split(r";", aff):
                     if pattern.search(seg):
@@ -82,6 +94,14 @@ def _keys(rec: dict) -> list[str]:
     tk = title_key(rec.get("title", ""), y)
     if tk and len(tk) > 25:
         ks.append("t:" + tk)
+        # An ORCID or form entry without DOI/PMID often gives the year one off (online vs print),
+        # so let it also join the same title one year either side.
+        if not (rec.get("doi") or rec.get("pmid")) and str(y).isdigit():
+            ks += ["t:" + title_key(rec["title"], int(y) + d) for d in (-1, 1)]
+    # A title completed with its Crossref subtitle still matches copies that only have the main title.
+    sk = title_key(rec.get("title_short", ""), y)
+    if sk and len(sk) > 25:
+        ks.append("t:" + sk)
     return ks
 
 

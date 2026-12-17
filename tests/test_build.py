@@ -180,6 +180,55 @@ def test_helpers():
     assert person("", "الدرباشي خالد")["short"] == "الدرباشي خالد"
 
 
+def test_openalex_link_needs_a_hint():
+    confirm = re.compile(CFG["university"]["link_confirm_pattern"], re.I)
+
+    def rec(affs):
+        p = person("Ana", "Druziki", affs)
+        p["inst_home"] = True
+        return {"authors": [p], "investigators": []}
+    assert not M.mark_university(rec(["CUCA", "Centro Universitário Campos de Andrade"]), PAT, AR, confirm)
+    assert M.mark_university(rec(["City Unviersity Ajman,Ajman,United Arab Emirates"]), PAT, AR, confirm)
+    assert M.mark_university(rec(["كلية المدينة الجامعية والكلية الجامعية للأم"]), PAT, AR, confirm)
+    assert M.mark_university(rec([]), PAT, AR, confirm)          # blank text: trust OpenAlex
+    assert M.mark_university(rec(["CUCA"]), PAT, AR)             # no check configured: as before
+
+
+def test_subtitle_is_added():
+    assert src_crossref.with_subtitle("Navigating the Future", "The Impact of Contactless Technology") == \
+        "Navigating the Future: The Impact of Contactless Technology"
+    assert src_crossref.with_subtitle("USA", "") == "USA"
+    assert src_crossref.with_subtitle("A: B", "B") == "A: B"
+    r = src_crossref.to_record({"DOI": "10.4018/x.ch1", "title": ["Towards Net-Zero Cities"],
+                                "subtitle": ["AI Powered Strategies"], "type": "book-chapter"})
+    assert r["title"] == "Towards Net-Zero Cities: AI Powered Strategies"
+    # the completed title still merges with an ORCID copy that has only the main title
+    r["pub_date"] = {"year": 2026}
+    orcid = {"source": "ORCID", "doi": "", "title": "Towards Net-Zero Cities", "pub_date": {"year": 2026}}
+    long_main = dict(r, title="Digital Twins in Biomedical Engineering: A Review",
+                     title_short="Digital Twins in Biomedical Engineering")
+    orcid2 = dict(orcid, title="Digital Twins in Biomedical Engineering")
+    assert len(M.cluster([long_main, orcid2])) == 1
+
+
+def test_orcid_copy_one_year_off_is_merged():
+    t = "Does CEO Power Affect Audit Report Lag in the Gulf Cooperation Council"
+    with_doi = {"source": "OpenAlex", "doi": "10.1504/gber.2024.140234", "title": t, "pub_date": {"year": 2023}}
+    orcid = {"source": "ORCID", "doi": "", "title": t, "pub_date": {"year": 2024}}
+    other = {"source": "OpenAlex", "doi": "10.1/other", "title": t, "pub_date": {"year": 2026}}
+    groups = M.cluster([with_doi, orcid, other])
+    assert sorted(len(g) for g in groups) == [1, 2]
+
+
+def test_front_matter_is_dropped():
+    front = re.compile(CFG["exclude_titles"], re.I)
+    clean = lambda t: re.sub(r"[\W_]+", " ", t).strip()  # noqa: E731
+    for t in ("Preface", "Foreword.", "Front Matter", "مقدمة", "About the Editors"):
+        assert front.fullmatch(clean(t)), t
+    for t in ("USA", "Preface to a theory of audit lag", "Indexing Arabic text"):
+        assert not front.fullmatch(clean(t)), t
+
+
 def test_unique_slugs():
     # Two different works with the same title and no DOI/PMID once crashed the nightly build.
     a = {"title": "Same title", "year": 2024, "journal_display": "Journal A", "authors": [{"short": "Ali A"}]}
