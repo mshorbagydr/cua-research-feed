@@ -2761,6 +2761,104 @@
 },
 "seen": "2026-12-24"
 },
+"10.1108/jfra-03-2023-0113": {
+"rec": {
+"abstract": [
+{
+"html": "Purpose This study aims to investigate whether organizational complexity (hereafter firm complexity) increases audit report lag (ARL) in a unique environment of GCC countries. Design/methodology/approach The research study uses a panel data set of 6,084 firm-year observations of nonfinancial firms from GCC economies from 2009 to 2022. First, the study uses an ordinary least square estimator to examine the association of firm complexity with ARL. Second, for robustness purposes, the study applies the propensity score matching technique. Findings This research study finds that the firms’ complexity increases ARL. Supporting the argument that auditors respond to firm complexity with increased effort, the authors find a positive relation of firm complexity with ARL. This relationship is augmented by auditor change, auditors’ tenure, auditor-qualified opinion and adoption of IFRS. In addition, the authors also find that Big-4 and audit firm industry specialization curtail the positive impact of firm complexity on ARL. Research limitations/implications Firms in the GCC have less time to complete their audit and complex firms are likelier to have bigger ARLs. This study provided evidence regarding the curtailing effect of audit quality in GCC. Our findings suggest policymakers and reformers choose improved audit quality to reduce the possibility of larger ARL. Originality/value This study enriches the scholarship by presenting a mechanism for reducing the ARL of complex firms through higher audit quality. This study contributes to agency theory by emphasizing audit quality’s important role in emerging markets.",
+"label": "",
+"text": "Purpose This study aims to investigate whether organizational complexity (hereafter firm complexity) increases audit report lag (ARL) in a unique environment of GCC countries. Design/methodology/approach The research study uses a panel data set of 6,084 firm-year observations of nonfinancial firms from GCC economies from 2009 to 2022. First, the study uses an ordinary least square estimator to examine the association of firm complexity with ARL. Second, for robustness purposes, the study applies the propensity score matching technique. Findings This research study finds that the firms’ complexity increases ARL. Supporting the argument that auditors respond to firm complexity with increased effort, the authors find a positive relation of firm complexity with ARL. This relationship is augmented by auditor change, auditors’ tenure, auditor-qualified opinion and adoption of IFRS. In addition, the authors also find that Big-4 and audit firm industry specialization curtail the positive impact of firm complexity on ARL. Research limitations/implications Firms in the GCC have less time to complete their audit and complex firms are likelier to have bigger ARLs. This study provided evidence regarding the curtailing effect of audit quality in GCC. Our findings suggest policymakers and reformers choose improved audit quality to reduce the possibility of larger ARL. Originality/value This study enriches the scholarship by presenting a mechanism for reducing the ARL of complex firms through higher audit quality. This study contributes to agency theory by emphasizing audit quality’s important role in emerging markets."
+}
+],
+"authors": [
+{
+"affiliations": [
+"City University Ajman College of Business, , Ajman, and Putra Business School, Serdang, Malaysia"
+],
+"collective": false,
+"family": "Khan",
+"given": "Faisal",
+"home": false,
+"name": "Faisal Khan",
+"orcid": "",
+"short": "Khan F"
+},
+{
+"affiliations": [
+"Putra Business School , Serdang,"
+],
+"collective": false,
+"family": "Abdul-Hamid",
+"given": "Mohamad Ali Bin",
+"home": false,
+"name": "Mohamad Ali Bin Abdul-Hamid",
+"orcid": "",
+"short": "Abdul-Hamid MAB"
+},
+{
+"affiliations": [
+"Universiti Putra Malaysia School of Business and Economics, , Serdang,"
+],
+"collective": false,
+"family": "Fauzi Saidin",
+"given": "Saidatunur",
+"home": false,
+"name": "Saidatunur Fauzi Saidin",
+"orcid": "",
+"short": "Fauzi Saidin S"
+},
+{
+"affiliations": [
+"City University Ajman College of Business, , Ajman,"
+],
+"collective": false,
+"family": "Hussain",
+"given": "Shatha",
+"home": false,
+"name": "Shatha Hussain",
+"orcid": "",
+"short": "Hussain S"
+}
+],
+"cited_by": 16,
+"college_hint": [],
+"doi": "10.1108/jfra-03-2023-0113",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "1985-2517",
+"issue": "1",
+"journal": "Journal of Financial Reporting and Accounting",
+"journal_abbr": "",
+"keywords": [],
+"language": "",
+"license": "",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "23-45",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 13,
+"month": 10,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "Emerald",
+"source": "Crossref",
+"status": "",
+"title": "Organizational complexity and audit report lag in GCC economies: the moderating role of audit quality",
+"title_html": "Organizational complexity and audit report lag in GCC economies: the moderating role of audit quality",
+"topic": {},
+"type": "article",
+"url": "https://doi.org/10.1108/jfra-03-2023-0113",
+"volume": "24"
+},
+"seen": "2026-12-24"
+},
 "10.1108/jm2-02-2025-0080": {
 "rec": {
 "abstract": [
