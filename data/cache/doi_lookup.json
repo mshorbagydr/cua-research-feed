@@ -1,6 +1,6 @@
 {
 "10.1002/bse.71730": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -96,10 +96,12 @@
 },
 "pub_types": [],
 "publisher": "Wiley",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Do ESG‐Oriented Common Institutional Investors Reduce ESG Strategic Dissimilarity? Evidence From Multinational Firms",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Corporate Social Responsibility Reporting",
@@ -111,7 +113,7 @@
 }
 },
 "10.1002/ptr.8174": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -224,10 +226,12 @@
 },
 "pub_types": [],
 "publisher": "Wiley",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Effect of hesperidin on blood pressure and lipid profile: A systematic review and meta‐analysis of randomized controlled trials",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Pharmacology, Toxicology and Pharmaceutics",
 "name": "Bioactive Compounds in Plants",
@@ -239,7 +243,7 @@
 }
 },
 "10.1002/sd.71936": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -350,10 +354,12 @@
 },
 "pub_types": [],
 "publisher": "Wiley",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Unlocking Environmental Performance Through Board Capital: The Mediating Role of Strategic Environmental Orientation in GCC Firms",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Corporate Social Responsibility Reporting",
@@ -365,7 +371,7 @@
 }
 },
 "10.1007/11612032_15": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -405,7 +411,7 @@
 "investigators": [],
 "issn": "0302-9743",
 "issue": "",
-"journal": "Lecture notes in computer science",
+"journal": "Lecture Notes in Computer Science",
 "journal_abbr": "",
 "keywords": [
 "face recognition",
@@ -432,10 +438,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Combining Geometric and Gabor Features for Face Recognition",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face and Expression Recognition",
@@ -447,7 +455,7 @@
 }
 },
 "10.1007/978-3-030-33596-0": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -494,7 +502,7 @@
 "investigators": [],
 "issn": "1868-4394",
 "issue": "",
-"journal": "Intelligent systems reference library",
+"journal": "Intelligent Systems Reference Library",
 "journal_abbr": "",
 "keywords": [
 "Internet of Things",
@@ -516,10 +524,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Nature",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Principles of Internet of Things (IoT) Ecosystem: Insight Paradigm",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Computer Science",
 "name": "Internet of Things and AI",
@@ -531,7 +541,7 @@
 }
 },
 "10.1007/978-3-030-97196-0_14": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -584,7 +594,7 @@
 "investigators": [],
 "issn": "2363-6084",
 "issue": "",
-"journal": "Proceedings in adaptation, learning and optimization",
+"journal": "Proceedings in Adaptation, Learning and Optimization",
 "journal_abbr": "",
 "keywords": [
 "age estimation",
@@ -610,10 +620,12 @@
 },
 "pub_types": [],
 "publisher": "Springer International Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Age Estimation of a Person by Compound Stratum Practice in ANN Using n-Sigma Limits",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face recognition and analysis",
@@ -625,7 +637,7 @@
 }
 },
 "10.1007/978-3-031-52280-2": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -685,7 +697,7 @@
 "short": "Gupta B"
 }
 ],
-"cited_by": 76,
+"cited_by": 77,
 "college_hint": [],
 "doi": "10.1007/978-3-031-52280-2",
 "entrez_date": null,
@@ -694,7 +706,7 @@
 "investigators": [],
 "issn": "2197-6511",
 "issue": "",
-"journal": "Studies in big data",
+"journal": "Studies in Big Data",
 "journal_abbr": "",
 "keywords": [
 "ChatGPT",
@@ -719,10 +731,12 @@
 },
 "pub_types": [],
 "publisher": "Springer International Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Artificial Intelligence in Education: The Power and Dangers of ChatGPT in the Classroom",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Artificial Intelligence in Education",
@@ -734,7 +748,7 @@
 }
 },
 "10.1007/978-3-031-52280-2_29": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -761,7 +775,7 @@
 "investigators": [],
 "issn": "2197-6511",
 "issue": "",
-"journal": "Studies in big data",
+"journal": "Studies in Big Data",
 "journal_abbr": "",
 "keywords": [
 "Internet of Things",
@@ -786,10 +800,12 @@
 },
 "pub_types": [],
 "publisher": "Springer International Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Empowering Education Through the Internet of Things (IoT)",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Educational Technology and Pedagogy",
@@ -801,7 +817,7 @@
 }
 },
 "10.1007/978-3-031-52280-2_39": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -841,7 +857,7 @@
 "investigators": [],
 "issn": "2197-6511",
 "issue": "",
-"journal": "Studies in big data",
+"journal": "Studies in Big Data",
 "journal_abbr": "",
 "keywords": [
 "artificial intelligence in pharmacy",
@@ -866,10 +882,12 @@
 },
 "pub_types": [],
 "publisher": "Springer International Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Artificial Intelligence in Pharmacy: Revolutionizing Medical Education Delivery",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Artificial Intelligence in Healthcare and Education",
@@ -1207,7 +1225,7 @@
 }
 },
 "10.1007/978-3-642-31686-9_41": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1247,7 +1265,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "k-nearest neighbors",
@@ -1275,10 +1293,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Effective Multiclassifier for Arecanut Grading",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Smart Agriculture and AI",
@@ -1290,7 +1310,7 @@
 }
 },
 "10.1007/978-81-322-1157-0_38": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1343,7 +1363,7 @@
 "investigators": [],
 "issn": "1876-1100",
 "issue": "",
-"journal": "Lecture notes in electrical engineering",
+"journal": "Lecture Notes in Electrical Engineering",
 "journal_abbr": "",
 "keywords": [
 "color features",
@@ -1368,10 +1388,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Identification of Common Indian Leafy Vegetables Based on Statistical Measures on Combined Color and Texture Features",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Smart Agriculture and AI",
@@ -1383,7 +1405,7 @@
 }
 },
 "10.1007/978-81-322-1157-0_59": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1423,7 +1445,7 @@
 "investigators": [],
 "issn": "1876-1100",
 "issue": "",
-"journal": "Lecture notes in electrical engineering",
+"journal": "Lecture Notes in Electrical Engineering",
 "journal_abbr": "",
 "keywords": [
 "face recognition",
@@ -1450,10 +1472,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Feature Extraction Using Shearlet Cone Representation for Face Recognition",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face and Expression Recognition",
@@ -1465,7 +1489,7 @@
 }
 },
 "10.1007/978-81-322-2731-1_7": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1505,7 +1529,7 @@
 "investigators": [],
 "issn": "2194-5365",
 "issue": "",
-"journal": "Advances in intelligent systems and computing",
+"journal": "Advances in Intelligent Systems and Computing",
 "journal_abbr": "",
 "keywords": [
 "feedforward neural networks",
@@ -1528,10 +1552,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Nature",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A Novel Recognition of Indian Bank Cheques Using Feed Forward Neural Network",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Handwritten Text Recognition Techniques",
@@ -1543,7 +1569,7 @@
 }
 },
 "10.1007/978-81-322-2734-2_18": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1583,7 +1609,7 @@
 "investigators": [],
 "issn": "2194-5365",
 "issue": "",
-"journal": "Advances in intelligent systems and computing",
+"journal": "Advances in Intelligent Systems and Computing",
 "journal_abbr": "",
 "keywords": [
 "sentiment analysis",
@@ -1611,10 +1637,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Nature",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Effective Sentimental Analysis and Opinion Mining of Web Reviews Using Rule Based Classifiers",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Computer Science",
 "name": "Sentiment Analysis and Opinion Mining",
@@ -1626,7 +1654,7 @@
 }
 },
 "10.1007/978-981-10-1678-3_53": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1681,7 +1709,7 @@
 "investigators": [],
 "issn": "2194-5365",
 "issue": "",
-"journal": "Advances in intelligent systems and computing",
+"journal": "Advances in Intelligent Systems and Computing",
 "journal_abbr": "",
 "keywords": [
 "text classification",
@@ -1707,10 +1735,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Nature",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A Novel Integer Representation-Based Approach for Classification of Text Documents",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Computer Science",
 "name": "Text and Document Classification Technologies",
@@ -1722,7 +1752,7 @@
 }
 },
 "10.1007/978-981-10-7563-6_50": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1775,7 +1805,7 @@
 "investigators": [],
 "issn": "2194-5365",
 "issue": "",
-"journal": "Advances in intelligent systems and computing",
+"journal": "Advances in Intelligent Systems and Computing",
 "journal_abbr": "",
 "keywords": [
 "text document classification",
@@ -1800,10 +1830,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Nature",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Integer Representation and B-Tree for Classification of Text Documents: An Integrated Approach",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Text and Document Classification Technologies",
@@ -1815,7 +1847,7 @@
 }
 },
 "10.1007/978-981-13-9181-1_36": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1868,7 +1900,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "traffic sign detection",
@@ -1896,10 +1928,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A Novel Approach for Detection and Recognition of Traffic Signs for Automatic Driver Assistance System Under Cluttered Background",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Engineering",
 "name": "Autonomous Vehicle Technology and Safety",
@@ -1911,7 +1945,7 @@
 }
 },
 "10.1007/978-981-13-9181-1_4": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -1964,7 +1998,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "geometric features",
@@ -1990,10 +2024,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Classification of Vehicle Make Based on Geometric Features and Appearance-Based Attributes Under Complex Background",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Vehicle License Plate Recognition",
@@ -2005,7 +2041,7 @@
 }
 },
 "10.1007/978-981-13-9184-2_34": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2045,7 +2081,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "Mamdani fuzzy inference",
@@ -2071,10 +2107,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Quantification of Human Facial Expression Using Trapezoidal Fuzzy Membership Function",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Emotion and Mood Recognition",
@@ -2086,7 +2124,7 @@
 }
 },
 "10.1007/978-981-13-9187-3_11": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2165,7 +2203,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "text detection",
@@ -2191,10 +2229,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Breaking News Recognition Using OCR",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Handwritten Text Recognition Techniques",
@@ -2206,7 +2246,7 @@
 }
 },
 "10.1007/978-981-13-9187-3_21": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2246,7 +2286,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "handwritten signature recognition",
@@ -2271,10 +2311,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Recognition of Signature Using Neural Network and Euclidean Distance for Bank Cheque Automation",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Handwritten Text Recognition Techniques",
@@ -2286,7 +2328,7 @@
 }
 },
 "10.1007/978-981-13-9187-3_47": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2326,7 +2368,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "plant disease classification",
@@ -2354,10 +2396,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Automatic Classification of Normal and Affected Vegetables Based on Back Propagation Neural Network and Machine Vision",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Smart Agriculture and AI",
@@ -2369,7 +2413,7 @@
 }
 },
 "10.1007/978-981-13-9187-3_55": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2409,7 +2453,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "sentiment analysis",
@@ -2437,10 +2481,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Effective Emoticon Based Framework for Sentimental Analysis of Web Data",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Sentiment Analysis and Opinion Mining",
@@ -2452,7 +2498,7 @@
 }
 },
 "10.1007/978-981-13-9187-3_63": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2492,7 +2538,7 @@
 "investigators": [],
 "issn": "1865-0929",
 "issue": "",
-"journal": "Communications in computer and information science",
+"journal": "Communications in Computer and Information Science",
 "journal_abbr": "",
 "keywords": [
 "text classification",
@@ -2516,10 +2562,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Compression Based Modeling for Classification of Text Documents",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Text and Document Classification Technologies",
@@ -2531,7 +2579,7 @@
 }
 },
 "10.1007/978-981-96-4933-4_46": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2572,7 +2620,7 @@
 "investigators": [],
 "issn": "2367-3389",
 "issue": "",
-"journal": "Lecture notes in networks and systems",
+"journal": "Lecture Notes in Networks and Systems",
 "journal_abbr": "",
 "keywords": [
 "melanoma detection",
@@ -2600,10 +2648,12 @@
 },
 "pub_types": [],
 "publisher": "Springer International Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Hybrid AI Approach for Melonama Diagnosis Detection with Image Segmentation Using MobileNet and Deep CNN Algorithms",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Cutaneous Melanoma Detection and Management",
@@ -2615,7 +2665,7 @@
 }
 },
 "10.1007/s10551-020-04525-1": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2646,7 +2696,7 @@
 "short": "Gallear D"
 }
 ],
-"cited_by": 244,
+"cited_by": 249,
 "college_hint": [],
 "doi": "10.1007/s10551-020-04525-1",
 "entrez_date": null,
@@ -2683,10 +2733,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Socially Sustainable Supply Chain Management and Suppliers’ Social Performance: The Role of Social Capital",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Sustainable Supply Chain Management",
@@ -2698,7 +2750,7 @@
 }
 },
 "10.1007/s12061-025-09701-2": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -2885,10 +2937,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Spatial Analysis of the Land Suitability for Sustainable Urban Construction in the Mountainous Regions of the Eastern Mediterranean: A Case Study",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Environmental Science",
 "name": "Soil and Land Suitability Analysis",
@@ -2900,7 +2954,7 @@
 }
 },
 "10.1007/s43450-022-00341-y": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3066,10 +3120,12 @@
 },
 "pub_types": [],
 "publisher": "Springer Science+Business Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Amelioration of Doxorubicin-Induced Cognitive Impairment by Quercetin in a Rat Model of Breast Cancer",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Cancer-related cognitive impairment studies",
@@ -3081,7 +3137,7 @@
 }
 },
 "10.1016/b978-0-323-85844-1.00003-9": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -3156,10 +3212,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "How COVID-19 Will Change the Future of Tourism Industry",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Diverse Aspects of Tourism Research",
@@ -3171,7 +3229,7 @@
 }
 },
 "10.1016/j.dib.2020.106176": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3247,7 +3305,7 @@
 "short": "Taamneh A"
 }
 ],
-"cited_by": 167,
+"cited_by": 169,
 "college_hint": [],
 "doi": "10.1016/j.dib.2020.106176",
 "entrez_date": null,
@@ -3284,10 +3342,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Dataset on the Acceptance of e-learning System among Universities Students' under the COVID-19 Pandemic Conditions",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -3299,7 +3359,7 @@
 }
 },
 "10.1016/j.future.2018.04.054": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -3364,10 +3424,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Classification of compressed and uncompressed text documents",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Text and Document Classification Technologies",
@@ -3379,7 +3441,7 @@
 }
 },
 "10.1016/j.heliyon.2023.e18000": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3453,10 +3515,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "COVID-19 and distribution centres operations: The impacts and countermeasures",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Supply Chain Resilience and Risk Management",
@@ -3468,7 +3532,7 @@
 }
 },
 "10.1016/j.heliyon.2024.e31937": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3624,7 +3688,7 @@
 "short": "Karmakar S"
 }
 ],
-"cited_by": 14,
+"cited_by": 15,
 "college_hint": [],
 "doi": "10.1016/j.heliyon.2024.e31937",
 "entrez_date": null,
@@ -3661,10 +3725,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Ayurvedic herbal formulations Haridra Khanda and Manjisthadi Kwath (brihat) in the management of allergic rhinitis: A pharmacological study",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Immunology and Microbiology",
 "name": "Mast cells and histamine",
@@ -3676,7 +3742,7 @@
 }
 },
 "10.1016/j.ijis.2023.05.002": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3763,10 +3829,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Information technology, business sustainability and female economic participation in sub-Saharan Africa",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Economics, Econometrics and Finance",
 "name": "Economic Growth and Development",
@@ -3778,7 +3846,7 @@
 }
 },
 "10.1016/j.imu.2022.100859": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -3828,7 +3896,7 @@
 "short": "Salloum SA"
 }
 ],
-"cited_by": 94,
+"cited_by": 93,
 "college_hint": [],
 "doi": "10.1016/j.imu.2022.100859",
 "entrez_date": null,
@@ -3865,10 +3933,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Determinants of intention to use medical smartwatch-based dual-stage SEM-ANN analysis",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -3879,8 +3949,165 @@
 "volume": "28"
 }
 },
+"10.1016/j.imu.2023.101354": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "The outbreak of the COVID-19 pandemic led to disruptions in the delivery of medical training across borders, posing challenges in observing and practicing advanced surgical techniques with cutting-edge medical equipment from foreign countries. However, the utilization of educational approaches centred on the “Metaverse” concept has emerged as a promising solution to address the escalating demand for virtual medical education. Traditional technologies like Zoom video conferencing were found insufficient for comprehensive medical instruction, prompting the emergence of innovative digital teaching methodologies within the medical community of the United Arab Emirates (UAE). This study aims to investigate how students perceive the effectiveness of the Metaverse system in achieving medical training objectives in the UAE. The research employs a unique conceptual framework that links individual attributes with technological factors. By employing a blend of structural equation modelling (SEM) and machine learning (ML) methodologies, along with the analysis of importance-performance maps (IPMA), the research evaluates the factors that contribute to measuring the viability of the Metaverse system for medical training. This evaluation is conducted using data gathered from a cohort of 879 university students. The findings indicated that the OneR classifier demonstrates the highest accuracy among classifiers in forecasting users' inclination to embrace the Metaverse system for medical training, achieving an 80.7% accuracy rate. Furthermore, the study reveals a strong positive association between perceived usefulness and perceived usability, highlighting the significant impact of personal attributes and technological elements on students' decisions. Notably, individuals with a greater willingness to embrace uncertainty and innovative technologies are more inclined to use the Metaverse system for medical education. In conclusion, this multi-analytical investigation sheds light on the potential of the Metaverse system to enhance medical training and addresses the challenges posed by the COVID-19 pandemic. The findings carry important implications for the field of information systems and provide valuable insights for medical educators seeking effective solutions during times of disruption.",
+"label": "",
+"text": "The outbreak of the COVID-19 pandemic led to disruptions in the delivery of medical training across borders, posing challenges in observing and practicing advanced surgical techniques with cutting-edge medical equipment from foreign countries. However, the utilization of educational approaches centred on the “Metaverse” concept has emerged as a promising solution to address the escalating demand for virtual medical education. Traditional technologies like Zoom video conferencing were found insufficient for comprehensive medical instruction, prompting the emergence of innovative digital teaching methodologies within the medical community of the United Arab Emirates (UAE). This study aims to investigate how students perceive the effectiveness of the Metaverse system in achieving medical training objectives in the UAE. The research employs a unique conceptual framework that links individual attributes with technological factors. By employing a blend of structural equation modelling (SEM) and machine learning (ML) methodologies, along with the analysis of importance-performance maps (IPMA), the research evaluates the factors that contribute to measuring the viability of the Metaverse system for medical training. This evaluation is conducted using data gathered from a cohort of 879 university students. The findings indicated that the OneR classifier demonstrates the highest accuracy among classifiers in forecasting users' inclination to embrace the Metaverse system for medical training, achieving an 80.7% accuracy rate. Furthermore, the study reveals a strong positive association between perceived usefulness and perceived usability, highlighting the significant impact of personal attributes and technological elements on students' decisions. Notably, individuals with a greater willingness to embrace uncertainty and innovative technologies are more inclined to use the Metaverse system for medical education. In conclusion, this multi-analytical investigation sheds light on the potential of the Metaverse system to enhance medical training and addresses the challenges posed by the COVID-19 pandemic. The findings carry important implications for the field of information systems and provide valuable insights for medical educators seeking effective solutions during times of disruption."
+}
+],
+"authors": [
+{
+"affiliations": [
+"School of Science, Engineering, and Environment, University of Salford, UK"
+],
+"collective": false,
+"family": "Salloum",
+"given": "Said A.",
+"home": false,
+"inst_home": false,
+"name": "Said A. Salloum",
+"orcid": "0000-0002-6073-3981",
+"short": "Salloum SA"
+},
+{
+"affiliations": [
+"Head of Academic Computing Section, University of Sharjah, United Arab Emirates"
+],
+"collective": false,
+"family": "Bettayeb",
+"given": "Anissa",
+"home": false,
+"inst_home": false,
+"name": "Anissa Bettayeb",
+"orcid": "0009-0001-6811-697X",
+"short": "Bettayeb A"
+},
+{
+"affiliations": [
+"College of Medicine, University of Sharjah, Sharjah, 27272, United Arab Emirates"
+],
+"collective": false,
+"family": "Salloum",
+"given": "Ayham",
+"home": false,
+"inst_home": false,
+"name": "Ayham Salloum",
+"orcid": "0009-0009-6803-1683",
+"short": "Salloum A"
+},
+{
+"affiliations": [
+"Business Administration College, MBA Department, City University Ajman, United Arab Emirates"
+],
+"collective": false,
+"family": "Aburayya",
+"given": "Ahmad",
+"home": false,
+"inst_home": true,
+"name": "Ahmad Aburayya",
+"orcid": "0000-0002-1428-0547",
+"short": "Aburayya A"
+},
+{
+"affiliations": [
+"Business Administration College, MIS Department, City University Ajman, United Arab Emirates"
+],
+"collective": false,
+"family": "Khadragy",
+"given": "Saada",
+"home": false,
+"inst_home": true,
+"name": "Saada Khadragy",
+"orcid": "0000-0003-0508-3020",
+"short": "Khadragy S"
+},
+{
+"affiliations": [
+"College of Medicine, University of Sharjah, Sharjah, 27272, United Arab Emirates",
+"Sharjah Institute for Medical Research, University of Sharjah, Sharjah, 27272, United Arab Emirates"
+],
+"collective": false,
+"family": "Hamoudi",
+"given": "Rifat",
+"home": false,
+"inst_home": false,
+"name": "Rifat Hamoudi",
+"orcid": "0000-0002-1402-0868",
+"short": "Hamoudi R"
+},
+{
+"affiliations": [
+"Faculty of Art, Computing and Creative Industries, Universiti Pendidikan Sultan Idris, Malaysia"
+],
+"collective": false,
+"family": "Alfaisal",
+"given": "Raghad",
+"home": false,
+"inst_home": false,
+"name": "Raghad Alfaisal",
+"orcid": "0000-0002-9876-0635",
+"short": "Alfaisal R"
+}
+],
+"cited_by": 109,
+"college_hint": [],
+"doi": "10.1016/j.imu.2023.101354",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2352-9148",
+"issue": "",
+"journal": "Informatics in Medicine Unlocked",
+"journal_abbr": "",
+"keywords": [
+"metaverse",
+"online medical education",
+"medical training",
+"technology adoption",
+"COVID-19 pandemic",
+"perceived usefulness",
+"perceived usability",
+"importance-performance analysis"
+],
+"language": "en",
+"license": "cc-by",
+"mesh": [],
+"oa_url": "https://www.sciencedirect.com/science/article/pii/S2352914823002009/pdf",
+"openalex": "W4386841161",
+"orcid_put": "",
+"pages": "101354",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 0,
+"month": 0,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "Elsevier BV",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "Novel machine learning based approach for analysing the adoption of metaverse in medical training: A UAE case study",
+"title_html": "",
+"top10": true,
+"topic": {
+"field": "Social Sciences",
+"name": "Education and Learning Interventions",
+"subfield": "Education"
+},
+"type": "article",
+"url": "https://doi.org/10.1016/j.imu.2023.101354",
+"volume": "42"
+}
+},
 "10.1016/j.jclepro.2022.134865": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -3937,7 +4164,7 @@
 "short": "Moktadir MA"
 }
 ],
-"cited_by": 55,
+"cited_by": 58,
 "college_hint": [],
 "doi": "10.1016/j.jclepro.2022.134865",
 "entrez_date": null,
@@ -3974,10 +4201,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Business strategy, green supply chain management practices, and financial performance: A nuanced empirical examination",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Sustainable Supply Chain Management",
@@ -3989,7 +4218,7 @@
 }
 },
 "10.1016/j.jclepro.2023.136767": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4087,7 +4316,7 @@
 "short": "Alghababsheh M"
 }
 ],
-"cited_by": 54,
+"cited_by": 55,
 "college_hint": [],
 "doi": "10.1016/j.jclepro.2023.136767",
 "entrez_date": null,
@@ -4124,10 +4353,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Critical success factors for circular economy in the waste electrical and electronic equipment sector in an emerging economy: Implications for stakeholders",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Sustainable Supply Chain Management",
@@ -4139,7 +4370,7 @@
 }
 },
 "10.1016/j.jiec.2024.01.046": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4193,7 +4424,7 @@
 "home": false,
 "inst_home": false,
 "name": "Saud S Al-Amri",
-"orcid": "0000-0003-2565-1101",
+"orcid": "",
 "short": "Al-Amri SS"
 },
 {
@@ -4316,10 +4547,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Interface engineered Ag-r-GO-CuFe2O4-Fe3O4 heterojunction an efficient photocatalyst for water treatment and toxicity study in Trifolium plants",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Energy",
 "name": "Advanced Photocatalysis Techniques",
@@ -4331,7 +4564,7 @@
 }
 },
 "10.1016/j.marpolbul.2024.117054": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4490,10 +4723,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Species-specific ecotoxicity of platinum nanoparticles to two cyanobacteria",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Environmental Science",
 "name": "Environmental Toxicology and Ecotoxicology",
@@ -4505,7 +4740,7 @@
 }
 },
 "10.1016/j.patrec.2017.05.003": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4570,10 +4805,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Classification of text documents based on score level fusion approach",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Computer Science",
 "name": "Text and Document Classification Technologies",
@@ -4585,7 +4822,7 @@
 }
 },
 "10.1016/j.plaphy.2024.108705": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4696,10 +4933,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Selenium nanoparticles induce coumarin metabolism and essential oil production in Trachyspermum ammi under future climate CO2 conditions.",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Plant responses to elevated CO2",
@@ -4711,7 +4950,7 @@
 }
 },
 "10.1016/j.pursup.2023.100820": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4791,10 +5030,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The role of buyers justice in achieving socially sustainable global supply chains: A perspective of apparel suppliers and their workers",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Global trade, sustainability, and social impact",
@@ -4806,7 +5047,7 @@
 }
 },
 "10.1016/j.techsoc.2019.101158": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4837,7 +5078,7 @@
 "short": "Taamneh A"
 }
 ],
-"cited_by": 34,
+"cited_by": 35,
 "college_hint": [],
 "doi": "10.1016/j.techsoc.2019.101158",
 "entrez_date": null,
@@ -4874,10 +5115,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The effect of international pressures on the cross-national diffusion of business-to-business e-commerce",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "E-commerce and Technology Innovations",
@@ -4889,7 +5132,7 @@
 }
 },
 "10.1016/j.techsoc.2020.101367": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -4960,7 +5203,7 @@
 "short": "Alsyouf A"
 }
 ],
-"cited_by": 271,
+"cited_by": 276,
 "college_hint": [],
 "doi": "10.1016/j.techsoc.2020.101367",
 "entrez_date": null,
@@ -4997,10 +5240,12 @@
 },
 "pub_types": [],
 "publisher": "Elsevier BV",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Determinants of Digital Payment Systems’ Acceptance under Cultural Orientation Differences: The Case of Uncertainty Avoidance",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -5012,7 +5257,7 @@
 }
 },
 "10.1017/s1463423621000062": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5163,10 +5408,12 @@
 },
 "pub_types": [],
 "publisher": "Cambridge University Press",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Perception of adults toward electronic cigarettes: a cross-sectional study from Jordan",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Medicine",
 "name": "Smoking Behavior and Cessation",
@@ -5178,7 +5425,7 @@
 }
 },
 "10.1038/s41598-020-80834-9": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5294,7 +5541,7 @@
 "short": "Jirjees FJ"
 }
 ],
-"cited_by": 96,
+"cited_by": 98,
 "college_hint": [],
 "doi": "10.1038/s41598-020-80834-9",
 "entrez_date": null,
@@ -5331,10 +5578,12 @@
 },
 "pub_types": [],
 "publisher": "Nature Portfolio",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Knowledge and awareness about human papillomavirus infection and its vaccination among women in Arab communities",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Medicine",
 "name": "Cervical Cancer and HPV Research",
@@ -5346,7 +5595,7 @@
 }
 },
 "10.1080/08839514.2018.1451217": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5383,7 +5632,7 @@
 "short": "Danti A"
 }
 ],
-"cited_by": 24,
+"cited_by": 25,
 "college_hint": [],
 "doi": "10.1080/08839514.2018.1451217",
 "entrez_date": null,
@@ -5418,10 +5667,12 @@
 },
 "pub_types": [],
 "publisher": "Taylor & Francis",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Human Age and Gender Prediction Based on Neural Networks and Three Sigma Control Limits",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face recognition and analysis",
@@ -5433,7 +5684,7 @@
 }
 },
 "10.1080/1331677x.2016.1197554": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5533,10 +5784,12 @@
 },
 "pub_types": [],
 "publisher": "Taylor & Francis",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Pricing of risk and volatility dynamics on an emerging stock market: evidence from both aggregate and disaggregate data",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Economics, Econometrics and Finance",
 "name": "Financial Risk and Volatility Modeling",
@@ -5548,7 +5801,7 @@
 }
 },
 "10.1080/15475778.2021.1915566": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5622,10 +5875,12 @@
 },
 "pub_types": [],
 "publisher": "Taylor & Francis",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Estimating the impact of the effective valorization of cultural and natural resources for the economic development of Beirut",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Diverse Aspects of Tourism Research",
@@ -5637,7 +5892,7 @@
 }
 },
 "10.1080/15475778.2021.1915571": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5709,10 +5964,12 @@
 },
 "pub_types": [],
 "publisher": "Taylor & Francis",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Investigating the effect of political turmoil on the behavior of Tadawul stock market, KSA",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Economics, Econometrics and Finance",
 "name": "Market Dynamics and Volatility",
@@ -5724,7 +5981,7 @@
 }
 },
 "10.1080/20523211.2026.2680824": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5903,10 +6160,12 @@
 },
 "pub_types": [],
 "publisher": "Taylor & Francis",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "High-dose Vitamin D 3 supplementation and glycaemic control in adult males with Type 2 diabetes: a randomised placebo-controlled trial",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Vitamin D Research Studies",
@@ -5918,7 +6177,7 @@
 }
 },
 "10.1108/bij-04-2022-0226": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -5990,7 +6249,7 @@
 "investigators": [],
 "issn": "1463-5771",
 "issue": "10",
-"journal": "Benchmarking An International Journal",
+"journal": "Benchmarking: An International Journal",
 "journal_abbr": "",
 "keywords": [
 "supplier relationship management",
@@ -6016,10 +6275,12 @@
 },
 "pub_types": [],
 "publisher": "Emerald Publishing Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Strategies to streamline supplier relationship management during crises: lessons learned from COVID-19 and future pathways",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Engineering",
 "name": "Quality and Supply Management",
@@ -6031,7 +6292,7 @@
 }
 },
 "10.1108/bpmj-02-2023-0076": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6092,10 +6353,12 @@
 },
 "pub_types": [],
 "publisher": "Emerald Publishing Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Enhancing supply chain resilience in SMEs: the role of business and political ties",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Supply Chain Resilience and Risk Management",
@@ -6107,7 +6370,7 @@
 }
 },
 "10.1108/emjb-03-2022-0057": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6196,7 +6459,7 @@
 "short": "Emeagwali OL"
 }
 ],
-"cited_by": 36,
+"cited_by": 37,
 "college_hint": [],
 "doi": "10.1108/emjb-03-2022-0057",
 "entrez_date": null,
@@ -6233,10 +6496,12 @@
 },
 "pub_types": [],
 "publisher": "Emerald Publishing Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The role of employees' cognitive capabilities, knowledge creation and decision-making style in predicting the firm's performance",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Innovation and Knowledge Management",
@@ -6248,7 +6513,7 @@
 }
 },
 "10.1108/ijppm-11-2023-0618": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6285,7 +6550,7 @@
 "short": "Varshney NK"
 }
 ],
-"cited_by": 34,
+"cited_by": 35,
 "college_hint": [],
 "doi": "10.1108/ijppm-11-2023-0618",
 "entrez_date": null,
@@ -6322,10 +6587,12 @@
 },
 "pub_types": [],
 "publisher": "Emerald Publishing Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Does empowering leadership behavior affect employee performance? The mediating role of workforce agility",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employee Performance and Leadership",
@@ -6337,7 +6604,7 @@
 }
 },
 "10.1108/s2055-364120210000038006": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6368,7 +6635,7 @@
 "investigators": [],
 "issn": "2055-3641",
 "issue": "",
-"journal": "Innovations in higher education teaching and learning",
+"journal": "Innovations in Higher Education Teaching and Learning",
 "journal_abbr": "",
 "keywords": [
 "external examinations",
@@ -6393,10 +6660,12 @@
 },
 "pub_types": [],
 "publisher": "Emerald Publishing Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A Study of the Effectiveness of the External Examining System of Postgraduate (MBA) Dissertations and the Mismatch between Expectations and Practice",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Doctoral Education Challenges and Solutions",
@@ -6408,7 +6677,7 @@
 }
 },
 "10.1109/access.2022.3169285": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6458,7 +6727,7 @@
 "short": "Salloum SA"
 }
 ],
-"cited_by": 415,
+"cited_by": 418,
 "college_hint": [],
 "doi": "10.1109/access.2022.3169285",
 "entrez_date": null,
@@ -6495,10 +6764,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Prediction of User’s Intention to Use Metaverse System in Medical Education: A Hybrid SEM-ML Learning Approach",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -6510,7 +6781,7 @@
 }
 },
 "10.1109/acit57182.2022.9994160": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6613,10 +6884,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Effect of Using Virtual Classrooms on the Attitudes of Student Teachers Toward the Use of Technology in Education",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Technology-Enhanced Education Studies",
@@ -6628,7 +6901,7 @@
 }
 },
 "10.1109/aicai.2019.8701256": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6704,7 +6977,7 @@
 "short": "Mushtaq A"
 }
 ],
-"cited_by": 6,
+"cited_by": 7,
 "college_hint": [],
 "doi": "10.1109/aicai.2019.8701256",
 "entrez_date": null,
@@ -6741,10 +7014,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Datamining to Alert the Formation of Women Objectification Stereotypes in Video Games",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Media, Gender, and Advertising",
@@ -6756,7 +7031,7 @@
 }
 },
 "10.1109/icaccs.2017.8014715": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6843,10 +7118,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Death prediction and analysis using web mining techniques",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Health Professions",
 "name": "Artificial Intelligence in Healthcare",
@@ -6858,7 +7135,7 @@
 }
 },
 "10.1109/icaset.2019.8714555": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -6944,10 +7221,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Intelligent Tutoring for Informed Feedback in Interactive Learning Environments",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Intelligent Tutoring Systems and Adaptive Learning",
@@ -6959,7 +7238,7 @@
 }
 },
 "10.1109/iccic.2012.6510181": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7033,10 +7312,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Secured data hiding of invariant sized secrete image based on Discrete and Hybrid Wavelet transform",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Advanced Steganography and Watermarking Techniques",
@@ -7048,7 +7329,7 @@
 }
 },
 "10.1109/iccmc.2019.8819685": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7120,10 +7401,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Detection of fake opinions on online products using Decision Tree and Information Gain",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Spam and Phishing Detection",
@@ -7135,7 +7418,7 @@
 }
 },
 "10.1109/icetets.2016.7603026": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7206,10 +7489,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Multiple hierarchical decision on neural network to predict human age and gender",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face recognition and analysis",
@@ -7221,7 +7506,7 @@
 }
 },
 "10.1109/icfts62006.2025.11031884": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7349,10 +7634,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Sustain Wise: A Cross-Cultural Artificial Intelligence Model for Predicting Eco-Conscious Consumer Behavior in UAE Hospitality",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Environmental Sustainability in Business",
@@ -7364,7 +7651,7 @@
 }
 },
 "10.1109/iciinfs.2012.6304796": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7438,10 +7725,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Face recognition using Shearlets",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face and Expression Recognition",
@@ -7453,7 +7742,7 @@
 }
 },
 "10.1109/iciip47207.2019.8985950": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7556,10 +7845,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Enhancement of Reflected Faces on Semi-reflecting Surfaces",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Image Enhancement Techniques",
@@ -7571,7 +7862,7 @@
 }
 },
 "10.1109/icondsc.2019.8816878": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7644,10 +7935,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Detection and Classification of Potholes in Indian Roads Using Wavelet Based Energy Modules",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Engineering",
 "name": "Infrastructure Maintenance and Monitoring",
@@ -7659,7 +7952,7 @@
 }
 },
 "10.1109/icondsc.2019.8816943": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7743,10 +8036,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Recognition of Green Colour Vegetables' Images Using an Artificial Neural Network",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Smart Agriculture and AI",
@@ -7758,7 +8053,7 @@
 }
 },
 "10.1109/icondsc.2019.8816996": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7843,10 +8138,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Estimation of Vehicle Distance Based on Feature Points Using Monocular Vision",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Engineering",
 "name": "Autonomous Vehicle Technology and Safety",
@@ -7858,7 +8155,7 @@
 }
 },
 "10.1109/icondsc.2019.8816997": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -7945,10 +8242,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Feature Based Fuzzy Framework for Sentimental Analysis of Web Data",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Sentiment Analysis and Opinion Mining",
@@ -7960,7 +8259,7 @@
 }
 },
 "10.1109/icpcsi.2017.8391818": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8032,10 +8331,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Sentimental analysis on web mining using statistical measures",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Sentiment Analysis and Opinion Mining",
@@ -8047,7 +8348,7 @@
 }
 },
 "10.1109/icrcicn50933.2020.9296195": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8110,7 +8411,7 @@
 "short": "Danti A"
 }
 ],
-"cited_by": 101,
+"cited_by": 103,
 "college_hint": [],
 "doi": "10.1109/icrcicn50933.2020.9296195",
 "entrez_date": null,
@@ -8146,10 +8447,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A Study and Analysis on Various Types of Agricultural Drones and its Applications",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Smart Agriculture and AI",
@@ -8161,7 +8464,7 @@
 }
 },
 "10.1109/itact.2015.7492646": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8235,10 +8538,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A novel approach for Sentimental Analysis and Opinion Mining based on SentiWordNet using web data",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Sentiment Analysis and Opinion Mining",
@@ -8250,7 +8555,7 @@
 }
 },
 "10.1109/itact.2015.7492682": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8287,7 +8592,7 @@
 "short": "Danti A"
 }
 ],
-"cited_by": 4,
+"cited_by": 5,
 "college_hint": [],
 "doi": "10.1109/itact.2015.7492682",
 "entrez_date": null,
@@ -8315,10 +8620,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A novel recognition of Indian bank cheques based on invariant geometrical features",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Handwritten Text Recognition Techniques",
@@ -8330,7 +8637,7 @@
 }
 },
 "10.1109/rait.2012.6194477": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8415,10 +8722,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Analysis on various factors affecting the biometrics authentication",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "User Authentication and Security Systems",
@@ -8430,7 +8739,7 @@
 }
 },
 "10.1109/snams60348.2023.10375430": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8556,10 +8865,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Electrical and Electronics Engineers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Students' Hindsight Judgments on Physics Education during the COVID-19 Pandemic",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Education during COVID-19 pandemic",
@@ -8571,7 +8882,7 @@
 }
 },
 "10.1111/emre.12541": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8657,10 +8968,12 @@
 },
 "pub_types": [],
 "publisher": "Wiley",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Justice in supply chain relationships: A comprehensive review and future research directions",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Engineering",
 "name": "Quality and Supply Management",
@@ -8672,7 +8985,7 @@
 }
 },
 "10.11114/smc.v14i3.8719": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8744,7 +9057,7 @@
 "short": "Mohamed EAS"
 }
 ],
-"cited_by": 3,
+"cited_by": 4,
 "college_hint": [],
 "doi": "10.11114/smc.v14i3.8719",
 "entrez_date": null,
@@ -8781,10 +9094,12 @@
 },
 "pub_types": [],
 "publisher": "Redfame Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Impact of Generative Artificial Intelligence on Public Relations Strategies: A Shift in Practitioner Roles and the Future of Corporate Communication",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Public Relations and Crisis Communication",
@@ -8796,7 +9111,7 @@
 }
 },
 "10.1142/s021800140600451x": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8866,10 +9181,12 @@
 },
 "pub_types": [],
 "publisher": "World Scientific",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "DETECTION OF MULTIPLE FACES IN AN IMAGE USING SKIN COLOR INFORMATION AND LINES-OF-SEPARABILITY FACE MODEL",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face recognition and analysis",
@@ -8909,7 +9226,7 @@
 "rec": null
 },
 "10.11591/ijeecs.v36.i1.pp477-485": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -8946,7 +9263,7 @@
 "short": "Danti A"
 }
 ],
-"cited_by": 0,
+"cited_by": 1,
 "college_hint": [],
 "doi": "10.11591/ijeecs.v36.i1.pp477-485",
 "entrez_date": null,
@@ -8982,10 +9299,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Advanced Engineering and Science (IAES)",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Spiking neural network with blockchain for tampered image detection using forensic steganography images",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Digital Media Forensic Detection",
@@ -8997,7 +9316,7 @@
 }
 },
 "10.11591/ijeecs.v40.i2.pp1177-1186": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9097,10 +9416,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Advanced Engineering and Science (IAES)",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Vehicle recognition on indian roads using data augmentation and VGG-16 model",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Advanced Neural Network Applications",
@@ -9112,7 +9433,7 @@
 }
 },
 "10.1177/0268396220961396": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9212,10 +9533,12 @@
 },
 "pub_types": [],
 "publisher": "SAGE Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Understanding the global diffusion of B2B E-commerce (B2B EC): An integrated model",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -9227,7 +9550,7 @@
 }
 },
 "10.1177/0976500x241293858": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9326,7 +9649,7 @@
 "home": false,
 "inst_home": false,
 "name": "Khalid Abdullah A. Alharbi",
-"orcid": "",
+"orcid": "0000-0002-7290-8398",
 "short": "Alharbi KAA"
 }
 ],
@@ -9367,10 +9690,12 @@
 },
 "pub_types": [],
 "publisher": "SAGE Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Changing Pattern of Substance Abuse in Patients Attending a Regional Psychiatric Rehabilitation Center at Al-Qassim, Saudi Arabia",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Substance Abuse Treatment and Outcomes",
@@ -9382,7 +9707,7 @@
 }
 },
 "10.1177/0976500x251339561": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9522,10 +9847,12 @@
 },
 "pub_types": [],
 "publisher": "SAGE Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Vitamin D Deficiency in Al-Madinah Al-Munawwarah: A Cross-sectional Study of Prevalence Among Saudi and Non-Saudi Population",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Vitamin D Research Studies",
@@ -9537,7 +9864,7 @@
 }
 },
 "10.1177/17411432261474012": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9637,10 +9964,12 @@
 },
 "pub_types": [],
 "publisher": "SAGE Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "From distributed leadership to teacher leadership: The mediating role of reflective practice",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Teacher Education and Leadership Studies",
@@ -9652,7 +9981,7 @@
 }
 },
 "10.1186/s13722-021-00219-9": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9777,10 +10106,12 @@
 },
 "pub_types": [],
 "publisher": "BioMed Central",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Electronic cigarettes’ withdrawal severity symptoms among users during intermittent fasting: a cross-sectional study",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Smoking Behavior and Cessation",
@@ -9792,7 +10123,7 @@
 }
 },
 "10.1201/9781003083177": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9862,10 +10193,12 @@
 },
 "pub_types": [],
 "publisher": "CRC Press",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Predictive Analytics",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Engineering",
 "name": "Reliability and Maintenance Optimization",
@@ -9877,7 +10210,7 @@
 }
 },
 "10.1201/9781003499695-8": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -9991,10 +10324,12 @@
 },
 "pub_types": [],
 "publisher": "CRC Press",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Biomedical Waste Management",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Healthcare and Environmental Waste Management",
@@ -10006,7 +10341,7 @@
 }
 },
 "10.12816/0042811": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10064,10 +10399,12 @@
 },
 "pub_types": [],
 "publisher": "TechKnowledge General Trading",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
-"title": "تأثير البرامج التدريبية على الإبداع الإداري لدى الموظفين في الهيئة العامة للمعاشات والتأمينات الاجتماعية بدولة الإمارات العربية = Effect of Training Programs on Administrative Innovation among UAE",
+"title": "تأثير البرامج التدريبية على الإبداع الإداري لدى الموظفين في الهيئة العامة للمعاشات والتأمينات الاجتماعية بدولة الإمارات العربية",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Psychology",
 "name": "Human Resource Development and Performance Evaluation",
@@ -10079,7 +10416,7 @@
 }
 },
 "10.13005/bpj/2676": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10152,10 +10489,12 @@
 },
 "pub_types": [],
 "publisher": "Oriental Scientific Publishing Company",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Grey Wolf Optimization Guided Non-Local Means Denoising for Localizing and Extracting Bone Regions from X-Ray Images",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Medical Image Segmentation Techniques",
@@ -10167,7 +10506,7 @@
 }
 },
 "10.13005/bpj/3082": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10254,10 +10593,12 @@
 },
 "pub_types": [],
 "publisher": "Oriental Scientific Publishing Company",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Novel Approach for Osteoporosis Classification Using X-ray Images",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Engineering",
 "name": "Medical Imaging and Analysis",
@@ -10269,7 +10610,7 @@
 }
 },
 "10.1371/journal.pone.0272735": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10319,7 +10660,7 @@
 "short": "Salloum SA"
 }
 ],
-"cited_by": 118,
+"cited_by": 122,
 "college_hint": [],
 "doi": "10.1371/journal.pone.0272735",
 "entrez_date": null,
@@ -10356,10 +10697,12 @@
 },
 "pub_types": [],
 "publisher": "Public Library of Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Determinants predicting the electronic medical record adoption in healthcare: A SEM-Artificial Neural Network approach",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Health Professions",
 "name": "Electronic Health Records Systems",
@@ -10371,7 +10714,7 @@
 }
 },
 "10.14738/abr.1212.17960": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10432,10 +10775,12 @@
 },
 "pub_types": [],
 "publisher": "Scholar Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Navigating the Impact of Remote Work Arrangement on the Employee Professional Growth and Development at the Workplace",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Work-Family Balance Challenges",
@@ -10447,7 +10792,7 @@
 }
 },
 "10.14738/abr.133.18385": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10504,10 +10849,12 @@
 },
 "pub_types": [],
 "publisher": "Scholar Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Exploring the Emerging Careers: Opportunities Beyond Traditional Career Paths in a Gig Economy",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Higher Education and Employability",
@@ -10519,7 +10866,7 @@
 }
 },
 "10.14738/assrj.118.17394": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10580,10 +10927,12 @@
 },
 "pub_types": [],
 "publisher": "Scholar Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Investigating the Causes of Work-Related Injuries and their Impact on the Employee Health and Safety in Organizations in GCC Region",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Occupational Health and Safety Research",
@@ -10817,7 +11166,7 @@
 }
 },
 "10.1515/edu-2022-0230": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10913,10 +11262,12 @@
 },
 "pub_types": [],
 "publisher": "De Gruyter",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Examining the Structural Relationships Between Pre-Service Science Teachers’ Intention to Teach and Perceptions of the Nature of Science and Attitudes",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Science Education and Pedagogy",
@@ -10928,7 +11279,7 @@
 }
 },
 "10.17265/1548-6583/2020.08.003": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -10983,7 +11334,7 @@
 "short": "Jan SU"
 }
 ],
-"cited_by": 0,
+"cited_by": 1,
 "college_hint": [],
 "doi": "10.17265/1548-6583/2020.08.003",
 "entrez_date": null,
@@ -11017,10 +11368,12 @@
 },
 "pub_types": [],
 "publisher": "David Publishing Company",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Relationship between Financial Reporting System and Project Success: A Case of Construction Projects in UAE",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Decision Sciences",
 "name": "Construction Project Management and Performance",
@@ -11096,7 +11449,7 @@
 }
 },
 "10.17512/pjms.2024.29.2.02": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11147,11 +11500,11 @@
 "home": false,
 "inst_home": false,
 "name": "Faisal Khan",
-"orcid": "0000-0002-5638-4299",
+"orcid": "0000-0002-3237-239X",
 "short": "Khan F"
 }
 ],
-"cited_by": 11,
+"cited_by": 12,
 "college_hint": [],
 "doi": "10.17512/pjms.2024.29.2.02",
 "entrez_date": null,
@@ -11188,10 +11541,12 @@
 },
 "pub_types": [],
 "publisher": "Częstochowa University of Technology",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "ACCOUNTING CONSERVATISM IN THE FACE OF ECONOMIC POLICY UNCERTAINTY IN GCC COUNTRIES",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Auditing, Earnings Management, Governance",
@@ -11203,7 +11558,7 @@
 }
 },
 "10.17605/osf.io/gnh8y": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11273,10 +11628,12 @@
 },
 "pub_types": [],
 "publisher": "Center for Open Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Antimicrobial Resistance in Periodontal and Peri-Implant Infections",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Dentistry",
 "name": "Oral microbiology and periodontitis research",
@@ -11288,7 +11645,7 @@
 }
 },
 "10.18843/rwjasc/v7i4(1)/05": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -11337,10 +11694,12 @@
 },
 "pub_types": [],
 "publisher": "ERM Publications",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "THE RELATIONSHIP BETWEEN THE LEVEL OF SERVICE QUALITY IN THE ACADEMIC INSTITUTIONS AND STUDENT’S RETENTION: A CASE STUDY ON CITY UNIVERSITY COLLEGE OF AJMAN, (CUCA)",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Customer Service Quality and Loyalty",
@@ -11352,7 +11711,7 @@
 }
 },
 "10.18843/rwjasc/v7i4(1)/06": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -11401,10 +11760,12 @@
 },
 "pub_types": [],
 "publisher": "ERM Publications",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "A THEORETICAL FRAMEWORK ON FACTORS AFFECTING ENTRY MODE CHOICES OF MNCS",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "International Business and FDI",
@@ -11420,7 +11781,7 @@
 "rec": null
 },
 "10.20897/ejsteme/14261": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11505,10 +11866,12 @@
 },
 "pub_types": [],
 "publisher": "Lectito Journals",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Measurement Invariance Analysis of Engineering and Mathematics Majors Students’ Understanding of Mathematics Courses Teaching Practices",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Evaluation of Teaching Practices",
@@ -11520,7 +11883,7 @@
 }
 },
 "10.21203/rs.3.rs-10923626/v1": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11659,10 +12022,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Academic engagement as a mediator between growth mindset and deep learning among prospective teachers",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Psychology",
 "name": "Education, Achievement, and Giftedness",
@@ -11728,7 +12093,7 @@
 }
 },
 "10.21608/aja.2020.93333": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11787,10 +12152,12 @@
 },
 "pub_types": [],
 "publisher": "Egypts Presidential Specialized Council for Education and Scientific Research",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "أثر تطبيقات إدارة الموارد البشرية الرقمية في تعزيز التميز المؤسسي: دراسة تطبيقية على دائرة التنمية الاقتصادية في حکومة عجمان The Impact of Human Resources Management Digital Applications on Enhancing the Institutional Excellence: An applied study on the Department of Economic Development in Ajman Government",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employer Branding and e-HRM",
@@ -11802,7 +12169,7 @@
 }
 },
 "10.21608/aja.2022.183129": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11876,10 +12243,12 @@
 },
 "pub_types": [],
 "publisher": "Egypts Presidential Specialized Council for Education and Scientific Research",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "دور الشفافية الإدارية في تدعيم الالتـزام بالعقد النفسي: دراسة تطبيقية",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Public Policy and Administration Research",
@@ -11891,7 +12260,7 @@
 }
 },
 "10.21608/csj.2016.90521": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -11972,10 +12341,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "المشاکل التى یعانى منها قسم إدارة الموارد البشریة من ناحیة الاستقطاب الداخلى والخارجى",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employer Branding and e-HRM",
@@ -11987,7 +12358,7 @@
 }
 },
 "10.21608/csj.2016.90522": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12068,10 +12439,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "تأثیــر التحفیـــز فى تحســین أداء الموظفـــین ( دراسة عن متنزه العین للحیاة البریة )",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employee Performance and Management",
@@ -12083,7 +12456,7 @@
 }
 },
 "10.21608/csj.2020.135914": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12142,10 +12515,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "دور رأس المال النفسى کمتغیر وسیط فى العلاقة بین القیادة الکاریزمیة والاستغراق الوظیفى : دراســة تطبیقیـة",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Job Satisfaction and Organizational Behavior",
@@ -12157,7 +12532,7 @@
 }
 },
 "10.21608/csj.2020.136005": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12216,10 +12591,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "دور القیادة النسائیة فى تدعیم الذکاء الروحى لأعضاء هیئة التمریض بالمستشفیات التعلیمیة بجمهوریة مصر العربیة ( دراســة تطبیقیــة )",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Workplace Spirituality and Leadership",
@@ -12231,7 +12608,7 @@
 }
 },
 "10.21608/ejvs.2024.294487.2142": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12344,10 +12721,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Prevalence, Virulence and Antibiotic Resistance of Escherichia coli Isolated From Fresh, Chilled and Frozen Retail Marketed Beef in Egypt",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Immunology and Microbiology",
 "name": "Escherichia coli research studies",
@@ -12359,7 +12738,7 @@
 }
 },
 "10.2174/18742106-v17-230727-2022-147": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12486,10 +12865,12 @@
 },
 "pub_types": [],
 "publisher": "Bentham Science Publishers",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Dental Implant Treatment in Medically Compromised Patients: A Narrative Review",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Dentistry",
 "name": "Dental Implant Techniques and Outcomes",
@@ -12501,7 +12882,7 @@
 }
 },
 "10.2196/22899": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12654,10 +13035,12 @@
 },
 "pub_types": [],
 "publisher": "JMIR Publications",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Telecare Service Use in Northern Ireland: Exploratory Retrospective Cohort Study",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Telemedicine and Telehealth Implementation",
@@ -12677,7 +13060,7 @@
 "rec": null
 },
 "10.24294/jipd.v8i12.8683": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12815,10 +13198,12 @@
 },
 "pub_types": [],
 "publisher": "EnPress Publisher",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Gender differences in knowledge and practice of eco-friendly dentistry among dental students and doctors: A study at Ajman University",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Health Professions",
 "name": "Dental Education, Practice, Research",
@@ -12830,7 +13215,7 @@
 }
 },
 "10.2478/mjss-2019-0017": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -12854,7 +13239,7 @@
 "short": "Karam AA"
 }
 ],
-"cited_by": 25,
+"cited_by": 28,
 "college_hint": [],
 "doi": "10.2478/mjss-2019-0017",
 "entrez_date": null,
@@ -12891,10 +13276,12 @@
 },
 "pub_types": [],
 "publisher": "Mediterranean Center of Social and Educational Research",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Impact of Training and Development on Different Cultural Employees Performance through Interaction Employees Motivation in Erbil Public and Private Banks",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employee Performance and Management",
@@ -12906,7 +13293,7 @@
 }
 },
 "10.2478/pjst-2025-0011": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13032,10 +13419,12 @@
 },
 "pub_types": [],
 "publisher": "De Gruyter Open",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Impact of Smart Technologies on Strengthening the Green Economy to Combat Climate Change and Sustain the Saudi Sports Sector",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Smart Cities and Technologies",
@@ -13047,7 +13436,7 @@
 }
 },
 "10.24874/pes06.03.008": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13134,10 +13523,12 @@
 },
 "pub_types": [],
 "publisher": "University of Kragujevac",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "TECHNOLOGICAL FORECASTING & SOCIAL CHANGE IMPACT OF DIGITALISATION ON SERVICE DELIVERY IN DUBAI'S RETAIL INDUSTRY",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Digital Innovation in Industries",
@@ -13149,7 +13540,7 @@
 }
 },
 "10.26389/ajsrp.e310523": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13236,10 +13627,12 @@
 },
 "pub_types": [],
 "publisher": "TechKnowledge General Trading",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Effectiveness of Strategic Planning on Developing Performance in Sudanese Higher Education Institutions from Total Quality Perspective: (Case Study Sudan University of Science and Technology)",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Organizational Strategy and Culture",
@@ -13251,7 +13644,7 @@
 }
 },
 "10.30534/ijatcse/2019/07822019": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13323,10 +13716,12 @@
 },
 "pub_types": [],
 "publisher": "The World Academy of Research in Science and Engineering",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Online Fake Review Identification based on Decision Rules",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Spam and Phishing Detection",
@@ -13338,7 +13733,7 @@
 }
 },
 "10.31620/jccc.12.19/19": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13385,10 +13780,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Living in a Moment: Impact of TicTok on Influencing Younger Generation into Micro-Fame",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Impact of Technology on Adolescents",
@@ -13400,7 +13797,7 @@
 }
 },
 "10.32629/jai.v7i4.1438": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13503,7 +13900,7 @@
 "short": "Aburayya A"
 }
 ],
-"cited_by": 69,
+"cited_by": 70,
 "college_hint": [],
 "doi": "10.32629/jai.v7i4.1438",
 "entrez_date": null,
@@ -13540,10 +13937,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The quality traits of artificial intelligence operations in predicting mental healthcare professionals’ perceptions: A case study in the psychotherapy division",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -13555,7 +13954,7 @@
 }
 },
 "10.32738/jeppm-2026-0016": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -13641,7 +14040,7 @@
 "investigators": [],
 "issn": "2221-6529",
 "issue": "7",
-"journal": "Journal of Engineering Project and Production Management",
+"journal": "Journal of Engineering, Project, and Production Management",
 "journal_abbr": "",
 "keywords": [
 "stakeholder perspectives",
@@ -13669,10 +14068,12 @@
 },
 "pub_types": [],
 "publisher": "Association of Engineering, Project, and Production Management",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Stakeholder Perceptions of Legal, Institutional, and Technological Conditions for E-Governance Adoption in Selected Jordanian Institutions",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "E-Government and Public Services",
@@ -13904,7 +14305,7 @@
 }
 },
 "10.3389/fhumd.2026.1695869": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -14017,10 +14418,12 @@
 },
 "pub_types": [],
 "publisher": "Frontiers Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "AI smart glasses, ambient computing, and the public sphere: a mini review of media governance challenges",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Ethics and Social Impacts of AI",
@@ -14032,7 +14435,7 @@
 }
 },
 "10.3389/fphar.2023.1174330": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -14183,10 +14586,12 @@
 },
 "pub_types": [],
 "publisher": "Frontiers Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Pharmacological impact of microRNAs in head and neck squamous cell carcinoma: Prevailing insights on molecular pathways, diagnosis, and nanomedicine treatment",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Biochemistry, Genetics and Molecular Biology",
 "name": "MicroRNA in disease regulation",
@@ -14198,7 +14603,7 @@
 }
 },
 "10.3389/fpls.2024.1412426": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -14326,7 +14731,7 @@
 "short": "AbdElgawad H"
 }
 ],
-"cited_by": 10,
+"cited_by": 11,
 "college_hint": [],
 "doi": "10.3389/fpls.2024.1412426",
 "entrez_date": null,
@@ -14363,10 +14768,12 @@
 },
 "pub_types": [],
 "publisher": "Frontiers Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Inoculation with Jeotgalicoccus sp. improves nutritional quality and biological value of Eruca sativa by enhancing amino acid and phenolic metabolism and increasing mineral uptake, unsaturated fatty acids, vitamins, and antioxidants",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Plant-Microbe Interactions and Immunity",
@@ -14378,7 +14785,7 @@
 }
 },
 "10.3389/fpls.2024.1500894": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -14558,10 +14965,12 @@
 },
 "pub_types": [],
 "publisher": "Frontiers Media",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Inoculation with Micromonospora sp. enhances carbohydrate and amino acid production, strengthening antioxidant metabolism to mitigate heat stress in wheat cultivars",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Plant-Microbe Interactions and Immunity",
@@ -14743,7 +15152,7 @@
 }
 },
 "10.34172/jhp.2026.53276": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -14869,10 +15278,12 @@
 },
 "pub_types": [],
 "publisher": "Shahrekord University of Medical Sciences",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Herbal-derived phytochemicals in hepatocellular carcinoma: A review of molecular targets and tumor microenvironment interventions",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Agricultural and Biological Sciences",
 "name": "Medicinal Plant Research",
@@ -14884,7 +15295,7 @@
 }
 },
 "10.35882/jeeemi.v7i1.611": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15010,10 +15421,12 @@
 },
 "pub_types": [],
 "publisher": "Poltekkes Kemenkes Surabaya",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Collaborative Healthcare Data Management Framework using Parallel Computing and the Internet of Things",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "IoT and Edge/Fog Computing",
@@ -15025,7 +15438,7 @@
 }
 },
 "10.35940/ijrte.b3152.078219": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15095,10 +15508,12 @@
 },
 "pub_types": [],
 "publisher": "Blue Eyes Intelligence Engineering and Sciences Publication",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "3D Face Reconstruction Techniques: Passive Methods",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Face recognition and analysis",
@@ -15110,7 +15525,7 @@
 }
 },
 "10.36091/0550-021-995-001": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -15161,10 +15576,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "إستشراف مستقبل وظائف إدارة الموارد البشرية في ضوء تطبيق تقنيات الذكاء الإصطناعي:, دراسة مطبقة على دائرة البلدية والتخطيط في إمارة عجمان الإمارات العربية المتحدة",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "AI and HR Technologies",
@@ -15176,7 +15593,7 @@
 }
 },
 "10.36473/ujhss.v60i3.1716": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15224,7 +15641,7 @@
 "investigators": [],
 "issn": "0552-265X",
 "issue": "3",
-"journal": "ALUSTATH JOURNAL FOR HUMAN AND SOCIAL SCIENCES",
+"journal": "Alustath Journal for Human and Social Sciences",
 "journal_abbr": "",
 "keywords": [
 "virtual learning environments",
@@ -15251,10 +15668,12 @@
 },
 "pub_types": [],
 "publisher": "University of Baghdad",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Use of Virtual Classrooms in Graduate Programs from the Perspective of the Faculty Members of College of Education King Khalid University",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Technology-Enhanced Education Studies",
@@ -15266,7 +15685,7 @@
 }
 },
 "10.36713/epra2999": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15336,10 +15755,12 @@
 },
 "pub_types": [],
 "publisher": "EPRA JOURNALS",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "EXPLORING THE VALUE OF YOUR WEBSITE ANALYTICS",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Digital Marketing and Social Media",
@@ -15351,7 +15772,7 @@
 }
 },
 "10.3991/ijoe.v22i06.61523": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15464,10 +15885,12 @@
 },
 "pub_types": [],
 "publisher": "International Association of Online Engineering",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Digital Twins in Biomedical Engineering: A Systematic Review of Applications and Future Challenges",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Technology and Human Factors in Education and Health",
@@ -15479,7 +15902,7 @@
 }
 },
 "10.4018/979-8-2600-5213-6.ch009": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15540,10 +15963,12 @@
 },
 "pub_types": [],
 "publisher": "IGI Global",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Algorithmic Frontline: AI-Driven Crisis Communication and the New Paradigm of Public Relations",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Public Relations and Crisis Communication",
@@ -15555,7 +15980,7 @@
 }
 },
 "10.4018/979-8-3693-0517-1.ch004": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15616,10 +16041,12 @@
 },
 "pub_types": [],
 "publisher": "IGI Global",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Corporate Universities in the Current Higher Education Context: Developing a Viable Post-COVID-19 Framework",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Education, Management, Technology, Human Resources",
@@ -15631,7 +16058,7 @@
 }
 },
 "10.4018/979-8-3693-6562-5": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -15703,10 +16130,12 @@
 },
 "pub_types": [],
 "publisher": "IGI Global",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Exploring the World With Blockchain Through Cryptotravel",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Computer Science",
 "name": "Blockchain Technology Applications and Security",
@@ -15718,7 +16147,7 @@
 }
 },
 "10.4018/979-8-3693-7096-4": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -15756,7 +16185,7 @@
 "short": "Bathla G"
 }
 ],
-"cited_by": 21,
+"cited_by": 22,
 "college_hint": [],
 "doi": "10.4018/979-8-3693-7096-4",
 "entrez_date": null,
@@ -15788,10 +16217,12 @@
 },
 "pub_types": [],
 "publisher": "IGI Global",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Global Sustainable Practices in Gastronomic Tourism",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Culinary Culture and Tourism",
@@ -15803,7 +16234,7 @@
 }
 },
 "10.4018/979-8-3693-7447-4": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -15886,10 +16317,12 @@
 },
 "pub_types": [],
 "publisher": "IGI Global",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Transforming the Service Sector With New Technology",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Digital Innovation in Industries",
@@ -15905,7 +16338,7 @@
 "rec": null
 },
 "10.4046/trd.2020.0063": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -15989,10 +16422,12 @@
 },
 "pub_types": [],
 "publisher": "The Korean Academy of Tuberculosis and Respiratory Diseases",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "COVID-19 Death and BCG Vaccination Programs Worldwide",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Immunology and Microbiology",
 "name": "Immune responses and vaccinations",
@@ -16004,7 +16439,7 @@
 }
 },
 "10.4324/9781003668411-4": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16107,10 +16542,12 @@
 },
 "pub_types": [],
 "publisher": "Routledge",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "USA",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "International Business and FDI",
@@ -16122,7 +16559,7 @@
 }
 },
 "10.4337/9781035342105.00043": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -16172,10 +16609,12 @@
 },
 "pub_types": [],
 "publisher": "Edward Elgar Publishing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Virtual reality in diplomatic relations: opportunities and challenges for practitioners",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "International Relations and Foreign Policy",
@@ -16187,7 +16626,7 @@
 }
 },
 "10.52133/ijrsp.v4.43.9": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16257,10 +16696,12 @@
 },
 "pub_types": [],
 "publisher": "International Journal of Scientific and Research Publications",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "أثر إدارة الوقت في أداء العاملين بقطاع الاتصالات في السودان (دراسة تطبيقية على شركة زين للاتصالات خلال الفترة: 2017 – 2022)",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Employee Performance and Management",
@@ -16315,7 +16756,7 @@
 }
 },
 "10.5267/j.ijdns.2021.11.004": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16456,7 +16897,7 @@
 "short": "Salloum S"
 }
 ],
-"cited_by": 131,
+"cited_by": 132,
 "college_hint": [],
 "doi": "10.5267/j.ijdns.2021.11.004",
 "entrez_date": null,
@@ -16493,10 +16934,12 @@
 },
 "pub_types": [],
 "publisher": "Growing Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Students’ perception towards behavioral intention of audio and video teaching styles: An acceptance study",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -16508,7 +16951,7 @@
 }
 },
 "10.5267/j.ijdns.2021.9.008": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16596,10 +17039,12 @@
 },
 "pub_types": [],
 "publisher": "Growing Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Technology acceptance drivers for AR smart glasses in the middle east: A quantitative study",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -16611,7 +17056,7 @@
 }
 },
 "10.5267/j.ijdns.2022.6.010": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16816,10 +17261,12 @@
 },
 "pub_types": [],
 "publisher": "Growing Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Students’ perception towards using electronic feedback after the pandemic: Post-acceptance study",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -16831,7 +17278,7 @@
 }
 },
 "10.5267/j.msl.2019.11.016": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -16929,10 +17376,12 @@
 },
 "pub_types": [],
 "publisher": "Growing Science",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Examining antecedents and consequences of university brand image",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Corporate Identity and Reputation",
@@ -16948,7 +17397,7 @@
 "rec": null
 },
 "10.5281/zenodo.18984414": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17046,10 +17495,12 @@
 },
 "pub_types": [],
 "publisher": "European Organization for Nuclear Research",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Innovation of a Natural Antioxidant Extract from East Mediterranean Plants via Maceration in Syrian Olive Oil [Patent No: 6274]",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Chemistry",
 "name": "Edible Oils Quality and Analysis",
@@ -17060,20 +17511,315 @@
 "volume": ""
 }
 },
+"10.5281/zenodo.19332718": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [
+"University of Aleppo"
+],
+"collective": false,
+"family": "Aleem",
+"given": "Bello, Abdel",
+"home": false,
+"inst_home": false,
+"name": "Bello, Abdel Aleem",
+"orcid": "0009-0000-9313-403X",
+"short": "Aleem BA"
+},
+{
+"affiliations": [
+"City University Ajman"
+],
+"collective": false,
+"family": "Bayan",
+"given": "Tiba,",
+"home": false,
+"inst_home": true,
+"name": "Tiba, Bayan",
+"orcid": "0009-0009-9179-1138",
+"short": "Bayan T"
+},
+{
+"affiliations": [
+"University of Aleppo"
+],
+"collective": false,
+"family": "Zaher",
+"given": "Samman Tahan,",
+"home": false,
+"inst_home": false,
+"name": "Samman Tahan, Zaher",
+"orcid": "",
+"short": "Zaher ST"
+},
+{
+"affiliations": [
+"University of Aleppo"
+],
+"collective": false,
+"family": "Adawia",
+"given": "Kitaz,",
+"home": false,
+"inst_home": false,
+"name": "Kitaz, Adawia",
+"orcid": "0000-0001-6880-9066",
+"short": "Adawia K"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.5281/zenodo.19332718",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "Zenodo (CERN European Organization for Nuclear Research)",
+"journal_abbr": "",
+"keywords": [
+"phytochemical screening",
+"multidrug resistance",
+"Pseudomonas aeruginosa",
+"Fabaceae",
+"medicinal plants",
+"antibacterial activity",
+"Aleppo"
+],
+"language": "en",
+"license": "cc-by",
+"mesh": [],
+"oa_url": "https://doi.org/10.5281/zenodo.19332718",
+"openalex": "W7143421694",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 30,
+"month": 3,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "European Organization for Nuclear Research",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "Phytochemical Screening and Anti-Multidrug Resistant Pseudomonas aeruginosa of some Fabaceae Medicinal Plants Growing in Aleppo- Syria",
+"title_html": "",
+"top10": false,
+"topic": {
+"field": "Agricultural and Biological Sciences",
+"name": "Essential Oils and Antimicrobial Activity",
+"subfield": "Food Science"
+},
+"type": "other",
+"url": "https://doi.org/10.5281/zenodo.19332718",
+"volume": ""
+}
+},
 "10.5281/zenodo.19332719": {
 "checked": "2026-12-17",
 "rec": null
 },
+"10.5281/zenodo.24846308": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "This deposit contains six CSV tables prepared for the critical review “Evaluating User Experience in Digital News Interfaces: A Critical Review of Measures and Evidence.” The tables summarize the Crossref queries and retrieval counts, study selection, included studies, study appraisal, journal quartiles, and reasons for full-text exclusion.",
+"label": "",
+"text": "This deposit contains six CSV tables prepared for the critical review “Evaluating User Experience in Digital News Interfaces: A Critical Review of Measures and Evidence.” The tables summarize the Crossref queries and retrieval counts, study selection, included studies, study appraisal, journal quartiles, and reasons for full-text exclusion."
+}
+],
+"authors": [
+{
+"affiliations": [
+"City University Ajman"
+],
+"collective": false,
+"family": "O.A",
+"given": "Baniyassen, Sameer",
+"home": false,
+"inst_home": true,
+"name": "Baniyassen, Sameer O.A",
+"orcid": "0000-0001-5161-7172",
+"short": "O.A BS"
+},
+{
+"affiliations": [
+"City University Ajman"
+],
+"collective": false,
+"family": "Sakina",
+"given": "Hussain,",
+"home": false,
+"inst_home": true,
+"name": "Hussain, Sakina",
+"orcid": "0009-0009-3871-5718",
+"short": "Sakina H"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.5281/zenodo.24846308",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "Zenodo (CERN European Organization for Nuclear Research)",
+"journal_abbr": "",
+"keywords": [
+"user experience evaluation",
+"news media",
+"study appraisal",
+"literature searching"
+],
+"language": "en",
+"license": "cc-by",
+"mesh": [],
+"oa_url": "https://doi.org/10.5281/zenodo.24846308",
+"openalex": "W7242570081",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 5,
+"month": 12,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "European Organization for Nuclear Research",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "Supplementary Data for \"Evaluating User Experience in Digital News Interfaces: A Critical Review of Measures and Evidence\"",
+"title_html": "",
+"top10": false,
+"topic": {
+"field": "Computer Science",
+"name": "Usability and User Interface Design",
+"subfield": "Human-Computer Interaction"
+},
+"type": "skip",
+"url": "https://doi.org/10.5281/zenodo.24846308",
+"volume": ""
+}
+},
 "10.5281/zenodo.24846309": {
 "checked": "2026-12-17",
 "rec": null
+},
+"10.5281/zenodo.7723316": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "In this study, the authors attempt to empirically investigate the relationship between the use of leverage and the profitability of listed firms in the cement industry. The main objective is to examine whether the level of debt affects the return on equity, return on assets, and net profit margins as proxies of profitability. The sample used for the empirical analysis is the seven major cement companies listed on the New York Stock Exchange (NYSE) for the period of 2012 to 2018. Panel data regression analysis is applied to the data to investigate whether any relationship exists between the variables. The study finds that financial leverage has a statistically significant inverse impact on profitability within the cement industry. The leverage variable of importance is debt to total assets, whereas the dependent variable of importance is the return on assets among the others evaluated. These findings would provide further insight to the players in the cement manufacturing industries worldwide in their capital structure decisions. It is quite relevant in current times, where economies are reviving themselves from the aftereffects of the pandemic, where the real estate sector is a fundamental contributor to economic outcomes.",
+"label": "",
+"text": "In this study, the authors attempt to empirically investigate the relationship between the use of leverage and the profitability of listed firms in the cement industry. The main objective is to examine whether the level of debt affects the return on equity, return on assets, and net profit margins as proxies of profitability. The sample used for the empirical analysis is the seven major cement companies listed on the New York Stock Exchange (NYSE) for the period of 2012 to 2018. Panel data regression analysis is applied to the data to investigate whether any relationship exists between the variables. The study finds that financial leverage has a statistically significant inverse impact on profitability within the cement industry. The leverage variable of importance is debt to total assets, whereas the dependent variable of importance is the return on assets among the others evaluated. These findings would provide further insight to the players in the cement manufacturing industries worldwide in their capital structure decisions. It is quite relevant in current times, where economies are reviving themselves from the aftereffects of the pandemic, where the real estate sector is a fundamental contributor to economic outcomes."
+}
+],
+"authors": [
+{
+"affiliations": [],
+"collective": false,
+"family": "Ronak",
+"given": "D, Zaheda",
+"home": false,
+"inst_home": false,
+"name": "D, Zaheda Ronak",
+"orcid": "",
+"short": "Ronak DZ"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Divya",
+"given": "Chandrasekaran,",
+"home": false,
+"inst_home": false,
+"name": "Chandrasekaran, Divya",
+"orcid": "",
+"short": "Divya C"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Munawer",
+"given": "Iqra",
+"home": false,
+"inst_home": false,
+"name": "Iqra Munawer",
+"orcid": "",
+"short": "Munawer I"
+}
+],
+"cited_by": 1,
+"college_hint": [],
+"doi": "10.5281/zenodo.7723316",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "",
+"issue": "",
+"journal": "Zenodo (CERN European Organization for Nuclear Research)",
+"journal_abbr": "",
+"keywords": [
+"leverage",
+"profitability",
+"cement industry",
+"debt to total assets",
+"return on assets",
+"return on equity",
+"net profit margin",
+"capital structure"
+],
+"language": "en",
+"license": "cc-by",
+"mesh": [],
+"oa_url": "https://doi.org/10.5281/zenodo.7723316",
+"openalex": "W4323927492",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 11,
+"month": 3,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "European Organization for Nuclear Research",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "Evaluating the Nexus between Leverage and Profitability: With Specific focus on the Cement Industry",
+"title_html": "",
+"top10": false,
+"topic": {
+"field": "Economics, Econometrics and Finance",
+"name": "Corporate Finance and Governance",
+"subfield": "Finance"
+},
+"type": "article",
+"url": "https://doi.org/10.5281/zenodo.7723316",
+"volume": ""
+}
 },
 "10.5281/zenodo.7723317": {
 "checked": "2026-12-17",
 "rec": null
 },
 "10.5430/jct.v13n5p10": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17187,10 +17933,12 @@
 },
 "pub_types": [],
 "publisher": "Sciedu Press",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Exploring the Effects of Using AI Technologies in Higher Education Institutions in UAE",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Artificial Intelligence in Education",
@@ -17202,7 +17950,7 @@
 }
 },
 "10.54489/ijcim.v2i2.114": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17261,10 +18009,12 @@
 },
 "pub_types": [],
 "publisher": "Global Academic Forum on Technology, Innovation And Management (GAFTIM)",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "INVESTIGATING THE IMPORTANCE OF ETHICS AND SECURITY ON INTERNET OF MEDICAL THINGS (IoMT)",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Computer Science",
 "name": "Internet of Things and AI",
@@ -17350,7 +18100,7 @@
 }
 },
 "10.5502/ijw.v16i1.5341": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17452,10 +18202,12 @@
 },
 "pub_types": [],
 "publisher": "International Journal of Wellbeing",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The silent emotional engine: Wellbeing at the core of teacher leadership",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Teacher Education and Leadership Studies",
@@ -17467,7 +18219,7 @@
 }
 },
 "10.56801/seejph.vi.224": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17607,10 +18359,12 @@
 },
 "pub_types": [],
 "publisher": "Uphills Publishers LLC",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Factors Affecting the Uptake of COVID-19 Vaccine amongDubai Airport's Professionals",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Social Sciences",
 "name": "Vaccine Coverage and Hesitancy",
@@ -17622,7 +18376,7 @@
 }
 },
 "10.56801/seejph.vi.306": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -17679,10 +18433,12 @@
 },
 "pub_types": [],
 "publisher": "Uphills Publishers LLC",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Modern Health Systems Developments In the United Arab Emirates",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Medicine",
 "name": "Healthcare Systems and Practices",
@@ -17693,8 +18449,165 @@
 "volume": ""
 }
 },
+"10.56801/seejph.vi.309": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "It is widely acknowledged that knowledge management is critical to an organization's survival and growth. Every day, higher education institutions that are considered knowledge centers generate massive volumes of data. When this data is analyzed using appropriate computational methods and technology, it can provide knowledge to improve organizational performance and students' academic experience. Healthcare organizations create massive volumes of data as a result of the usage of digital technologies to manage patient information and the organization's operations. When used successfully, this data aids in the creation of information that improves patient health and everyday organizational functioning, as well as the prevention of unfavorable public health scenarios such as the spread of infectious illnesses. This is where big data analytics comes in, providing rational methods for navigating enormous quantities of data to disclose knowledge that assists businesses and analysts in making faster and better decisions. Higher education, like healthcare, creates large amounts of heterogeneous data that hides useful knowledge. As a result, the strategies used by healthcare companies to improve their performance using big data are replicable in the education domain as well. This article examines the use of big data for knowledge management in healthcare using case studies incorporating various analytics and draws parallels to be applied in higher education. As a result, it highlights the possibility of adapting analytics technology and tools from healthcare to higher education with appropriate revisions and adaptations.",
+"label": "",
+"text": "It is widely acknowledged that knowledge management is critical to an organization's survival and growth. Every day, higher education institutions that are considered knowledge centers generate massive volumes of data. When this data is analyzed using appropriate computational methods and technology, it can provide knowledge to improve organizational performance and students' academic experience. Healthcare organizations create massive volumes of data as a result of the usage of digital technologies to manage patient information and the organization's operations. When used successfully, this data aids in the creation of information that improves patient health and everyday organizational functioning, as well as the prevention of unfavorable public health scenarios such as the spread of infectious illnesses. This is where big data analytics comes in, providing rational methods for navigating enormous quantities of data to disclose knowledge that assists businesses and analysts in making faster and better decisions. Higher education, like healthcare, creates large amounts of heterogeneous data that hides useful knowledge. As a result, the strategies used by healthcare companies to improve their performance using big data are replicable in the education domain as well. This article examines the use of big data for knowledge management in healthcare using case studies incorporating various analytics and draws parallels to be applied in higher education. As a result, it highlights the possibility of adapting analytics technology and tools from healthcare to higher education with appropriate revisions and adaptations."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Faculty of Engineering &IT, The British University in Dubai, 345015, Dubai, UAE;"
+],
+"collective": false,
+"family": "Ravikumar",
+"given": "Rejitha",
+"home": false,
+"inst_home": false,
+"name": "Rejitha Ravikumar",
+"orcid": "0000-0002-5029-9800",
+"short": "Ravikumar R"
+},
+{
+"affiliations": [
+"Associate Professor, Human Resource Management Department, City University Ajman, UAE;",
+"Business Administration College , MBA Department , City University Ajman , Ajman , UAE;"
+],
+"collective": false,
+"family": "Kitana",
+"given": "Abdelkarim",
+"home": false,
+"inst_home": true,
+"name": "Abdelkarim Kitana",
+"orcid": "0000-0001-7931-6793",
+"short": "Kitana A"
+},
+{
+"affiliations": [
+"Assistant Professor, Human Resource Management Department, City University Ajman, UAE;"
+],
+"collective": false,
+"family": "Taamneh",
+"given": "Abdallah",
+"home": false,
+"inst_home": true,
+"name": "Abdallah Taamneh",
+"orcid": "0000-0002-3807-0376",
+"short": "Taamneh A"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College, City University Ajman, UAE;"
+],
+"collective": false,
+"family": "Aburayya",
+"given": "Ahmad",
+"home": false,
+"inst_home": true,
+"name": "Ahmad Aburayya",
+"orcid": "0000-0002-1428-0547",
+"short": "Aburayya A"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College, City University Ajman, UAE;",
+"School of Science, Engineering, and Environment, University of Salford, Salford M5 4WT, UK"
+],
+"collective": false,
+"family": "Shwedeh",
+"given": "Fanar",
+"home": false,
+"inst_home": true,
+"name": "Fanar Shwedeh",
+"orcid": "0000-0001-5584-9958",
+"short": "Shwedeh F"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Salloum",
+"given": "Said",
+"home": false,
+"inst_home": false,
+"name": "Said Salloum",
+"orcid": "0000-0002-6073-3981",
+"short": "Salloum S"
+},
+{
+"affiliations": [
+"Faculty of Engineering &IT, The British University in Dubai, 345015, Dubai, UAE;",
+"School of Science, Engineering, and Environment , University of Salford , Salford M5 4WT , UK"
+],
+"collective": false,
+"family": "Shaalan",
+"given": "Khaled",
+"home": false,
+"inst_home": false,
+"name": "Khaled Shaalan",
+"orcid": "0000-0003-0823-8390",
+"short": "Shaalan K"
+}
+],
+"cited_by": 103,
+"college_hint": [],
+"doi": "10.56801/seejph.vi.309",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2197-5248",
+"issue": "",
+"journal": "South Eastern European Journal of Public Health",
+"journal_abbr": "",
+"keywords": [
+"big data analytics",
+"knowledge management",
+"healthcare organizations",
+"health data",
+"patient data management",
+"organizational performance",
+"higher education",
+"data-driven decision making"
+],
+"language": "en",
+"license": "cc-by-nc-sa",
+"mesh": [],
+"oa_url": "https://www.seejph.com/index.php/seejph/article/download/309/275",
+"openalex": "W4377942574",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 24,
+"month": 1,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "Uphills Publishers LLC",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "The Impact of Big Data Quality Analytics on Knowledge Management in Healthcare Institutions: Lessons Learned from Big Data's Application within The Healthcare Sector",
+"title_html": "",
+"top10": true,
+"topic": {
+"field": "Decision Sciences",
+"name": "Big Data Technologies and Applications",
+"subfield": "Information Systems and Management"
+},
+"type": "article",
+"url": "https://doi.org/10.56801/seejph.vi.309",
+"volume": ""
+}
+},
 "10.56801/seejph.vi.310": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17834,10 +18747,12 @@
 },
 "pub_types": [],
 "publisher": "Uphills Publishers LLC",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Factors Affecting Medical Students’ Acceptance of the Metaverse System in Medical Training in the United Arab Emirates",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -17849,7 +18764,7 @@
 }
 },
 "10.56801/seejph.vi.311": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -17988,10 +18903,12 @@
 },
 "pub_types": [],
 "publisher": "Uphills Publishers LLC",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Impact of Hospital Demographic Factors on Total Quality Management Implementation: A Case Study of UAE Hospitals",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Medicine",
 "name": "Healthcare Quality and Management",
@@ -17999,6 +18916,190 @@
 },
 "type": "article",
 "url": "https://doi.org/10.56801/seejph.vi.311",
+"volume": ""
+}
+},
+"10.56801/seejph.vi.312": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "Background: The purpose of this article was to review the published literature and evaluate the association between air quality/air pollution and the lockdown/stay-at-home orders during COVID-19 pandemic. Our goal is to identify the various environmental factors, such as urban and rural air quality, which were affected by the lockdown during the coronavirus disease (COVID-19) pandemic. Methods: We searched PubMed (2000–2021) for eligible articles using the following: (1) Aerosol[Title/Abstract], AND (2) air quality[Title/Abstract] OR air pollution[Title/Abstract] AND (3) COVID-19[Title/Abstract]. A total of 39 articles were identified through the search conducted in PubMed. We first screened the title and the abstract of those 39 articles for eligibility. A total of 24 articles did not meet the eligibility criteria and were excluded based on the title and the abstract review. The 15 remaining articles were assessed in full text for eligibility and data extraction. After a full-text review, 3 articles were excluded. Finally, a total of 12 selected articles were confirmed for data extraction. Results: Among the 12 studies, 5 articles focused on the effect of the air pollution, fine particulate matter, and air pollutants of COVID-19 pandemic’s lockdown, while 1 article targeted the relationship between the weather/air quality and COVID-19 death rate during lockdown. In addition, 5 papers focused on the association between the environmental factors, air pollution and air quality and COVID-19 mortality rate. Finally, 1 research study paper aimed to study the COVID-19 positivity rate and the effect of air quality during the stay-at-home order or the lockdown which was occurred in March 2020. It is important to note that it has been found that an increase in the average PM2.5 concentration was correlated with a relative increase in the COVID-19 test positivity rate. This explains the increase in the number of COVID cases during the period of the wildfire smoke from August to October 2020 (1). Conclusion: The findings indicate that the COVID-19 lockdown has significant impact on the air quality across the world. The lockdown significantly reduces the air pollutants such as NO2, CO, O3 and Particulate Matter PM2.5 and PM10. This reduction led to a much healthier and safer outdoor air and hence improved the air quality during the lockdown/stay-at-home orders. More research is needed to validate that the air pollutants (NO2, CO, O3, PM2.5 and PM10) have a significant impact on the COVID-19 mortality and fatality rates.",
+"label": "",
+"text": "Background: The purpose of this article was to review the published literature and evaluate the association between air quality/air pollution and the lockdown/stay-at-home orders during COVID-19 pandemic. Our goal is to identify the various environmental factors, such as urban and rural air quality, which were affected by the lockdown during the coronavirus disease (COVID-19) pandemic. Methods: We searched PubMed (2000–2021) for eligible articles using the following: (1) Aerosol[Title/Abstract], AND (2) air quality[Title/Abstract] OR air pollution[Title/Abstract] AND (3) COVID-19[Title/Abstract]. A total of 39 articles were identified through the search conducted in PubMed. We first screened the title and the abstract of those 39 articles for eligibility. A total of 24 articles did not meet the eligibility criteria and were excluded based on the title and the abstract review. The 15 remaining articles were assessed in full text for eligibility and data extraction. After a full-text review, 3 articles were excluded. Finally, a total of 12 selected articles were confirmed for data extraction. Results: Among the 12 studies, 5 articles focused on the effect of the air pollution, fine particulate matter, and air pollutants of COVID-19 pandemic’s lockdown, while 1 article targeted the relationship between the weather/air quality and COVID-19 death rate during lockdown. In addition, 5 papers focused on the association between the environmental factors, air pollution and air quality and COVID-19 mortality rate. Finally, 1 research study paper aimed to study the COVID-19 positivity rate and the effect of air quality during the stay-at-home order or the lockdown which was occurred in March 2020. It is important to note that it has been found that an increase in the average PM2.5 concentration was correlated with a relative increase in the COVID-19 test positivity rate. This explains the increase in the number of COVID cases during the period of the wildfire smoke from August to October 2020 (1). Conclusion: The findings indicate that the COVID-19 lockdown has significant impact on the air quality across the world. The lockdown significantly reduces the air pollutants such as NO2, CO, O3 and Particulate Matter PM2.5 and PM10. This reduction led to a much healthier and safer outdoor air and hence improved the air quality during the lockdown/stay-at-home orders. More research is needed to validate that the air pollutants (NO2, CO, O3, PM2.5 and PM10) have a significant impact on the COVID-19 mortality and fatality rates."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Institute of Data Science and Informatics, University of Missouri, Columbia, USA;"
+],
+"collective": false,
+"family": "Dahu",
+"given": "Butros M.",
+"home": false,
+"inst_home": false,
+"name": "Butros M. Dahu",
+"orcid": "0000-0001-5880-2450",
+"short": "Dahu BM"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College, City University College of Ajman, Ajman, UAE;"
+],
+"collective": false,
+"family": "Aburayya",
+"given": "Ahmad",
+"home": false,
+"inst_home": true,
+"name": "Ahmad Aburayya",
+"orcid": "0000-0002-1428-0547",
+"short": "Aburayya A"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College, City University College of Ajman, Ajman, UAE;"
+],
+"collective": false,
+"family": "Shameem",
+"given": "Beenish",
+"home": false,
+"inst_home": true,
+"name": "Beenish Shameem",
+"orcid": "0000-0002-9314-0429",
+"short": "Shameem B"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College, City University College of Ajman, Ajman, UAE;"
+],
+"collective": false,
+"family": "Shwedeh",
+"given": "Fanar",
+"home": false,
+"inst_home": true,
+"name": "Fanar Shwedeh",
+"orcid": "0000-0001-5584-9958",
+"short": "Shwedeh F"
+},
+{
+"affiliations": [
+"Senior Specialist Registrar, Primary Health Care Sector, Dubai Health Authority, Dubai, UAE;"
+],
+"collective": false,
+"family": "Alawadhi",
+"given": "Maryam",
+"home": false,
+"inst_home": false,
+"name": "Maryam Alawadhi",
+"orcid": "",
+"short": "Alawadhi M"
+},
+{
+"affiliations": [
+"Senior Specialist Registrar, Primary Health Care Sector, Dubai Health Authority, Dubai, UAE;"
+],
+"collective": false,
+"family": "Aljasmi",
+"given": "Shaima",
+"home": false,
+"inst_home": false,
+"name": "Shaima Aljasmi",
+"orcid": "",
+"short": "Aljasmi S"
+},
+{
+"affiliations": [
+"City University College of Ajman , Ajman , UAE",
+"School of Science, Engineering, and Environment, University of Salford, UK;"
+],
+"collective": false,
+"family": "Salloum",
+"given": "Said A.",
+"home": false,
+"inst_home": true,
+"name": "Said A. Salloum",
+"orcid": "0000-0002-6073-3981",
+"short": "Salloum SA"
+},
+{
+"affiliations": [
+"Assistant Professor, Business Administration College , City University College of Ajman , Ajman , UAE",
+"Faculty of Medicine, Jordan University of Science & Technology, Irbid, Jordan;"
+],
+"collective": false,
+"family": "Aburayya",
+"given": "Hamza",
+"home": false,
+"inst_home": true,
+"name": "Hamza Aburayya",
+"orcid": "0000-0001-7150-0254",
+"short": "Aburayya H"
+},
+{
+"affiliations": [
+"Faculty of Medicine, University of Constantine 3, Constantine, Algeria;"
+],
+"collective": false,
+"family": "Aburayya",
+"given": "Ihssan",
+"home": false,
+"inst_home": false,
+"name": "Ihssan Aburayya",
+"orcid": "",
+"short": "Aburayya I"
+}
+],
+"cited_by": 58,
+"college_hint": [],
+"doi": "10.56801/seejph.vi.312",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2197-5248",
+"issue": "",
+"journal": "South Eastern European Journal of Public Health",
+"journal_abbr": "",
+"keywords": [
+"COVID-19 lockdown",
+"air quality",
+"air pollution",
+"PM2.5",
+"particulate matter",
+"NO2",
+"CO",
+"ozone"
+],
+"language": "en",
+"license": "cc-by-nc-sa",
+"mesh": [],
+"oa_url": "https://www.seejph.com/index.php/seejph/article/download/312/278",
+"openalex": "W4377942743",
+"orcid_put": "",
+"pages": "",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 24,
+"month": 1,
+"year": 2023
+},
+"pub_types": [],
+"publisher": "Uphills Publishers LLC",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "The Impact of COVID-19 Lockdowns on Air Quality: A Systematic Review Study",
+"title_html": "",
+"top10": false,
+"topic": {
+"field": "Environmental Science",
+"name": "COVID-19 impact on air quality",
+"subfield": "Global and Planetary Change"
+},
+"type": "review",
+"url": "https://doi.org/10.56801/seejph.vi.312",
 "volume": ""
 }
 },
@@ -18011,7 +19112,7 @@
 "rec": null
 },
 "10.5958/0974-1283.2019.00032.x": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [],
 "authors": [
@@ -18106,10 +19207,12 @@
 },
 "pub_types": [],
 "publisher": "Institute of Medico-legal Publications Private Limited",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Prevalence of Work-Related Musculoskeletal Disorders among the Nurses in Dubai: Occupational Health Study",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Social Sciences",
 "name": "Ergonomics and Musculoskeletal Disorders",
@@ -18121,7 +19224,7 @@
 }
 },
 "10.59670/ml.v20is12.5843": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -18176,7 +19279,7 @@
 "short": "Uppilappatta H"
 }
 ],
-"cited_by": 42,
+"cited_by": 44,
 "college_hint": [],
 "doi": "10.59670/ml.v20is12.5843",
 "entrez_date": null,
@@ -18185,7 +19288,7 @@
 "investigators": [],
 "issn": "1741-8984",
 "issue": "S12",
-"journal": "MIGRATION LETTERS",
+"journal": "Migration Letters",
 "journal_abbr": "",
 "keywords": [
 "total quality management",
@@ -18213,10 +19316,12 @@
 },
 "pub_types": [],
 "publisher": "",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "The Impact of Harnessing Total Quality Management Studies on the Performance of Smart Applications: A study in Public and Private Sectors in the UAE",
 "title_html": "",
+"top10": true,
 "topic": {
 "field": "Decision Sciences",
 "name": "Technology Adoption and User Behaviour",
@@ -18228,7 +19333,7 @@
 }
 },
 "10.6007/ijarafms/v6-i2/2036": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -18298,10 +19403,12 @@
 },
 "pub_types": [],
 "publisher": "Human Resource Management Academic Research Society",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Relationship between HRM and TQM and its Influence on Organizational Sustainability",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Engineering",
 "name": "Quality and Supply Management",
@@ -18337,7 +19444,7 @@
 "rec": null
 },
 "10.62441/actainnovations.vi.3029": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -18407,10 +19514,12 @@
 },
 "pub_types": [],
 "publisher": "Research and Innovation Centre Pro-Akademia",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "THE HYBRID VISUAL INTELLIGENCE MODEL: A NEW CONCEPTUAL FRAMEWORK FOR REPRESENTING CULTURAL EXPRESSIONS IN EGYPTIAN ADVERTISING CAMPAIGNS",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Arts and Humanities",
 "name": "Semiotics and Representation Studies",
@@ -18465,11 +19574,129 @@
 }
 },
 "10.6977/ijosi.202606_10(3).0005": {
-"checked": "2026-12-17",
-"rec": null
+"checked": "2026-12-24",
+"rec": {
+"abstract": [],
+"authors": [
+{
+"affiliations": [],
+"collective": false,
+"family": "Turkmani",
+"given": "Natali",
+"home": false,
+"inst_home": false,
+"name": "Natali Turkmani",
+"orcid": "",
+"short": "Turkmani N"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Aldabbagh",
+"given": "Tamadher",
+"home": false,
+"inst_home": false,
+"name": "Tamadher Aldabbagh",
+"orcid": "0000-0002-7542-3396",
+"short": "Aldabbagh T"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Ghurabli",
+"given": "Zainab Al",
+"home": false,
+"inst_home": false,
+"name": "Zainab Al Ghurabli",
+"orcid": "0000-0003-4704-9461",
+"short": "Ghurabli ZA"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Haider",
+"given": "Siham",
+"home": false,
+"inst_home": false,
+"name": "Siham Haider",
+"orcid": "0000-0003-0623-5583",
+"short": "Haider S"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Aburayya",
+"given": "Ahmad",
+"home": false,
+"inst_home": false,
+"name": "Ahmad Aburayya",
+"orcid": "",
+"short": "Aburayya A"
+},
+{
+"affiliations": [],
+"collective": false,
+"family": "Kitana",
+"given": "Abdelkarim",
+"home": false,
+"inst_home": false,
+"name": "Abdelkarim Kitana",
+"orcid": "0000-0001-7931-6793",
+"short": "Kitana A"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.6977/ijosi.202606_10(3).0005",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2077-7973",
+"issue": "3",
+"journal": "International journal of systematic innovation",
+"journal_abbr": "",
+"keywords": [
+"artificial intelligence",
+"food wholesalers",
+"United Arab Emirates",
+"organizational change",
+"food distribution"
+],
+"language": "en",
+"license": "",
+"mesh": [],
+"oa_url": "https://doi.org/10.6977/ijosi.202606_10(3).0005",
+"openalex": "W7253168159",
+"orcid_put": "",
+"pages": "1-15",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 1,
+"month": 6,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "AccScience Publishing",
+"retracted": false,
+"source": "OpenAlex",
+"status": "",
+"title": "Artificial intelligence's effect on internal organizational processes: An analysis of food wholesalers in the United Arab Emirates",
+"title_html": "",
+"top10": false,
+"topic": {
+"field": "Decision Sciences",
+"name": "Impact of AI and Big Data on Business and Society",
+"subfield": "Management Science and Operations Research"
+},
+"type": "article",
+"url": "https://doi.org/10.6977/ijosi.202606_10(3).0005",
+"volume": "10"
+}
 },
 "10.9756/iajafm/v9i2/iajafm0903": {
-"checked": "2026-12-17",
+"checked": "2026-12-24",
 "rec": {
 "abstract": [
 {
@@ -18549,10 +19776,12 @@
 },
 "pub_types": [],
 "publisher": "Bonfring",
+"retracted": false,
 "source": "OpenAlex",
 "status": "",
 "title": "Stock Market Response to Changes in the Statutory Corporate Income Tax Rate: Comparative Analysis between Developed and Developing Economies",
 "title_html": "",
+"top10": false,
 "topic": {
 "field": "Business, Management and Accounting",
 "name": "Corporate Taxation and Avoidance",
