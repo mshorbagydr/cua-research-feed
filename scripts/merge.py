@@ -153,6 +153,18 @@ def published_elsewhere(group: list[dict], hint: re.Pattern | None = None) -> bo
     return True
 
 
+def drop_published_elsewhere(groups: list[list[dict]], hint: re.Pattern | None = None) -> list[list[dict]]:
+    """Leave those works out, with any second copy the same person lists on ORCID (same title, e.g. under
+    the journal's older DOI) for which no affiliations are known."""
+    def copies(g):
+        return {(title_key(r["title"], ""), a.get("orcid")) for r in g if r["source"] == "ORCID"
+                for a in r["authors"][:1] if len(title_key(r["title"], "")) > 25}
+    out = [g for g in groups if published_elsewhere(g, hint)]
+    gone, ids = set().union(*map(copies, out)), {id(g) for g in out}
+    return [g for g in groups if id(g) not in ids
+            and not (all(r["source"] == "ORCID" for r in g) and copies(g) & gone)]
+
+
 # ----------------------------------------------------------------------------- merging
 SCALARS = ["pmid", "doi", "pmcid", "openalex", "title", "journal", "journal_abbr", "issn", "publisher", "volume",
            "issue", "pages", "pub_date", "epub_date", "entrez_date", "status", "url", "license", "oa_url", "slug_title"]

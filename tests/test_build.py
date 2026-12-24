@@ -341,6 +341,12 @@ def test_article_affiliation_beats_orcid_profile():
     x = _orcid_work(source="Crossref", authors=[person("Sara", "Ahmed Mahmoud", ["Qassim University"], "0000-0000-0000-0001"),
                                                 person("Huda", "Saleh", [], "0000-0000-0000-0002")])
     assert not M.published_elsewhere([_orcid_work(), b, x], hint)
+    # a second copy under another DOI, with no affiliations known, goes with it; other works stay
+    a = person("Sara", "Ahmed Mahmoud", ["Qassim University"], "0000-0000-0000-0001")
+    first = [_orcid_work(doi="10.1/new"), _orcid_work(source="Crossref", doi="10.1/new", authors=[a])]
+    copy, other = [_orcid_work(doi="10.1/old")], [_orcid_work(title="Another study of learning in secondary schools")]
+    assert M.drop_published_elsewhere([first, copy, other], hint) == [other]
+    assert M.drop_published_elsewhere([copy, other], hint) == [copy, other]
 
 
 def test_corrections():

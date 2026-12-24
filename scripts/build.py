@@ -274,7 +274,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
             records.append(r)
     groups = M.cluster(records)
     loose = re.compile(uni["orcid_affiliation_hint"], re.I) if uni.get("orcid_affiliation_hint") else None
-    kept = [g for g in groups if not M.published_elsewhere(g, loose)]
+    kept = M.drop_published_elsewhere(groups, loose)
     if len(kept) < len(groups):
         log(f"ORCID: {len(groups) - len(kept)} works left out, the article gives the author another affiliation")
     merged = [M.merge_group(g) for g in kept]
