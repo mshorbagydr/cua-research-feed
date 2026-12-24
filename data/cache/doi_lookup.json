@@ -14572,6 +14572,176 @@
 "volume": "15"
 }
 },
+"10.3390/bioengineering0004699682": {
+"checked": "2026-12-24",
+"rec": {
+"abstract": [
+{
+"html": "Bioactive glass (BG) is widely used in orthopedic and dental applications because it promotes bone regeneration, and propolis (Pro), a natural product rich in polyphenols, has been reported to enhance tissue healing and osteogenesis. This study evaluated the physicochemical characteristics, bioactivity, antibacterial activity, and regenerative potential of a freeze-dried composite containing 70% BG and 30% Pro (BG-Pro). The materials were characterized by X-ray diffraction (XRD), Fourier-transform infrared spectroscopy (FTIR), and scanning electron microscopy (SEM); bioactivity was assessed after immersion in simulated body fluid (SBF); the drug-likeness and pharmacokinetics of the propolis phytochemicals were predicted; and in vivo regeneration was evaluated 21 days after implantation into rat femoral condyle defects. After SBF immersion, XRD revealed the characteristic peaks of crystalline hydroxyapatite, and FTIR showed phosphate and carbonate bands consistent with bone-like apatite. Antibacterial activity was observed for all materials, with propolis giving the largest inhibition zones against most strains. In newly formed bone, Ca and P concentrations increased, and K and Zn were higher after BG-Pro implantation. Histology showed enhanced mineralization, organized collagen fiber deposition, and well-developed trabecular bone with bone marrow-like tissue. Incorporating 30% propolis improves the bioactivity and osteoconductivity of bioactive glass, supporting its potential application in bone regeneration.",
+"label": "",
+"text": "Bioactive glass (BG) is widely used in orthopedic and dental applications because it promotes bone regeneration, and propolis (Pro), a natural product rich in polyphenols, has been reported to enhance tissue healing and osteogenesis. This study evaluated the physicochemical characteristics, bioactivity, antibacterial activity, and regenerative potential of a freeze-dried composite containing 70% BG and 30% Pro (BG-Pro). The materials were characterized by X-ray diffraction (XRD), Fourier-transform infrared spectroscopy (FTIR), and scanning electron microscopy (SEM); bioactivity was assessed after immersion in simulated body fluid (SBF); the drug-likeness and pharmacokinetics of the propolis phytochemicals were predicted; and in vivo regeneration was evaluated 21 days after implantation into rat femoral condyle defects. After SBF immersion, XRD revealed the characteristic peaks of crystalline hydroxyapatite, and FTIR showed phosphate and carbonate bands consistent with bone-like apatite. Antibacterial activity was observed for all materials, with propolis giving the largest inhibition zones against most strains. In newly formed bone, Ca and P concentrations increased, and K and Zn were higher after BG-Pro implantation. Histology showed enhanced mineralization, organized collagen fiber deposition, and well-developed trabecular bone with bone marrow-like tissue. Incorporating 30% propolis improves the bioactivity and osteoconductivity of bioactive glass, supporting its potential application in bone regeneration."
+}
+],
+"authors": [
+{
+"affiliations": [
+"Cittadella Universitaria di Monserrato, University of Cagliari, S.S. 554 bivio per Sestu, 09042 Monserrato, CA, Italy"
+],
+"collective": false,
+"family": "Karrech",
+"given": "Amel",
+"home": false,
+"name": "Amel Karrech",
+"orcid": "0009-0009-7039-5689",
+"short": "Karrech A"
+},
+{
+"affiliations": [
+"Laboratory of Cell Therapy and Experimental Surgery of Musculoskeletal System (LR18SP11), University of Sfax, Sfax 3029, Tunisia"
+],
+"collective": false,
+"family": "Slimi",
+"given": "Fathia",
+"home": false,
+"name": "Fathia Slimi",
+"orcid": "",
+"short": "Slimi F"
+},
+{
+"affiliations": [
+"Campus de Beaulieu, University of Rennes 1, UMR CNRS 6226, 263 Avenue du Général Leclerc, 35042 Rennes, France"
+],
+"collective": false,
+"family": "Yaakoubi",
+"given": "Khawla",
+"home": false,
+"name": "Khawla Yaakoubi",
+"orcid": "",
+"short": "Yaakoubi K"
+},
+{
+"affiliations": [
+"Department of Pharmacology and Toxicology, College of Pharmacy, Qassim University, P.O. Box 5888, Qassim 51911, Saudi Arabia"
+],
+"collective": false,
+"family": "Ben Salah",
+"given": "Ghada",
+"home": false,
+"name": "Ghada Ben Salah",
+"orcid": "0000-0002-5886-1968",
+"short": "Ben Salah G"
+},
+{
+"affiliations": [
+"Research Laboratory on Energy and Matter for Nuclear Sciences Development (LR16CNSTN02), National Center for Nuclear Sciences and Technologies, Sidi Thabet Technopark, Ariana 2020, Tunisia"
+],
+"collective": false,
+"family": "Ounalli",
+"given": "Leila",
+"home": false,
+"name": "Leila Ounalli",
+"orcid": "0000-0003-0005-5290",
+"short": "Ounalli L"
+},
+{
+"affiliations": [
+"Campus de Beaulieu, University of Rennes 1, UMR CNRS 6226, 263 Avenue du Général Leclerc, 35042 Rennes, France"
+],
+"collective": false,
+"family": "Oudadesse",
+"given": "Hassene",
+"home": false,
+"name": "Hassene Oudadesse",
+"orcid": "",
+"short": "Oudadesse H"
+},
+{
+"affiliations": [
+"Cittadella Universitaria di Monserrato, University of Cagliari, S.S. 554 bivio per Sestu, 09042 Monserrato, CA, Italy"
+],
+"collective": false,
+"family": "Francalacci",
+"given": "Paolo",
+"home": false,
+"name": "Paolo Francalacci",
+"orcid": "0000-0001-7912-162X",
+"short": "Francalacci P"
+},
+{
+"affiliations": [
+"Research Laboratory on Energy and Matter for Nuclear Sciences Development (LR16CNSTN02), National Center for Nuclear Sciences and Technologies, Sidi Thabet Technopark, Ariana 2020, Tunisia"
+],
+"collective": false,
+"family": "Jebahi",
+"given": "Samira",
+"home": false,
+"name": "Samira Jebahi",
+"orcid": "",
+"short": "Jebahi S"
+},
+{
+"affiliations": [
+"Department of Pharmaceutics, College of Pharmacy, Qassim University, Buraidah 52571, Saudi Arabia"
+],
+"collective": false,
+"family": "Farhana",
+"given": "Syeda Ayesha",
+"home": false,
+"name": "Syeda Ayesha Farhana",
+"orcid": "0000-0001-8154-7718",
+"short": "Farhana SA"
+},
+{
+"affiliations": [
+"Department of Clinical Pharmacy, Al-Rayan National College of Health Sciences, Madinah 42541, Saudi Arabia"
+],
+"collective": false,
+"family": "Hussain",
+"given": "Shalam Mohamed",
+"home": false,
+"name": "Shalam Mohamed Hussain",
+"orcid": "0000-0002-2398-5485",
+"short": "Hussain SM"
+}
+],
+"cited_by": 0,
+"college_hint": [],
+"doi": "10.3390/bioengineering0004699682",
+"entrez_date": null,
+"epub_date": null,
+"home_keys": [],
+"investigators": [],
+"issn": "2306-5354",
+"issue": "1",
+"journal": "Bioengineering",
+"journal_abbr": "Bioengineering",
+"keywords": [],
+"language": "",
+"license": "https://creativecommons.org/licenses/by/4.0/",
+"mesh": [],
+"oa_url": "",
+"openalex": "",
+"orcid_put": "",
+"pages": "19",
+"pmcid": "",
+"pmid": "",
+"pub_date": {
+"day": 23,
+"month": 12,
+"year": 2026
+},
+"pub_types": [],
+"publisher": "MDPI AG",
+"source": "Crossref",
+"status": "",
+"title": "Propolis-Based Bioactive Glass Composite for Bone Tissue Regeneration: In Vitro Bioactivity, In Vivo Evaluation in a Rat Femoral Condyle Defect Model, and In Silico Pharmacokinetics",
+"title_html": "Propolis-Based Bioactive Glass Composite for Bone Tissue Regeneration: In Vitro Bioactivity, In Vivo Evaluation in a Rat Femoral Condyle Defect Model, and In Silico Pharmacokinetics",
+"topic": {},
+"type": "article",
+"url": "https://doi.org/10.3390/bioengineering0004699682",
+"volume": "14"
+}
+},
 "10.34172/jhp.2026.53276": {
 "checked": "2026-12-17",
 "rec": {

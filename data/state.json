@@ -995,10 +995,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "5a64a0603a",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1007-s10900-021-00969-2": {
@@ -1037,20 +1037,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "5f2b8f963f",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1007-s12070-023-04057-w": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "08d0706bf7",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1007-s12070-026-06623-4": {
@@ -1065,10 +1065,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "236d7f1bbb",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1007-s12646-022-00690-7": {
@@ -1083,10 +1083,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "09642228d1",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1007-s40368-024-00867-w": {
@@ -1149,10 +1149,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "2a0a380ba2",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1016-j-biopha-2020-110423": {
@@ -1175,10 +1175,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "2041f06f34",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1016-j-future-2018-04-054": {
@@ -1286,10 +1286,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "d017ac6fe5",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1016-j-marpolbul-2024-117054": {
@@ -2825,20 +2825,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "6577447e8b",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1155-ijod-5614623": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "f983daecdd",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-1155-int-9949510": {
@@ -3483,10 +3483,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "418dee7c7b",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-17010-amcije-2020-v3i4-155758": {
@@ -3597,20 +3597,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "e47bfda85f",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-18549-pharmpract-2022-3-2699": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "3b559f0496",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-18549-pharmpract-2024-3-3289": {
@@ -4202,6 +4202,54 @@
 "kind": "generated"
 }
 },
+"10-21608-jdmai-2026-550000-1066": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "b34f118154",
+"kind": "generated"
+}
+},
+"10-21608-jdmai-2026-550549-1070": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "a3aa27180c",
+"kind": "generated"
+}
+},
+"10-21608-jdmai-2026-550554-1071": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "6cc2171ef3",
+"kind": "generated"
+}
+},
+"10-21608-jdmai-2026-550922-1073": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "cf6f927768",
+"kind": "generated"
+}
+},
+"10-21608-jdmai-2026-551101-1074": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "8c109d71fc",
+"kind": "generated"
+}
+},
+"10-21608-jdmai-2026-551272-1076": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "e0c82b6f9c",
+"kind": "generated"
+}
+},
 "10-21608-jdsaa-2022-121166-1158": {
 "first_seen": "2026-12-17",
 "image": {
@@ -4753,7 +4801,7 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"hash": "42d15b70e0",
+"hash": "6c76ae7ea5",
 "kind": "generated"
 }
 },
@@ -5069,30 +5117,30 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "3013ee4259",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3389-fneur-2024-1492756": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "9d62cce9bf",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3389-fphar-2023-1174330": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "7a0d02472f",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3389-fphar-2026-1822157": {
@@ -5109,20 +5157,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "23062e0338",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3389-fpls-2024-1500894": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "adcd7c594d",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3389-fpos-2026-1811974": {
@@ -5148,10 +5196,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "af93f3baab",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3390-admsci16110536": {
@@ -5185,6 +5233,14 @@
 "image": {
 "credit": "Generated cover image",
 "hash": "2180fafb49",
+"kind": "generated"
+}
+},
+"10-3390-bioengineering0004699682": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "7fc96b098b",
 "kind": "generated"
 }
 },
@@ -5229,10 +5285,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "b9b6d523d4",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3390-jcm13133908": {
@@ -5294,10 +5350,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 6,
+"figure_attempts": 7,
 "hash": "dfd07064a5",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3390-pathogens8030124": {
@@ -5401,20 +5457,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "eb2516aa7f",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3390-vaccines11101598": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "53b9efbe27",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-3390-w15030464": {
@@ -6312,10 +6368,10 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "26e99bd9ce",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-ijdr-ijdr-331-22": {
@@ -6354,100 +6410,100 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "d48728b1ee",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-113-25": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "9c847b7660",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-1154-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "7de25dcc12",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-117-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "06d1bc140d",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-119-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "c9ed552106",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-130-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "d6f16a3637",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-1531-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "0c99d8d986",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-1816-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "bac08e3b33",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-1989-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "b0d55b8822",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4103-jpbs-jpbs-831-24": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "788f79f6d1",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-4236-ajc-2022-104023": {
@@ -6663,6 +6719,14 @@
 "image": {
 "credit": "Generated cover image",
 "hash": "b5adb74330",
+"kind": "generated"
+}
+},
+"10-5267-j-dsl-2026-9-008": {
+"first_seen": "2026-12-24",
+"image": {
+"credit": "Generated cover image",
+"hash": "98f7b31ee2",
 "kind": "generated"
 }
 },
@@ -7865,20 +7929,20 @@
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "3a4e7e89a7",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-7759-cureus-58957": {
 "first_seen": "2026-12-17",
 "image": {
 "credit": "Generated cover image",
-"figure_attempts": 7,
+"figure_attempts": 8,
 "hash": "bc2bdf4148",
 "kind": "generated",
-"last_try": "2026-12-23"
+"last_try": "2026-12-24"
 }
 },
 "10-9756-iajafm-v9i2-iajafm0903": {
