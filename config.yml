@@ -27,6 +27,11 @@ university:
   # institution (e.g. "CUCA" in Brazil) is ignored.
   link_confirm_pattern: 'ajman|عجمان|\bCUA\b|كلية\s+المدينة|جامعة\s+المدينة|المدينة\s+الجامعية'
 
+  # A work found only through a staff member's ORCID profile is left out when the article itself gives
+  # that author another affiliation. These looser spellings still count as the university there
+  # ("City University, UAE", "University Ajman, College of Media"), but not "Ajman University".
+  orcid_affiliation_hint: '\bcity\s+university\b(?!\s*,?\s*(of\s+)?(london|hong\s+kong|new\s+york|macau|malaysia|birmingham|dublin|seattle|bangladesh))|(^|[;,]\s*)university\s+(of\s+)?ajman\b|\bCUA\b|جامعة\s+المدينة|كلية\s+المدينة|المدينة\s+الجامعية'
+
   # Arabic college names in affiliations -> the official English college name
   arabic_colleges:
     "إدارة الأعمال": "College of Business"

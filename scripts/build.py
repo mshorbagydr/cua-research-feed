@@ -272,7 +272,12 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
             M.apply_corrections(r, cfg.get("corrections"))
             M.mark_university(r, pattern, ar_map, confirm, college_res)
             records.append(r)
-    merged = [M.merge_group(g) for g in M.cluster(records)]
+    groups = M.cluster(records)
+    loose = re.compile(uni["orcid_affiliation_hint"], re.I) if uni.get("orcid_affiliation_hint") else None
+    kept = [g for g in groups if not M.published_elsewhere(g, loose)]
+    if len(kept) < len(groups):
+        log(f"ORCID: {len(groups) - len(kept)} works left out, the article gives the author another affiliation")
+    merged = [M.merge_group(g) for g in kept]
     merged = [m for m in merged if m.get("type") != "skip" and m.get("title")]
     excluded = set(cfg.get("exclude_types") or [])
     merged = [m for m in merged if m.get("type") not in excluded]

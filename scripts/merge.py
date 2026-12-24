@@ -130,6 +130,29 @@ def cluster(records: list[dict]) -> list[list[dict]]:
     return list(groups.values())
 
 
+def published_elsewhere(group: list[dict], hint: re.Pattern | None = None) -> bool:
+    """True when a work is here only because staff list it on ORCID, yet the article itself gives every
+    one of those authors an affiliation that is not the university. An ORCID profile shows where someone
+    is employed, not what they signed the paper with. Works whose affiliations are unknown are kept, and
+    so are faculty submissions. `hint` recognises loose spellings of the university, trusted only here
+    because the author's ORCID profile names the university too."""
+    if any(r["source"] == "Faculty submission" for r in group):
+        return False
+    listed = [r for r in group if r["source"] == "ORCID"]
+    others = [a for r in group if r["source"] != "ORCID" for a in r["authors"] + r["investigators"]]
+    if not listed or any(a.get("home") for a in others):
+        return False
+    for me in (r["authors"][0] for r in listed):
+        given = re.sub(r"^(?:(?:dr|prof|professor)\b\.?\s*)+", "", me.get("given", ""), flags=re.I)  # "Dr. Sara"
+        key = name_key(me.get("family", ""), given)
+        affs = [x for a in others for x in a.get("affiliations") or []
+                if (me.get("orcid") and a.get("orcid") == me["orcid"])
+                or name_key(a.get("family", ""), a.get("given", "")) == key]
+        if not affs or (hint and any(hint.search(x) for x in affs)):
+            return False
+    return True
+
+
 # ----------------------------------------------------------------------------- merging
 SCALARS = ["pmid", "doi", "pmcid", "openalex", "title", "journal", "journal_abbr", "issn", "publisher", "volume",
            "issue", "pages", "pub_date", "epub_date", "entrez_date", "status", "url", "license", "oa_url", "slug_title"]

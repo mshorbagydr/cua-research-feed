@@ -315,6 +315,34 @@ def test_future_dates_are_never_shown():
     assert (r["year"], r["date_label"]) == (2026, "2026 Dec 7") and str(next_year) not in r["citation"]
 
 
+def test_article_affiliation_beats_orcid_profile():
+    hint = re.compile(CFG["university"]["orcid_affiliation_hint"], re.I)
+
+    def left_out(*affs, home=False, source="Crossref", orcid="0000-0000-0000-0001", family="Ahmed Mahmoud"):
+        a = person("Sara", family, list(affs), orcid)
+        a["home"] = home
+        other = _orcid_work(source=source, authors=[person("Ali", "Omar", ["University of Sfax"]), a])
+        return M.published_elsewhere([_orcid_work(), other], hint)
+
+    assert left_out("Al-Rayan National College of Health Sciences, Madinah")
+    assert left_out("Al-Rayan National College", orcid="")  # recognised by name when no iD is given
+    assert left_out("College of Dentistry, Ajman University, Ajman, UAE") and left_out("City University of London, UK")
+    assert left_out("City University of Hong Kong")
+    # kept: signed with the university, loosely spelt, unknown, author not found, or submitted by faculty
+    assert not left_out("City University Ajman", home=True)
+    assert not left_out("City University, UAE") and not left_out("University Ajman, College of Media , UAE")
+    assert not left_out()
+    assert not left_out("University of Cagliari", orcid="", family="Rossi")
+    assert not left_out("Al-Rayan National College", source="Faculty submission")
+    assert not M.published_elsewhere([_orcid_work()], hint)
+    # two staff on one paper: only left out when both signed with another institution
+    b = _orcid_work()
+    b["authors"] = [person("Huda", "Saleh", [], "0000-0000-0000-0002")]
+    x = _orcid_work(source="Crossref", authors=[person("Sara", "Ahmed Mahmoud", ["Qassim University"], "0000-0000-0000-0001"),
+                                                person("Huda", "Saleh", [], "0000-0000-0000-0002")])
+    assert not M.published_elsewhere([_orcid_work(), b, x], hint)
+
+
 def test_corrections():
     fix = [{"match": "0000-0000-0000-0001:1", "title": "The published title", "date": "2026-10-05", "volume": "41",
             "issue": "2", "pages": "9-20", "url": "https://journal.example/1", "authors": ["Sara Mahmoud", "Ali Omar"]}]
