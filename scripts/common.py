@@ -199,6 +199,26 @@ def date_key(d: dict | None) -> str:
     return f"{d['year']:04d}-{max(d.get('month', 0), 1):02d}-{max(d.get('day', 0), 1):02d}"
 
 
+def is_future(d: dict | None, today: dt.date | None = None) -> bool:
+    """True when a date has not arrived yet in the UAE, judged only on the parts that are given
+    (so "2026 Dec" is fine all through December 2026)."""
+    if not d or not d.get("year"):
+        return False
+    t = today or dt.datetime.now(dt.timezone(dt.timedelta(hours=4))).date()
+    now, given = (t.year, t.month, t.day), [d["year"]]
+    if d.get("month"):
+        given.append(d["month"])
+        if d.get("day"):
+            given.append(d["day"])
+    return tuple(given) > now[:len(given)]
+
+
+def known_date(*dates, today: dt.date | None = None) -> dict | None:
+    """The first date that is given and has already arrived. Sources do carry future ones: typing
+    slips on ORCID, or the print issue a paper will join months after it went online."""
+    return next((d for d in dates if d and not is_future(d, today)), None)
+
+
 # ----------------------------------------------------------------------------- identifiers
 def norm_doi(s: str | None) -> str:
     if not s:

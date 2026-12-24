@@ -98,6 +98,20 @@ exclude_types: ["skip"]
 # Book front and back matter listed as separate works (whole title, case and punctuation ignored)
 exclude_titles: '(preface|foreword|front matter|back matter|frontmatter|backmatter|table of contents|contents|index|editorial board|title page|copyright page|acknowledge?ments?|list of contributors|about the (editors?|authors?|contributors)|مقدمة|تقديم|الفهرس)'
 
+# Checked corrections, for a paper whose source record is wrong. "match" is its DOI, PMID or ORCID work
+# (shown in the nightly log). Every other line is optional: title, date, journal, volume, issue, pages,
+# url, authors (the full list as printed). Dates still in the future are never shown, even without this.
+corrections:
+  # ORCID entry typed as 2027 and under an earlier title; details below are from the journal's page (24 Dec 2026).
+  - match: "0009-0007-4848-6643:237621771"
+    title: "Exploring Ninth-Grade EFL Students’ Perceptions of Dynamic Written Corrective Feedback and AI-Assisted Writing Feedback"
+    date: "2026-10-05"
+    volume: "41"
+    issue: "23s"
+    pages: "913-928"
+    url: "https://internationalsped.com/index.php/ijse/article/view/6762"
+    authors: ["Elsayed Mahmoud", "Shima Ghahari", "Sufian Forawi"]
+
 # The university's colleges (as on cu.ac.ae). "match" recognises a college from affiliation text.
 colleges:
   # Former college, kept so its earlier papers are still filed (listed first: "Pharmacy Practice and

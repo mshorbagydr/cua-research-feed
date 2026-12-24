@@ -1,4 +1,5 @@
 """Self-test. Run with:  python tests/test_build.py   (or python -m pytest tests)"""
+import datetime as dt
 import json
 import re
 import sys
@@ -16,7 +17,7 @@ import src_crossref  # noqa: E402
 import src_openalex  # noqa: E402
 import src_orcid  # noqa: E402
 import src_sheet  # noqa: E402
-from common import detect_lang, norm_doi, person, smart_title  # noqa: E402
+from common import date_parts, detect_lang, is_future, norm_doi, person, smart_title  # noqa: E402
 
 CFG = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8"))
 PAT = re.compile(CFG["university"]["affiliation_pattern"], re.I)
@@ -278,6 +279,55 @@ def test_college_from_department_or_typo():
     r = {"authors": [p], "investigators": [], "college_hint": ["College of Dentistry"]}
     M.mark_university(r, PAT, AR, None, [re.compile(c["match"], re.I) for c in CFG["colleges"]])
     assert build.own_colleges(r, CFG) == {"College of Dentistry", "College of Humanities"}
+
+
+def _orcid_work(**kw):
+    r = src_orcid.new_record("ORCID")
+    me = person("Dr. Sara", "Ahmed Mahmoud", [], "0000-0000-0000-0001")
+    me["home"] = True
+    r.update(title="A study of written feedback in secondary schools", journal="Journal X", authors=[me],
+             orcid_put="0000-0000-0000-0001:1", url="https://orcid.org/0000-0000-0000-0001", type="article")
+    r.update(kw)
+    return r
+
+
+def test_future_dates_are_never_shown():
+    today = dt.date(2026, 12, 24)
+    D = date_parts
+    assert is_future(D(2027), today) and is_future(D(2027, 10, 5), today) and is_future(D(2026, 12, 25), today)
+    assert not is_future(D(2026), today) and not is_future(D(2026, 12), today)
+    assert not is_future(D(2026, 12, 24), today) and not is_future(None, today)
+    next_year = dt.date.today().year + 2
+    # nothing else to go on: no date or year anywhere, rather than a wrong one
+    r = build.enrich(M.merge_group([_orcid_work(pub_date=D(next_year, 10, 5))]))
+    assert (r["year"], r["date_label"], r["date_known"]) == ("", build.DATE_UNKNOWN, False)
+    r.update(keywords=[], abstract_text="")
+    for text in (r["citation"], r["full_citation"], r["sort_key"], build.ris(r), build.bibtex(r)):
+        assert str(next_year) not in text
+    assert "PY  -" not in build.ris(r)
+    # another source of the same paper has the real date, even if it ranks lower
+    a = _orcid_work(source="Crossref", doi="10.1/x", pub_date=D(next_year))
+    b = _orcid_work(doi="10.1/x", pub_date=D(2026, 9, 30))
+    r = build.enrich(M.merge_group([a, b]))
+    assert (r["year"], r["date_label"]) == (2026, "2026 Sep 30")
+    # a coming print issue: the online date is used, also for the year and the citation
+    r = build.enrich(M.merge_group([_orcid_work(pub_date=D(next_year, 1), epub_date=D(2026, 12, 7))]))
+    assert (r["year"], r["date_label"]) == (2026, "2026 Dec 7") and str(next_year) not in r["citation"]
+
+
+def test_corrections():
+    fix = [{"match": "0000-0000-0000-0001:1", "title": "The published title", "date": "2026-10-05", "volume": "41",
+            "issue": "2", "pages": "9-20", "url": "https://journal.example/1", "authors": ["Sara Mahmoud", "Ali Omar"]}]
+    r = _orcid_work(pub_date=date_parts(2027, 10, 5))
+    address = build.slug_for(r)
+    assert M.apply_corrections(r, fix)
+    r = build.enrich(M.merge_group([r]))
+    assert r["citation"] == "Journal X. 2026 Oct 5;41(2):9-20." and r["year"] == 2026
+    assert r["title"] == "The published title" and r["read_url"] == "https://journal.example/1"
+    assert r["slug"] == address  # links already shared keep working
+    assert [(a["name"], a["home"]) for a in r["authors"]] == [("Sara Mahmoud", True), ("Ali Omar", False)]
+    assert r["authors"][0]["orcid"] == "0000-0000-0000-0001"
+    assert not M.apply_corrections(_orcid_work(orcid_put="0000-0000-0000-0001:2"), fix)
 
 
 def test_unique_slugs():

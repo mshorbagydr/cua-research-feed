@@ -18,14 +18,14 @@
 <meta name="citation_title" content="{{ r.title }}">
 {% for a in r.authors %}<meta name="citation_author" content="{{ a.name }}">
 {% endfor %}<meta name="citation_journal_title" content="{{ r.journal_display }}">
-<meta name="citation_publication_date" content="{{ r.sort_key|replace('-', '/') }}">
+{% if r.date_known %}<meta name="citation_publication_date" content="{{ r.sort_key|replace('-', '/') }}">{% endif %}
 {% if r.volume %}<meta name="citation_volume" content="{{ r.volume }}">{% endif %}
 {% if r.doi %}<meta name="citation_doi" content="{{ r.doi }}">{% endif %}
 {% if r.pmid %}<meta name="citation_pmid" content="{{ r.pmid }}">{% endif %}
 <script type="application/ld+json">{{ {
   "@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": r.title, "name": r.title,
   "author": r.authors|map(attribute='name')|list, "isPartOf": {"@type": "Periodical", "name": r.journal_display},
-  "datePublished": r.sort_key, "inLanguage": r.language, "image": r.image_url,
+  "datePublished": r.sort_key if r.date_known else none, "inLanguage": r.language, "image": r.image_url,
   "identifier": (["PMID:" ~ r.pmid] if r.pmid else []) + (["doi:" ~ r.doi] if r.doi else []),
   "sameAs": r.read_url, "sourceOrganization": {"@type": "CollegeOrUniversity", "name": uni.name}
 }|tojson }}</script>

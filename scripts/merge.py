@@ -9,7 +9,7 @@ from __future__ import annotations
 import html
 import re
 
-from common import detect_lang, name_key, title_key
+from common import detect_lang, iso_to_parts, known_date, name_key, norm_doi, person, title_key
 
 PRIORITY = ["PubMed", "Crossref", "OpenAlex", "Faculty submission", "ORCID"]
 COLLEGE_EN = re.compile(r"\b(College|Collage|Faculty|School)\s+of\s+([A-Z][A-Za-z&,\- ]*?[A-Za-z])(?=\s*(?:,|;|$|\(|-|–))")
@@ -132,7 +132,39 @@ def cluster(records: list[dict]) -> list[list[dict]]:
 
 # ----------------------------------------------------------------------------- merging
 SCALARS = ["pmid", "doi", "pmcid", "openalex", "title", "journal", "journal_abbr", "issn", "publisher", "volume",
-           "issue", "pages", "pub_date", "epub_date", "entrez_date", "status", "url", "license", "oa_url"]
+           "issue", "pages", "pub_date", "epub_date", "entrez_date", "status", "url", "license", "oa_url", "slug_title"]
+DATES = ["pub_date", "epub_date", "entrez_date"]
+
+
+def apply_corrections(rec: dict, corrections: list[dict]) -> bool:
+    """Checked details from config.yml ("corrections") replace what a source got wrong. "match" is a
+    DOI, a PMID or an ORCID work ("iD:put-code"). The page keeps the address it already had."""
+    ids = {rec.get("doi"), rec.get("pmid"), rec.get("orcid_put")} - {"", None}
+    fix = next((c for c in corrections or []
+                if (norm_doi(str(c["match"])) or str(c["match"])) in ids), None)
+    if not fix:
+        return False
+    if fix.get("title"):
+        rec["slug_title"] = rec["title"]
+        rec["title"], rec["title_html"] = fix["title"], ""
+    if fix.get("date"):
+        rec["pub_date"], rec["epub_date"] = iso_to_parts(str(fix["date"])), None
+    for k in ("journal", "volume", "issue", "pages", "url"):
+        if fix.get(k):
+            rec[k] = str(fix[k])
+    if fix.get("authors"):  # full list as printed; the university author is recognised by surname
+        old = [a for a in rec.get("authors") or [] if a.get("home")]
+        new = []
+        for full in fix["authors"]:
+            given, _, family = full.rpartition(" ")
+            a = person(given, family)
+            was = next((o for o in old if o["family"].split()[-1:] == [family]), None)
+            if was:
+                a.update(home=True, orcid=was["orcid"], affiliations=was["affiliations"])
+            new.append(a)
+        if not old or any(a["home"] for a in new):
+            rec["authors"] = new
+    return True
 
 
 def merge_group(group: list[dict]) -> dict:
@@ -141,6 +173,8 @@ def merge_group(group: list[dict]) -> dict:
     for k in SCALARS:
         if not m.get(k):
             m[k] = next((r[k] for r in group if r.get(k)), m.get(k))
+    for k in DATES:  # a date that has not arrived yet gives way to another source's real one
+        m[k] = known_date(*(r.get(k) for r in group)) or m.get(k)
     # a PubMed or Crossref title keeps its italics/sub/superscripts
     m["title_html"] = next((r["title_html"] for r in group if r.get("title_html")), "") or html.escape(m["title"])
     # structured abstract (several labelled parts) first, otherwise the longest

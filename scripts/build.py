@@ -43,8 +43,8 @@ import src_orcid  # noqa: E402
 import src_pubmed  # noqa: E402
 import covers  # noqa: E402
 import src_sheet  # noqa: E402
-from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, log, name_key,  # noqa: E402
-                    norm_doi, short_hash, smart_title, warn)
+from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, known_date,  # noqa: E402
+                    log, name_key, norm_doi, short_hash, smart_title, warn)
 from src_pubmed import parse_article  # noqa: E402,F401  (re-exported for tests)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,6 +56,7 @@ SITE = ROOT / "_site"
 FONTS = ROOT / "assets" / "fonts"
 TODAY = dt.date.today()
 UAE = dt.timezone(dt.timedelta(hours=4))
+DATE_UNKNOWN = "Date to be confirmed"
 
 
 # ============================================================================ caches
@@ -259,6 +260,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
     for name, c in caches.items():
         for r in c.records():
             r = add_subtitle(json.loads(json.dumps(r)))
+            M.apply_corrections(r, cfg.get("corrections"))
             if M.mark_university(r, pattern, ar_map, confirm, college_res) or name in ("orcid", "sheet"):
                 records.append(r)
     wanted_dois = {r["doi"] for r in records if r["source"] in ("ORCID", "Faculty submission") and r["doi"]}
@@ -267,6 +269,7 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
         if hit:
             r = add_subtitle(json.loads(json.dumps(hit)))
             r["source"] = r.get("source") or "OpenAlex"
+            M.apply_corrections(r, cfg.get("corrections"))
             M.mark_university(r, pattern, ar_map, confirm, college_res)
             records.append(r)
     merged = [M.merge_group(g) for g in M.cluster(records)]
@@ -296,7 +299,7 @@ def slug_for(rec: dict) -> str:
         return s[:70] + ("-" + short_hash(rec["doi"], 6) if len(s) > 70 else "")
     if rec.get("pmid"):
         return f"pmid-{rec['pmid']}"
-    return "w-" + short_hash(rec["title"].lower())
+    return "w-" + short_hash((rec.get("slug_title") or rec["title"]).lower())
 
 
 def unique_slug(rec: dict, seen: set) -> None:
@@ -316,13 +319,17 @@ def unique_slug(rec: dict, seen: set) -> None:
 
 
 def enrich(rec: dict) -> dict:
-    best = rec.get("epub_date") or rec.get("pub_date") or rec.get("entrez_date")
+    # A date still to come is never shown as the publication date: the online date stands in, and with
+    # no other date the paper says so until its date arrives or is corrected in config.yml.
+    best = known_date(rec.get("epub_date"), rec.get("pub_date"), rec.get("entrez_date"))
+    issue_date = known_date(rec.get("pub_date"), best)
+    rec["date_known"] = bool(best)
     rec["sort_key"] = date_key(best)
-    rec["year"] = (rec.get("pub_date") or best or {}).get("year", "")
-    rec["date_label"] = date_label(best)
+    rec["year"] = (issue_date or {}).get("year", "")
+    rec["date_label"] = date_label(best) or DATE_UNKNOWN
     rec["journal_display"] = smart_title(rec.get("journal") or "") or rec.get("journal_abbr") or rec.get("publisher", "")
     venue = rec.get("journal_abbr") or rec["journal_display"]
-    cite = f"{venue}. {date_label(rec.get('pub_date')) or rec['date_label']}" if venue else rec["date_label"]
+    cite = f"{venue}. {date_label(issue_date) or rec['date_label']}" if venue else rec["date_label"]
     if rec["volume"]:
         cite += f";{rec['volume']}"
         if rec["issue"]:
@@ -741,7 +748,8 @@ def ris(rec: dict) -> str:
     ty = {"book-chapter": "CHAP", "book": "BOOK", "conference-paper": "CONF", "thesis": "THES",
           "report": "RPRT", "preprint": "UNPB"}.get(rec["type"], "JOUR")
     lines = [f"TY  - {ty}"] + [f"AU  - {a['name']}" for a in rec["authors"]]
-    lines += [f"TI  - {rec['title']}", f"T2  - {rec['journal_display']}", f"PY  - {rec['year']}"]
+    lines += [f"TI  - {rec['title']}", f"T2  - {rec['journal_display']}"]
+    lines += [f"PY  - {rec['year']}"] if rec["year"] else []
     for tag, key in (("VL", "volume"), ("IS", "issue"), ("DO", "doi")):
         if rec.get(key):
             lines.append(f"{tag}  - {rec[key]}")
@@ -905,13 +913,16 @@ def main() -> int:
     # Figures come from Europe PMC / PMC: few retries and a nightly cap, so a slow server never stalls the run.
     img_http = Http(cfg["fetch"]["contact_email"], {"www.ebi.ac.uk": 0.3, "europepmc.org": 0.3}, retries=1) if http else None
     _figure_budget["left"] = int(cfg["fetch"].get("figure_lookups_per_night", 40))
-    recs.sort(key=lambda r: date_key(r.get("epub_date") or r.get("pub_date")), reverse=True)  # newest get figures first
+    recs.sort(key=lambda r: date_key(known_date(r.get("epub_date"), r.get("pub_date"))), reverse=True)  # newest get figures first
     seen_slugs: set[str] = set()
     for r in recs:
         enrich(r)
         unique_slug(r, seen_slugs)
         derive(r, cfg, state)
         ensure_image(r, cfg, state, img_http)
+        if not r["date_known"]:
+            warn(f"No usable publication date (missing or in the future): \"{r['title'][:90]}\" "
+                 f"[{r['doi'] or r.get('orcid_put') or r['slug']}]. Add it under corrections in config.yml.")
     live = {r["slug"] for r in recs}
     for f in IMG_DIR.glob("*.jpg"):
         if f.stem not in live:
