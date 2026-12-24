@@ -41,7 +41,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
 - `templates/` (Jinja2) and `assets/` (site.css, site.js, embed.js widget, fonts).
 - `data/`: state kept between nights (caches, images, first-seen dates, logo); committed by the
   workflow. `data/submissions.csv` = pre-approved manual entries.
-- `tests/test_build.py` (14 offline tests) with real sample records in `tests/fixtures/`.
+- `tests/test_build.py` (25 offline tests) with real sample records in `tests/fixtures/`.
 - `.github/workflows/nightly.yml`: cron 22:17 UTC (02:17 UAE), also on manual run and on pushes to
   config/templates/assets/scripts; deploys to GitHub Pages (Python 3.12 there).
 - `README.md`: user-facing guide, including the "Tonight" go-live steps and the Google Form setup.
@@ -58,7 +58,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
   privacy rules for this Documents folder.
 
 ## Where it stands (17 Dec 2026)
-- Moved from the chat into this folder. On this Mac: all 14 tests pass and the fixture build works
+- Moved from the chat into this folder. On this Mac: all tests pass and the fixture build works
   (12 records → 10 publications; branding, filters and Arabic render correctly).
 - **Live since 17 Dec 2026.** First full run (all sources OK): PubMed 129, OpenAlex 810, Crossref
   125, ORCID 825 works from 158 staff profiles → 1,181 unique publications, 476 CUA authors,
@@ -70,6 +70,7 @@ finding, is in `docs/chat-history.md`. Read it before changing scope or sources.
   OpenAlex institution links need a hint in the affiliation text (`link_confirm_pattern`; removed a
   Brazilian "CUCA" paper); front matter dropped (`exclude_titles`). 1,181 → 1,173 works (live on GitHub). Colleges filled (17 Dec): 553 → 226 works with no college. A former **College of Pharmacy** was added at the user's request (listed first in config so "Pharmacy … Management" isn't Business; 29 works). A paper with no college in its own affiliation text takes its CUA authors' ORCID departments (by ORCID iD, else unique surname + initial: `person_colleges()` in build.py); department-only affiliations ("Department of Pediatric Dentistry, City University Ajman") and the "Collage of" typo are read; odd department names are mapped in `college_aliases` (config.yml). A paper's college = its CUA authors' colleges, not its topic.
 - Covers (17 Dec, user feedback): generated covers now have one theme per college (illustration + accent colour in `scripts/covers.py`; colours in `site.cover_themes`, `cover:` per college and discipline in config.yml); works without a college use their discipline's theme. Text enlarged (title 44–64 px, venue 28, meta 25, college chip). `COVER_VERSION` in build.py forces a redraw of all covers (~100 MB of images committed per full redraw). Real open-access figures still take priority.
+- Wrong dates (24 Dec 2026, user report): an ORCID entry typed as 5 Oct 2027 (journal: 5 Oct 2026) was published as is. Now `is_future()`/`known_date()` (common.py) keep any date still to come off the site: `merge_group()` prefers another source's real date, `enrich()` falls back to the online date, else "Date to be confirmed" (no year) plus a warning in the Actions log. `corrections:` in config.yml holds hand-checked details for one paper, matched by DOI, PMID or ORCID `iD:put-code`; the page address stays the same. Wrong dates in the *past* cannot be detected: 193 works come only from ORCID with no DOI.
 - Known, left as is (need the user's call): 6 papers dated 2003–2009 (SSRN uploads by H. S. Anant
   with a CUA affiliation; face-recognition papers by A. Danti) probably predate CUA employment;
   a few works exist under two DOIs (e.g. Journal of Posthumanism reissues, SEEJPH 10.11576 vs

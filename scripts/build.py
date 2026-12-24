@@ -413,7 +413,7 @@ def derive(rec: dict, cfg: dict, state: dict) -> None:
 
     score: dict[str, int] = {}
     college_disc = {c["name"]: c.get("discipline") for c in official}
-    for c in cols:
+    for c in sorted(cols):  # fixed order, so ties give the same disciplines every night
         if college_disc.get(c):
             score[college_disc[c]] = score.get(college_disc[c], 0) + 2
     terms = " ; ".join(rec["keywords"] + rec["mesh"])

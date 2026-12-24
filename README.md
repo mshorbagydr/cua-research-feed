@@ -100,6 +100,7 @@ tests/                     self-test and real sample records
 ## Notes and limits
 - Coverage depends on authors writing the university's name in their affiliation, and on ORCID profiles being kept up to date. Asking all faculty to (1) use one standard affiliation line in English and Arabic, and (2) keep an ORCID iD with CUA as employer, will improve completeness more than anything else.
 - ORCID works count from the start date of the CUA employment on the profile until one year after it ends. Profiles without a start date count everything; settings in `config.yml` (`sources.orcid.include`) can fix a person's dates or college.
+- A publication date that is still in the future is never shown (typing slips on ORCID, coming print issues). If a source has wrong details for one paper, add a checked entry under `corrections` in `config.yml`.
 - Scopus and Web of Science are not included: they need institutional licences and their terms restrict public display.
 - Fonts: Montserrat, Noto Naskh Arabic (SIL Open Font License), DejaVu Sans (fallback for Greek and other symbols on cover images).
 - Abstracts are shown as PubMed, OpenAlex and Crossref provide them; copyright stays with the publishers and authors.
