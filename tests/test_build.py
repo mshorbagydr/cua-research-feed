@@ -364,6 +364,67 @@ def test_corrections():
     assert not M.apply_corrections(_orcid_work(orcid_put="0000-0000-0000-0001:2"), fix)
 
 
+def _paper(title, year, cites, home, cols=("College of Law",), sources=("OpenAlex",), others=(), **kw):
+    authors = []
+    for name, orcid in home:
+        given, _, family = name.rpartition(" ")
+        a = person(given, family, [], orcid)
+        a["home"] = True
+        authors.append(a)
+    return {"title": title, "year": year, "cited_by": cites, "authors": [person("X", o) for o in others] + authors,
+            "investigators": [], "college_list": list(cols), "sources": list(sources), "open_access": True, **kw}
+
+
+def test_author_spellings_become_one_person():
+    A, B = "0000-0000-0000-000A", "0000-0000-0000-000B"
+    recs = [_paper("One", 2024, 1, [("Zainab Al Ghurabli", A)]), _paper("Two", 2024, 1, [("Dr Zainab Al-Ghurabli", "")]),
+            _paper("Three", 2024, 1, [("ZAINAB ALGHURABLI", "")]),
+            _paper("Four", 2024, 1, [("Omar Saleh", A)]),            # a co-author wrongly given her iD
+            _paper("Five", 2024, 1, [("Sara Ali", A[:-1] + "C")]), _paper("Six", 2024, 1, [("Sara Ali", B)]),
+            _paper("Seven", 2024, 1, [("زينب الغرابلي", "")])]
+    cfg = [{"name": "Zainab Al Ghurabli", "orcid": [A], "also": ["زينب الغرابلي"]}]
+    who = build.people_mod.identify(recs, {A: {"given": "Zainab", "family": "Al Ghurabli", "windows": [[2020, 9999]]}}, cfg)
+    ids = [r["authors"][0]["pid"] for r in recs]
+    assert ids[0] == ids[1] == ids[2] == ids[6] != ids[3]
+    assert ids[4] != ids[5]  # same name, two iDs, nothing to show they are one person: kept apart
+    assert who[ids[0]]["name"] == "Zainab Al Ghurabli"
+    tidy = build.people_mod.tidy
+    assert (tidy("Dr/samar Abdulhalim"), tidy("Khan, Faisal"), tidy("Faisal khan, PhD, CPA-Australia"),
+            tidy("Fanar SHWEDEH"), tidy("Khaled ALkhaled")) == \
+        ("Samar Abdulhalim", "Faisal Khan", "Faisal Khan", "Fanar Shwedeh", "Khaled Alkhaled")
+
+
+def test_people_list_has_no_clashes():
+    seen = {}
+    for c in CFG["people"]:
+        for x in [" ".join(build.people_mod.tokens(n)) for n in [c["name"]] + (c.get("also") or [])] + (c.get("orcid") or []):
+            assert x and seen.setdefault(x, c["name"]) == c["name"], (x, c["name"])
+
+
+def test_rankings_numbers():
+    R = build.rankings
+    assert [R.h_index(c) for c in ([], [0, 0], [1], [9, 4, 4, 3, 2], [5, 5, 5, 5, 5])] == [0, 0, 1, 3, 5]
+    ali, huda = ("Ali Omar", "0000-0000-0000-0001"), ("Huda Saleh", "0000-0000-0000-0002")
+    recs = [_paper("Paper A", 2026, 12, [ali, huda], ("College of Law", "College of Media"), top10=True),
+            _paper("Paper B", 2020, 4, [ali], others=("Rossi",)),
+            _paper("Paper B!", 2021, 7, [ali]),                       # a second copy: one work, highest count
+            _paper("Paper C", 2026, 1, [huda], ("College of Media",), top10=True),  # too few citations yet
+            _paper("Paper D", 2025, None, [ali], sources=("ORCID",), open_access=False),
+            _paper("RETRACTED: Paper E", 2025, 50, [ali]), _paper("Paper F", 2025, 50, [ali], retracted=True)]
+    people = build.people_mod.identify(recs, {}, [])
+    who = {p["name"]: i for i, p in people.items()}
+    college = R.colleges_of_people(recs, lambda a: set(), {})
+    assert college == {who["Ali Omar"]: "College of Law", who["Huda Saleh"]: "College of Media"}
+    d = R.compute(recs, people, college, ["College of Law", "College of Media", "College of Dentistry"], 2026)
+    a = {x["name"]: x["m"] for x in d["authors"]}
+    assert a["Ali Omar"]["all"] == {"papers": 3, "cites": 19, "h": 2, "top10": 1, "cpp": None, "oa": None, "lead": 2}
+    assert a["Ali Omar"]["1y"]["papers"] == 1 and a["Huda Saleh"]["all"]["top10"] == 1
+    c = {x["name"]: x["m"]["all"] for x in d["colleges"]}
+    assert set(c) == {"College of Law", "College of Media"}
+    assert (c["College of Law"]["papers"], c["College of Media"]["papers"], c["College of Media"]["authors"]) == (3, 2, 1)
+    assert d["totals"]["all"]["papers"] == 4 and d["totals"]["all"]["tracked"] == 3
+
+
 def test_unique_slugs():
     # Two different works with the same title and no DOI/PMID once crashed the nightly build.
     a = {"title": "Same title", "year": 2024, "journal_display": "Journal A", "authors": [{"short": "Ali A"}]}

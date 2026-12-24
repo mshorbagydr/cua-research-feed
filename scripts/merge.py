@@ -231,6 +231,8 @@ def merge_group(group: list[dict]) -> dict:
     m["topic"] = next((r["topic"] for r in group if r.get("topic")), {})
     cites = [r["cited_by"] for r in group if isinstance(r.get("cited_by"), int)]
     m["cited_by"] = max(cites) if cites else None
+    m["top10"] = any(r.get("top10") for r in group)
+    m["retracted"] = any(r.get("retracted") for r in group)
     declared = next((r["language"] for r in group if r.get("language")), "")
     m["language"] = detect_lang(m["title"], declared)
     m["sources"] = sorted({r["source"] for r in group}, key=lambda s: PRIORITY.index(s) if s in PRIORITY else 9)

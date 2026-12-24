@@ -117,11 +117,53 @@ corrections:
     url: "https://internationalsped.com/index.php/ijse/article/view/6762"
     authors: ["Elsayed Mahmoud", "Shima Ghahari", "Sufian Forawi"]
 
+# Authors whose different spellings or ORCID iDs belong to one person but cannot be joined safely by rule
+# (used for the Rankings page; checked by hand on 24 Dec 2026 against co-authors, college and field).
+# "also": other spellings, including Arabic. "orcid": iDs that are theirs.
+people:
+  - {name: "Fanar Shwedeh",          orcid: ["0000-0001-5584-9958", "0009-0005-5471-8418"]}
+  - {name: "Faisal Khan"}            # five iDs in the sources, one of them of an engineer in Texas: matched by name
+  - {name: "Beenish Shameem"}        # some papers carry a co-author's iD
+  - {name: "Rajita Srivastava"}      # not Riktesh Srivastava, whose iD some of the papers carry
+  - {name: "Ahmed Ali"}
+  - {name: "Yassen Alfoteih",        orcid: ["0000-0003-1105-121X"], also: ["Yaseen Abd Alfoteih"]}
+  - {name: "Mohamed Ahmed Elbadawi", orcid: ["0000-0003-0754-4927"], also: ["Mohammed Albadawi", "محمد البدوي"]}
+  - {name: "Abdelkarim Fuad Kitana", orcid: ["0000-0001-7931-6793", "0009-0004-4507-0560"], also: ["Abdelkarim Kitana", "Abdelkarim Ktana"]}
+  - {name: "Muhamad Jumaa",          orcid: ["0000-0002-1241-3780"], also: ["Muhammed Abdul Aziz Muhamad Saleh Jumaa"]}
+  - {name: "Zainab Al Ghurabli",     orcid: ["0000-0003-4704-9461"], also: ["Zainab Esmael Al Gurabl", "Zainab Esmaeel Al Ghurabi", "زينب الغرابلي", "زينب اسماعيل الغرابلي", "زينب إسماعيل إبراهيم الغرابلي"]}
+  - {name: "Mohamed Hadi Al Najdawi", orcid: ["0000-0002-6947-594X"], also: ["Mohammad Hadie Al Najdawi", "محمد هادي يونس النجداوي"]}
+  - {name: "Khaled Younis Alderbashi", orcid: ["0000-0002-8900-9284"], also: ["خالد يونس الدرباشي"]}
+  - {name: "Tamadher Aldabbagh",     orcid: ["0000-0002-7542-3396"], also: ["Tamadur Aldabbagh", "تماضر الدباغ"]}
+  - {name: "Brihan Fatin",           orcid: ["0000-0002-2620-3258"], also: ["بريهان فطين", "بريهان يحيى", "بريهان فطين يحيى", "بريهان فطين يحى", "بريهان فطين يحيي"]}
+  - {name: "Ahmed Abdelzaher Ezzat", orcid: ["0000-0002-2997-5210"], also: ["Ahmed Ezzat", "أحمد عبد الظاهر عزت", "أحمد عزت"]}
+  - {name: "Samar Abdulhalim",       orcid: ["0000-0003-2173-9528"], also: ["Samar Abdelhalim"]}
+  - {name: "Shatha Mustafa Hussain", orcid: ["0000-0002-0430-5034"], also: ["Shatha Mustafa"]}
+  - {name: "Wafaa M. Salih Abedi",   orcid: ["0000-0002-8369-126X"], also: ["Wafaa Mahdi Salih"]}
+  - {name: "Raghda Raafat",          orcid: ["0009-0005-1430-4149"], also: ["رغدة رأفت", "رغدة رافت السيد", "رغدة رأفت السيد أحمد"]}
+  - {name: "Maher Ibrahim Tawadrous", orcid: ["0000-0003-2267-4711", "0000-0003-3420-1428"], also: ["Maher Tawdrous", "ماهر إبراهيم تواضروس"]}
+  - {name: "Mahmoud Elsawy",         orcid: ["0000-0001-8090-5763"], also: ["محمود الصاوي", "محمود محمد الصاوي"]}
+  - {name: "Hamed Usrof",            orcid: ["0000-0002-4653-9963"], also: ["حامد أصرف", "حامد جودت أصرف"]}
+  - {name: "Moustafa Kamal Moussa",  orcid: ["0000-0002-3151-8836"], also: ["مصطفى كمال موسى"]}
+  - {name: "Abdallah Taamneh",       orcid: ["0000-0002-3807-0376"], also: ["عبد الله طعامنه"]}
+  - {name: "Hala Bahr",              also: ["هالة احمد بحر"]}
+  - {name: "Boushra Mahmoud Bilal",  also: ["Boushra Mahmoud Ali Bilal", "بشرى بلال محمود"]}
+  - {name: "Omar Fares",             orcid: ["0000-0001-7992-9178"], also: ["عمر فارس"]}
+  - {name: "Akmal Ramadan",          also: ["أكمل رمضان", "أكمل مضان"]}
+  - {name: "نعمة عبد ربه عبد الكريم", also: ["نعمة عبدربه"]}
+  - {name: "Jayanta Banerjee",       orcid: ["0000-0002-2079-8983"], also: ["Jayantaa Banerjee"]}
+  - {name: "Mohammad Mahmoud Alrabeei", also: ["Mohammad Alrabeei", "Mohamed Mahmoud Alrabeei"]}
+  - {name: "Bassant Eyada",          also: ["Basant Ayada"]}
+  - {name: "Syed Kuduruthullah",     also: ["Syed Kudurthullah"]}
+  - {name: "Ahmed Tarek Abdellatif", also: ["Ahmed Tarek"]}
+  - {name: "Mudathir Yousif Mohamed Ahmed", also: ["Mudathir Yousif"]}
+  - {name: "Mohammed Al-Jabari",     also: ["Mohammad Al Jabari"]}
+  - {name: "عدنان بن محمد أبو عمر"}
+
 # The university's colleges (as on cu.ac.ae). "match" recognises a college from affiliation text.
 colleges:
   # Former college, kept so its earlier papers are still filed (listed first: "Pharmacy Practice and
   # Management" belongs here, not to Business).
-  - {name: "College of Pharmacy",   match: 'pharma|صيدل',                                                discipline: "Medicine & Health", cover: "pharmacy"}
+  - {name: "College of Pharmacy",   match: 'pharma|صيدل',                                                discipline: "Medicine & Health", cover: "pharmacy", former: true}
   - {name: "College of Business",   match: 'business|management|accounting|marketing|finance|إدارة|الأعمال', discipline: "Business & Management", cover: "business"}
   - {name: "College of Dentistry",  match: '\bdent|\boral\b|أسنان',                                               discipline: "Dentistry & Oral Health", cover: "dentistry"}
   - {name: "College of Media",      match: 'media|mass comm|communication|journalism|إعلام',               discipline: "Media & Communication", cover: "media"}
@@ -177,6 +219,7 @@ fetch:
   refresh_recent_days: 120      # PubMed records this young are re-read nightly (pages fill in later)
   figure_retry_nights: 30       # nights to keep looking for an open-access figure
   figure_lookups_per_night: 40  # cap, so a slow image server never holds up the nightly run
+  doi_refresh_days: 7           # works known only by DOI are read again this often, for new citations
   subtitle_lookups_per_night: 150  # short titles checked once against Crossref for a missing subtitle
   keep_missing_days: 30         # drop a record when no source has returned it for this long
   contact_email: "research-office@example.ac.ae"   # sent to PubMed/Crossref/OpenAlex as their policies ask

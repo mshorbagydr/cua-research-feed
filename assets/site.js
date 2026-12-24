@@ -43,6 +43,15 @@
   setSelect(fc, params.get("college")); setSelect(fd, params.get("discipline"));
   setSelect(fy, params.get("year")); setSelect(fs, params.get("sort"));
   setSelect(ft, params.get("type")); setSelect(fl, params.get("language"));
+  // ?author=<id> comes from the Rankings page; it stays until "Clear filters".
+  var author = params.get("author") || "", who = $("#who");
+  function hasAuthor(el) { return el.dataset.people.split("|").some(function (p) { return p.indexOf(author + ":") === 0; }); }
+  if (author) {
+    var first = cards.filter(hasAuthor)[0];
+    if (first) who.textContent = "Author: " + first.dataset.people.split("|").filter(function (p) {
+      return p.indexOf(author + ":") === 0; })[0].slice(author.length + 1);
+    else author = "";
+  }
   foa.checked = params.get("oa") === "1"; frv.checked = params.get("review") === "1";
 
   function apply(push) {
@@ -56,6 +65,7 @@
                (!l || el.dataset.lang === l) &&
                (!foa.checked || el.dataset.oa === "1") &&
                (!frv.checked || el.dataset.review === "1") &&
+               (!author || hasAuthor(el)) &&
                words.every(function (w) { return el.dataset.text.indexOf(w) > -1; });
       el.hidden = !ok; if (ok) n++;
     });
@@ -70,12 +80,14 @@
     chips.forEach(function (ch) { ch.classList.toggle("on", ch.dataset.discipline === d); });
     bars.forEach(function (b) { b.classList.toggle("on", b.dataset.year === y); });
     count.textContent = n + (n === 1 ? " publication" : " publications");
-    var filtered = words.length || c || d || y || t || l || foa.checked || frv.checked;
+    var filtered = words.length || c || d || y || t || l || author || foa.checked || frv.checked;
+    who.hidden = !author;
     reset.hidden = !filtered; empty.hidden = n > 0;
 
     if (push) {
       var p = new URLSearchParams();
       if (q.value.trim()) p.set("q", q.value.trim());
+      if (author) p.set("author", author);
       if (c) p.set("college", c); if (d) p.set("discipline", d); if (y) p.set("year", y);
       if (t) p.set("type", t); if (l) p.set("language", l);
       if (fs.value !== "new") p.set("sort", fs.value);
@@ -101,7 +113,7 @@
   });
   reset.addEventListener("click", function () {
     q.value = ""; fc.value = ""; fd.value = ""; fy.value = ""; ft.value = ""; fl.value = "";
-    foa.checked = false; frv.checked = false; apply(true);
+    foa.checked = false; frv.checked = false; author = ""; apply(true);
   });
   apply(false);
 })();

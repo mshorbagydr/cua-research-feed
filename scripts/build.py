@@ -42,6 +42,8 @@ import src_openalex  # noqa: E402
 import src_orcid  # noqa: E402
 import src_pubmed  # noqa: E402
 import covers  # noqa: E402
+import people as people_mod  # noqa: E402
+import rankings  # noqa: E402
 import src_sheet  # noqa: E402
 from common import (ARABIC_RE, LANG_NAMES, TYPE_LABELS, Http, date_key, date_label, known_date,  # noqa: E402
                     log, name_key, norm_doi, short_hash, smart_title, warn)
@@ -215,6 +217,16 @@ def harvest(cfg: dict, http: Http | None, fixtures: Path | None) -> tuple[list[d
                     doi_cache[d] = {"rec": rec, "checked": TODAY.isoformat()}
                 log(f"DOI look-ups: {len(wanted)} works from ORCID/submissions completed")
             run("DOI look-ups", lookup)
+        # Citations keep growing, so works known only through a look-up are read again every week.
+        days = int(cfg["fetch"].get("doi_refresh_days", 7))
+        old = sorted(d for d, v in doi_cache.items() if (v.get("rec") or {}).get("source") != "Crossref" and (
+            "top10" not in (v.get("rec") or {}) or (TODAY - dt.date.fromisoformat(v["checked"])).days >= days))
+        if oa_key and old:
+            def refresh():
+                for d, rec in src_openalex.by_dois(http, old, uni["openalex_id"], oa_key).items():
+                    doi_cache[d] = {"rec": rec, "checked": TODAY.isoformat()}
+                log(f"DOI look-ups: {len(old)} earlier works read again for new citations")
+            run("DOI refresh", refresh)
 
         # OpenAlex drops subtitles, so short titles such as "Navigating the Future" are checked once
         # against Crossref, which keeps "The Impact and Advancements of ..." as a separate subtitle.
@@ -449,6 +461,30 @@ def derive(rec: dict, cfg: dict, state: dict) -> None:
     rec["authors_hidden"] = len(people) - len(shown)
     rec["slug_colleges"] = "|".join(rec["college_list"])
     rec["slug_disciplines"] = "|".join(rec["discipline_list"])
+
+
+def rank(recs: list[dict], cfg: dict) -> dict:
+    """Who is who, then the numbers for the Rankings page. Also sets each card's author ids."""
+    uni = cfg["university"]
+    profiles = load_json(CACHE / "orcid_people.json", {})
+    people = people_mod.identify(recs, profiles, cfg.get("people"))
+    pattern, ar_map = re.compile(uni["affiliation_pattern"], re.I), uni.get("arabic_colleges") or {}
+
+    def own(a):
+        segs = [s for aff in a.get("affiliations") or [] for s in aff.split(";") if pattern.search(s)]
+        return match_colleges([c for s in segs for c in M.find_colleges(s, ar_map)], cfg) or \
+            match_colleges([pattern.sub(" ", s) for s in segs], cfg)
+    listed = {pid: match_colleges([(profiles.get(o) or {}).get("college") or "" for o in p["orcids"]], cfg)
+              for pid, p in people.items()}
+    data = rankings.compute(recs, people, rankings.colleges_of_people(recs, own, listed),
+                            [c["name"] for c in cfg.get("colleges") or []], dt.datetime.now(UAE).year)
+    former = {c["name"] for c in cfg.get("colleges") or [] if c.get("former")}
+    for c in data["colleges"]:
+        c["former"] = c["name"] in former
+    for r in recs:
+        ids = dict.fromkeys(a["pid"] for a in r["authors"] + r["investigators"] if a.get("home"))
+        r["people_attr"] = "|".join(f"{i}:{people[i]['name']}" for i in ids)
+    return data
 
 
 # ============================================================================ images
@@ -846,6 +882,7 @@ def render(cfg: dict, recs: list[dict], state: dict, report: dict, http) -> None
         return sorted(counts.items(), key=lambda kv: (kv[0] in other, -kv[1], kv[0]))
 
     now = dt.datetime.now(UAE)
+    ranks = rank(recs, cfg)
     per_year = {}
     for r in recs:
         if r["year"]:
@@ -853,7 +890,7 @@ def render(cfg: dict, recs: list[dict], state: dict, report: dict, http) -> None
     span = sorted(per_year)[-10:]
     peak = max(per_year.values()) if per_year else 1
     stats = {"total": len(recs), "this_year": sum(1 for r in recs if str(r["year"]) == str(now.year)),
-             "authors": len({n for r in recs for n in r["home_authors"]}),
+             "authors": ranks["totals"]["all"]["authors"],
              "open_access": sum(1 for r in recs if r["open_access"]),
              "languages": len({r["language"] for r in recs})}
     langs = [(LANG_NAMES.get(k, k.upper()), k, n) for k, n in counted("language")]
@@ -879,6 +916,11 @@ def render(cfg: dict, recs: list[dict], state: dict, report: dict, http) -> None
     (SITE / "embed.html").write_text(env.get_template("embed.html").render(root="", **common), encoding="utf-8")
     (SITE / "integrate.html").write_text(env.get_template("integrate.html").render(root="", **page_args, **common),
                                          encoding="utf-8")
+    (SITE / "rankings.html").write_text(env.get_template("rankings.html").render(root="", ranks=ranks, **common),
+                                        encoding="utf-8")
+    (SITE / "rankings.json").write_text(json.dumps({"university": cfg["university"]["name"], "updated":
+                                                    now.isoformat(timespec="minutes"), **ranks}, ensure_ascii=False),
+                                        encoding="utf-8")
     export = {"university": cfg["university"]["name"], "updated": now.isoformat(timespec="minutes"),
               "count": len(recs), "brand": cfg["site"]["brand"], "publications": [{
                   "id": r["slug"], "pmid": r.get("pmid", ""), "doi": r["doi"], "title": r["title"],

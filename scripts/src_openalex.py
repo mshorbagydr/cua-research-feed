@@ -9,7 +9,7 @@ from common import (Http, TYPE_MAP, iso_to_parts, log, new_record, norm_doi, per
 
 API = "https://api.openalex.org/works"
 FIELDS = ("id,doi,display_name,title,publication_date,language,type,authorships,biblio,ids,primary_location,"
-          "primary_topic,keywords,cited_by_count,open_access,abstract_inverted_index,best_oa_location")
+          "primary_topic,keywords,cited_by_count,open_access,citation_normalized_percentile,is_retracted,abstract_inverted_index,best_oa_location")
 
 
 def abstract_from_index(inv: dict | None) -> str:
@@ -62,6 +62,9 @@ def to_record(w: dict, inst_id: str) -> dict:
                         "subfield": (t.get("subfield") or {}).get("display_name", "")}
     rec["keywords"] = [k.get("display_name", "") for k in (w.get("keywords") or [])][:8]
     rec["cited_by"] = w.get("cited_by_count")
+    # Among the 10% most cited works of the same field, type and year, worldwide
+    rec["top10"] = bool((w.get("citation_normalized_percentile") or {}).get("is_in_top_10_percent"))
+    rec["retracted"] = bool(w.get("is_retracted"))
     oa = w.get("open_access") or {}
     rec["oa_url"] = oa.get("oa_url") or ""
     rec["license"] = (w.get("best_oa_location") or {}).get("license") or loc.get("license") or ""

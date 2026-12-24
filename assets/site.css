@@ -165,12 +165,88 @@ main.wrap{padding-top:32px;padding-bottom:64px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 18px;font-size:13px;font-weight:500;opacity:0;pointer-events:none;transition:.25s;border-bottom:2px solid var(--brand)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* rankings page */
+.rankings .hero .wrap{grid-template-columns:minmax(0,1fr) minmax(300px,480px)}
+.rankings .hero .stats{gap:14px 28px}
+.leaders h2{margin:0 0 6px;font-weight:600;font-size:14px}.leaders h2 span{color:#a8a7a7;font-weight:500}
+.leaders dl{margin:0}
+.leaders dl div{display:grid;grid-template-columns:104px 1fr 1fr;gap:12px;padding:11px 0;border-top:1px solid #3d3d3d;font-size:14px;line-height:1.35}
+.leaders dt{color:#a8a7a7;font-size:12.5px;font-weight:500;line-height:1.5}
+.leaders dd{margin:0;font-weight:600}
+.leaders dd span{display:block;font-weight:500;font-size:13px;color:#cecece}
+.hero-link{margin:26px 0 0;font-size:14px;font-weight:600}
+.hero-link a{text-decoration:underline;text-decoration-color:var(--brand);text-underline-offset:4px}
+.who{font-weight:600;color:var(--brand-dark)}
+.rank-controls{display:grid;grid-template-columns:242px 180px 1fr;gap:12px 14px;align-items:end}
+.measure .chip{text-transform:none;letter-spacing:0;padding:0 11px;height:44px}
+.about{margin:10px 0 0;font-size:13px;color:var(--grey-500);min-height:1.6em}
+.rank-block{background:#fff;border:1px solid var(--line-soft);border-bottom:2px solid var(--brand);padding:28px 32px 32px;margin-bottom:28px}
+.rank-head{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin-bottom:20px}
+.rank-head h2{margin:0;font-weight:600;font-size:26px;letter-spacing:-.025em;line-height:1.2}
+.rank-head .sub{margin:0;color:var(--grey-500);font-size:14px}
+.rank-block h3{margin:34px 0 12px;font:600 15px/1.3 var(--font)}
+.hbars{list-style:none;margin:0;padding:0}
+.hbar{display:grid;grid-template-columns:34px minmax(150px,250px) 1fr;gap:12px;align-items:center;padding:5px 0;text-decoration:none;min-height:38px}
+.hbar .rk{font-weight:600;font-size:15px;color:var(--grey-500);text-align:end;font-variant-numeric:tabular-nums}
+.hbar .nm{font-weight:500;font-size:14px;line-height:1.3}
+.hbar small,.rtable small{display:block;font-weight:400;font-size:12px;color:var(--grey-500)}
+.hbar .track{display:flex;align-items:center;gap:8px;border-inline-start:1px solid var(--line);height:100%}
+.hbar .fill{flex:none;height:18px;background:var(--brand);border-radius:0 4px 4px 0;transition:width .35s var(--ease),background .2s}
+.hbar .val{font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}
+.hbar:hover .fill,.hbar:focus-visible .fill{background:var(--brand-dark)}
+.hbar:hover .nm bdi{text-decoration:underline;text-underline-offset:3px}
+.hbars.big .hbar{min-height:46px}.hbars.big .fill{height:24px}
+.hbars.big .rk{font-size:22px;color:var(--ink);letter-spacing:-.02em}
+.hbars.big .nm{font-weight:600;font-size:15px}.hbars.big .val{font-size:17px}
+.hbars .none{color:var(--grey-500);padding:14px 0}
+.tablewrap{overflow-x:auto}
+.rtable{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+.rtable th,.rtable td{padding:9px 12px;border-bottom:1px solid var(--line-soft);text-align:end;white-space:nowrap}
+.rtable .nm{text-align:start;font-weight:500;white-space:normal;min-width:170px}
+.rtable .rk{width:44px;color:var(--grey-500);padding-inline-start:0}
+.rtable thead th{font-weight:600;font-size:12px;color:var(--grey-500);border-bottom:1px solid var(--line);vertical-align:bottom;white-space:normal}
+.rtable thead button{all:unset;cursor:pointer;text-align:end}
+.rtable thead button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.rtable thead button:focus-visible{outline:.1875rem solid var(--brand);outline-offset:2px}
+.rtable thead .on{color:var(--ink);box-shadow:inset 0 -2px 0 var(--brand)}
+.rtable thead .on button::after{content:" ↓"}
+.rtable td.on{font-weight:600}
+.rtable td.best{background:var(--brand-soft)}
+.rtable tbody a{text-decoration:none}.rtable tbody a:hover{text-decoration:underline;text-underline-offset:3px}
+.table-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:34px 0 12px}
+.table-tools h3{margin:0;flex:1}
+.table-tools .search{width:260px}.table-tools .btn{height:44px}
+.more-row{margin:16px 0 0}
+.method dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px 32px}
+.method dt{font-weight:600;font-size:14px}
+.method dd{margin:3px 0 0;font-size:13.5px;color:var(--grey-600)}
+.method ul{margin:26px 0 0;padding-inline-start:18px;font-size:13.5px;color:var(--grey-600);max-width:88ch}
+.method li{margin-bottom:7px}
+.tip{position:fixed;z-index:40;background:var(--ink);color:#fff;padding:12px 14px;font-size:13px;pointer-events:none;border-bottom:2px solid var(--brand);width:230px}
+.tip[hidden]{display:none}
+.tip b{display:block;margin-bottom:6px;font-weight:600}
+.tip dl{margin:0}.tip dl div{display:flex;gap:10px;color:#cecece;line-height:1.65}
+.tip dd{margin:0;min-width:46px;text-align:end;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.tip .on dt{color:#fff;font-weight:600}
+@media (max-width:1100px){.rank-controls{grid-template-columns:1fr 1fr}.measure{grid-column:1/-1}.measure .chip{height:38px}}
+@media (max-width:600px){
+  .leaders dl div{grid-template-columns:84px 1fr 1fr;gap:10px}
+  .rank-block{padding:20px 16px 24px;margin-inline:-16px;border-inline:0}
+  .hbar,.hbars.big .hbar{grid-template-columns:26px 1fr;gap:2px 10px;padding:7px 0}
+  .hbar .track{grid-column:2;height:24px}
+  .rtable .nm{min-width:140px}.rtable th,.rtable td{padding:9px 8px}
+  .table-tools .search{width:100%;order:3}
+}
+@media (prefers-reduced-motion:reduce){.hbar .fill{transition:none}}
+@media print{.toolbar,.site-header,.table-tools .search,.table-tools .btn,.more-row{display:none}.rank-block{break-inside:avoid-page}}
+
 @media (max-width:1100px){.filters{grid-template-columns:repeat(3,1fr)}.search{grid-column:1/-1}}
 @media (max-width:980px){
+  .rankings .hero .wrap{grid-template-columns:1fr}
   .hero .wrap{grid-template-columns:1fr;gap:28px}
   .article{grid-template-columns:1fr}
   .site-footer .wrap{grid-template-columns:1fr}
-  .topnav{display:none}
+  .topnav{gap:16px}.topnav a:not([href$="rankings.html"]){display:none}
 }
 @media (max-width:600px){
   .wrap{padding:0 16px}

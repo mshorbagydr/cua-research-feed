@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "_head.html" %}
+<title>Research rankings · {{ uni.name }}</title>
+{% set t = ranks.totals.all %}
+<meta name="description" content="Colleges and authors of {{ uni.name }} ranked by publications, citations, h-index and other measures. Updated every night.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research rankings · {{ uni.name }}">
+<meta property="og:description" content="Colleges and authors ranked by publications, citations, h-index and other measures.">
+<meta property="og:url" content="{{ base }}/rankings.html">
+</head>
+<body class="rankings">
+{% include "_header.html" %}
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">{{ uni.name }} · Research</p>
+      <h1>Research rankings</h1>
+      <p class="lede">Which colleges and authors publish most, are cited most, and reach the most readers. Recalculated every night from the publications on this site.</p>
+      <dl class="stats" id="totals">
+        <div><dt>Publications</dt><dd data-t="papers">{{ '{:,}'.format(t.papers) }}</dd></div>
+        <div><dt>Citations</dt><dd data-t="cites">{{ '{:,}'.format(t.cites) }}</dd></div>
+        <div><dt>h-index</dt><dd data-t="h">{{ t.h }}</dd></div>
+        <div><dt>Highly cited</dt><dd data-t="top10">{{ t.top10 }}</dd></div>
+        <div><dt>{{ uni.short_name }} authors</dt><dd data-t="authors">{{ t.authors }}</dd></div>
+      </dl>
+    </div>
+    <div class="leaders">
+      <h2>In the lead <span id="lead-period"></span></h2>
+      <dl id="leaders"></dl>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="rank-controls">
+      <label class="field"><span>Period</span>
+        <select id="r-period">{% for p in ranks.periods %}<option value="{{ p.id }}">{{ p.label }}</option>{% endfor %}</select></label>
+      <label class="field"><span>Authors from</span>
+        <select id="r-college"><option value="">All colleges</option>
+          {% for c in ranks.colleges %}<option value="{{ c.name }}">{{ c.name }}</option>{% endfor %}</select></label>
+      <div class="field measure"><span id="r-measure-label">Rank by</span>
+        <div class="chips" id="r-measure" role="group" aria-labelledby="r-measure-label">
+          {% for m in ranks.measures %}<button type="button" class="chip" data-m="{{ m.id }}" aria-pressed="false">{{ m.label }}</button>{% endfor %}
+        </div></div>
+    </div>
+    <p class="about" id="r-about" aria-live="polite"></p>
+  </div>
+</div>
+
+<main class="wrap">
+  <noscript><p class="note">This page needs JavaScript to draw the rankings. The same numbers are in <a href="rankings.json">rankings.json</a>.</p></noscript>
+
+  <section class="rank-block" aria-labelledby="h-col">
+    <div class="rank-head"><h2 id="h-col">Colleges</h2><p class="sub" id="col-sub"></p></div>
+    <ol class="hbars big" id="col-bars"></ol>
+    <h3>Every measure side by side</h3>
+    <div class="tablewrap"><table class="rtable" id="col-table"></table></div>
+    <p class="note" id="col-note"></p>
+  </section>
+
+  <section class="rank-block" aria-labelledby="h-aut">
+    <div class="rank-head"><h2 id="h-aut">Authors</h2><p class="sub" id="aut-sub"></p></div>
+    <ol class="hbars" id="aut-bars"></ol>
+    <div class="table-tools">
+      <h3>All authors</h3>
+      <label class="search"><span class="sr">Find an author</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="r-q" type="search" placeholder="Find an author…" autocomplete="off"></label>
+      <button type="button" class="btn quiet" id="r-csv">Download as CSV</button>
+    </div>
+    <div class="tablewrap"><table class="rtable" id="aut-table"></table></div>
+    <p class="more-row"><button type="button" class="btn" id="r-more" hidden></button></p>
+  </section>
+
+  <section class="rank-block method" aria-labelledby="h-how">
+    <div class="rank-head"><h2 id="h-how">How the numbers are counted</h2></div>
+    <dl>{% for m in ranks.measures %}<div><dt>{{ m.label }}</dt><dd>{{ m.about }}</dd></div>{% endfor %}</dl>
+    <ul>
+      <li>Only works that credit {{ uni.name }} count. An author's earlier or later work elsewhere is not included, and former staff and the former College of Pharmacy are.</li>
+      <li>A paper by several authors or colleges counts in full for each of them, so the columns add up to more than the total.</li>
+      <li>Citations are tracked for {{ t.tracked }} of the {{ t.papers }} works. The rest, mostly Arabic and local publications without a DOI, count as publications only.</li>
+      <li>{{ t.no_college }} works do not say which college they come from and are left out of the college ranking.</li>
+      <li>Fields differ in how often they are cited, so compare colleges on “Highly cited” rather than on citations alone. Recent papers have had little time to be cited.</li>
+      <li>Different spellings of a name are joined into one person. If you are listed twice, or something is missing, tell the Research Office.</li>
+      <li>Journal rank and impact factor are not shown: they come from licensed databases that cannot be read automatically.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Calculated from PubMed, OpenAlex, Crossref, ORCID and faculty submissions. Last updated {{ updated }} (UAE time).</p>
+    <div class="links"><a href="./">All publications</a><a href="rankings.json">Data (JSON)</a>{% if site.official_site %}<a href="{{ site.official_site }}">cu.ac.ae</a>{% endif %}</div>
+  </div>
+</footer>
+<div class="tip" id="tip" hidden></div>
+<script type="application/json" id="rank-data">{{ ranks|tojson }}</script>
+<script src="assets/rankings.js"></script>
+</body>
+</html>

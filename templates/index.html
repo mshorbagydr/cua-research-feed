@@ -26,6 +26,7 @@
         <div><dt>Free full text</dt><dd>{{ stats.open_access }}</dd></div>
         <div><dt>Languages</dt><dd>{{ stats.languages }}</dd></div>
       </dl>
+      <p class="hero-link"><a href="rankings.html">See the college and author rankings →</a></p>
     </div>
     {% if year_bars %}
     <figure class="yearchart" aria-label="Publications per year">
@@ -76,6 +77,7 @@
         <label class="toggle"><input type="checkbox" id="f-oa"> Free full text</label>
         <label class="toggle"><input type="checkbox" id="f-review"> Reviews only</label>
         <span class="count" id="count" aria-live="polite"></span>
+        <span class="who" id="who" hidden></span>
         <button type="button" class="linkish" id="reset" hidden>Clear filters</button>
       </div>
     </div>
@@ -86,7 +88,7 @@
   <div class="grid" id="grid">
   {% for r in recs %}
     <article class="card" id="{{ r.slug }}"
-      data-colleges="{{ r.slug_colleges }}" data-disciplines="{{ r.slug_disciplines }}" data-type="{{ r.type }}"
+      data-colleges="{{ r.slug_colleges }}" data-disciplines="{{ r.slug_disciplines }}" data-people="{{ r.people_attr }}" data-type="{{ r.type }}"
       data-lang="{{ r.language }}" data-year="{{ r.year }}" data-oa="{{ 1 if r.open_access else 0 }}"
       data-review="{{ 1 if r.is_review else 0 }}" data-date="{{ r.sort_key }}" data-cited="{{ r.cited_by or 0 }}"
       data-journal="{{ r.journal_display|lower }}"
@@ -135,7 +137,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>Publications by {{ uni.name }} authors are collected automatically every night from PubMed, OpenAlex, Crossref and ORCID, together with entries submitted by faculty. Last updated {{ updated }} (UAE time). Pictures are figures from open-access articles under Creative Commons licences; otherwise a cover is generated. Spotted a missing or incorrect entry? Tell the Research Office.</p>
-    <div class="links"><a href="feed.xml">RSS</a><a href="publications.json">Data (JSON)</a><a href="integrate.html">Add to a website</a>{% if site.official_site %}<a href="{{ site.official_site }}">cu.ac.ae</a>{% endif %}</div>
+    <div class="links"><a href="rankings.html">Rankings</a><a href="feed.xml">RSS</a><a href="publications.json">Data (JSON)</a><a href="integrate.html">Add to a website</a>{% if site.official_site %}<a href="{{ site.official_site }}">cu.ac.ae</a>{% endif %}</div>
   </div>
 </footer>
 <div class="toast" id="toast" role="status"></div>
